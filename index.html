@@ -46,6 +46,20 @@ button:disabled{opacity:.48;cursor:not-allowed}
 .faq{font-size:13px;line-height:1.7;color:#796a63}
 .faq b{color:#765044}
 .footer{text-align:center;color:#a08e86;font-size:11px;line-height:1.6;padding:18px 8px}
+
+
+.voice-select{display:block;width:100%;padding:13px;border:1px solid #e8d7cf;border-radius:12px;background:#fff;color:var(--ink);font:15px system-ui,sans-serif}
+.voice-controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.voice-controls button{margin-top:9px}
+.voice-controls #voiceStop{grid-column:1/-1}
+
+.shop-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.shop-link{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:122px;padding:13px 8px;border:1px solid #f0ded5;border-radius:15px;background:linear-gradient(145deg,#fffaf7,#fff0e9);color:#765044;text-decoration:none;text-align:center;transition:transform .15s,box-shadow .15s}
+.shop-link:active{transform:scale(.98)}
+.shop-link span{font-size:31px;line-height:1.2}
+.shop-link b{font-size:15px}
+.shop-link small{font-size:11px;color:#8d7b74;line-height:1.4}
+
 @media(max-width:540px){.steps{grid-template-columns:1fr}.step{display:grid;grid-template-columns:52px 1fr;column-gap:8px;text-align:left;align-items:center}.step-icon{grid-row:1/3;font-size:32px}.step b{margin:0 0 3px}.step p{font-size:12px}.hero{padding-top:22px}}
 </style>
 </head>
@@ -78,6 +92,45 @@ button:disabled{opacity:.48;cursor:not-allowed}
       </article>
     </div>
     <div class="tip">💡 小提醒：如果一次有多個商品，請把每個網址分開一行貼上。</div>
+  </section>
+
+
+
+  <section class="section" aria-labelledby="voice-title">
+    <h2 class="section-title" id="voice-title">🌏 八國語音導覽</h2>
+    <p class="hint">選擇語言後，按下播放即可聽取購物入口與網站操作介紹。</p>
+    <label for="voiceLang">① 選擇語音</label>
+    <select id="voiceLang" class="voice-select" aria-label="選擇語音語言">
+      <option value="zh-TW">🇹🇼 國語（台灣繁體中文）</option>
+      <option value="nan-TW">🇹🇼 台語（Taiwan 台灣閩南語）</option>
+      <option value="en-US">🇺🇸 English（英文）</option>
+      <option value="ja-JP">🇯🇵 日本語（日文）</option>
+      <option value="ko-KR">🇰🇷 한국어（韓文）</option>
+      <option value="vi-VN">🇻🇳 Tiếng Việt（越南文）</option>
+      <option value="fr-FR">🇫🇷 Français（法文）</option>
+      <option value="th-TH">🇹🇭 ภาษาไทย（泰文）</option>
+    </select>
+    <div class="voice-controls">
+      <button class="primary" id="voicePlay" type="button">🔊 播放語音介紹</button>
+      <button class="clear" id="voicePause" type="button">⏸ 暫停／繼續</button>
+      <button class="copy" id="voiceStop" type="button">⏹ 停止播放</button>
+    </div>
+    <div class="status" id="voiceStatus" role="status" aria-live="polite">語音功能會使用裝置或瀏覽器提供的語音；可用聲線依裝置支援而異。</div>
+    <div class="tip">🎧 台語指定 Taiwan（台灣閩南語）。若手機或瀏覽器沒有提供台語語音，將提示無可用聲線，不會假裝用國語代讀。</div>
+  </section>
+
+  <section class="section" aria-labelledby="shop-title">
+    <h2 class="section-title" id="shop-title">🛍️ 蝦皮熱門購物入口</h2>
+    <p class="hint">選擇分類即可前往蝦皮探索商品；入口會輪流使用已設定的 A、B 分潤帳號。</p>
+    <div class="shop-grid">
+      <a class="shop-link" data-keyword="家居百貨" href="#"><span>🏠</span><b>家居百貨</b><small>居家收納・廚房用品</small></a>
+      <a class="shop-link" data-keyword="生活用品" href="#"><span>🧺</span><b>生活用品</b><small>清潔用品・日常必需</small></a>
+      <a class="shop-link" data-keyword="美妝保養" href="#"><span>💄</span><b>美妝保養</b><small>保養・彩妝・美妝好物</small></a>
+      <a class="shop-link" data-keyword="3C數位" href="#"><span>📱</span><b>3C 數位</b><small>手機配件・數位商品</small></a>
+      <a class="shop-link" data-keyword="寵物用品" href="#"><span>🐾</span><b>寵物用品</b><small>毛孩生活・清潔照護</small></a>
+      <a class="shop-link" data-keyword="美食零食" href="#"><span>🍪</span><b>美食零食</b><small>零食・飲品・食品</small></a>
+    </div>
+    <div class="tip">📌 分潤提醒：分類入口使用蝦皮搜尋頁作為目的地，並套用 A/B 推廣 ID；實際分潤歸屬仍以蝦皮後台追蹤結果為準。</div>
   </section>
 
   <section class="section" aria-labelledby="convert-title">
@@ -130,6 +183,80 @@ function convert(raw,index){
   if(!affiliateId || affiliateId.startsWith('請填入')) throw new Error('尚未設定蝦皮帳號 B 的分潤 ID');
   return 'https://s.shopee.tw/an_redir?origin_link='+encodeURIComponent(u.href)+'&affiliate_id='+affiliateId;
 }
+
+
+// 八國語音導覽：使用瀏覽器內建 SpeechSynthesis。語音供應與性別依裝置而異。
+const voiceLang=document.getElementById('voiceLang');
+const voiceStatus=document.getElementById('voiceStatus');
+const voiceCopy={
+ 'zh-TW':'歡迎來到潘哆啦的百寶鑲。這裡有家居百貨、生活用品、美妝保養、三C數位、寵物用品和美食零食。也可以使用商品網址轉換功能，整理蝦皮購物連結。祝您購物愉快。',
+ 'nan-TW':'歡迎來到潘哆啦的百寶鑲。請選擇您想逛的購物分類，也可以使用商品網址轉換功能。',
+ 'en-US':'Welcome to Pandora Shopping. Explore home and living, daily essentials, beauty, electronics, pet supplies, and food. You can also use the product link converter. Happy shopping.',
+ 'ja-JP':'潘哆啦のショッピングページへようこそ。生活用品、美容、デジタル商品、ペット用品、食品などをお楽しみください。商品リンク変換機能もご利用いただけます。',
+ 'ko-KR':'판도라 쇼핑에 오신 것을 환영합니다. 생활용품, 뷰티, 디지털 제품, 반려동물 용품과 식품을 둘러보세요. 상품 링크 변환 기능도 이용할 수 있습니다.',
+ 'vi-VN':'Chào mừng bạn đến với cửa hàng Pandora. Hãy khám phá đồ gia dụng, nhu yếu phẩm, mỹ phẩm, thiết bị điện tử, đồ dùng thú cưng và thực phẩm. Bạn cũng có thể sử dụng công cụ chuyển đổi liên kết sản phẩm.',
+ 'fr-FR':'Bienvenue chez Pandora Shopping. Découvrez la maison, les produits du quotidien, la beauté, les appareils électroniques, les articles pour animaux et les gourmandises. Vous pouvez aussi utiliser le convertisseur de liens produits.',
+ 'th-TH':'ยินดีต้อนรับสู่ร้านค้า Pandora เลือกชมสินค้าเกี่ยวกับบ้าน ของใช้ประจำวัน ความงาม อุปกรณ์อิเล็กทรอนิกส์ สินค้าสำหรับสัตว์เลี้ยง และอาหารได้ที่นี่ คุณยังสามารถใช้เครื่องมือแปลงลิงก์สินค้าได้'
+};
+let selectedVoice=null;
+function getVoicesForLang(){
+  const voices=window.speechSynthesis ? speechSynthesis.getVoices() : [];
+  const lang=voiceLang.value.toLowerCase();
+  return voices.filter(v=>v.lang.toLowerCase()===lang || v.lang.toLowerCase().startsWith(lang.split('-')[0]+'-'));
+}
+function playVoice(){
+  if(!('speechSynthesis' in window)){voiceStatus.textContent='目前瀏覽器不支援語音播放，請改用支援語音的瀏覽器。';return;}
+  speechSynthesis.cancel();
+  const lang=voiceLang.value;
+  const voices=getVoicesForLang();
+  if(!voices.length){
+    voiceStatus.textContent=(lang==='nan-TW'?'目前裝置沒有可用的台灣閩南語（台語）語音。請安裝支援台語的語音引擎。':'目前裝置沒有找到此語言的語音。請到手機語音／文字轉語音設定安裝對應語言。');
+    return;
+  }
+  const utterance=new SpeechSynthesisUtterance(voiceCopy[lang]);
+  utterance.lang=lang;
+  selectedVoice=voices.find(v=>/female|woman|zira|samantha|susan|google.*female/i.test(v.name))||voices[0];
+  utterance.voice=selectedVoice;
+  utterance.rate=0.92;
+  utterance.onstart=()=>voiceStatus.textContent='正在播放：'+voiceLang.options[voiceLang.selectedIndex].text+'（'+selectedVoice.name+'）';
+  utterance.onend=()=>voiceStatus.textContent='播放完成。可切換語言再次播放。';
+  utterance.onerror=()=>voiceStatus.textContent='語音播放失敗，請確認裝置語音設定。';
+  speechSynthesis.speak(utterance);
+}
+document.getElementById('voicePlay').addEventListener('click',playVoice);
+document.getElementById('voicePause').addEventListener('click',()=>{
+  if(!('speechSynthesis' in window))return;
+  if(speechSynthesis.speaking && !speechSynthesis.paused){speechSynthesis.pause();voiceStatus.textContent='語音已暫停。'}
+  else if(speechSynthesis.paused){speechSynthesis.resume();voiceStatus.textContent='繼續播放。'}
+  else voiceStatus.textContent='目前沒有正在播放的語音。';
+});
+document.getElementById('voiceStop').addEventListener('click',()=>{
+  if('speechSynthesis' in window)speechSynthesis.cancel();
+  voiceStatus.textContent='已停止播放。';
+});
+voiceLang.addEventListener('change',()=>{
+  if('speechSynthesis' in window)speechSynthesis.cancel();
+  voiceStatus.textContent='已切換語言：'+voiceLang.options[voiceLang.selectedIndex].text+'。按「播放語音介紹」試聽。';
+});
+
+// 六大分類入口：使用蝦皮搜尋頁作為目的地，A/B 分潤帳號依訪客點擊次序輪流使用。
+const shopLinks=[...document.querySelectorAll('.shop-link')];
+shopLinks.forEach(a=>{
+  a.addEventListener('click',event=>{
+    event.preventDefault();
+    const keyword=a.dataset.keyword || '';
+    const destination='https://shopee.tw/search?keyword='+encodeURIComponent(keyword);
+    let clickIndex=0;
+    try{
+      clickIndex=Number(localStorage.getItem('pandora_shop_click_index')||'0');
+      localStorage.setItem('pandora_shop_click_index',String(clickIndex+1));
+    }catch(e){}
+    const affiliateId=affiliateIds[clickIndex%affiliateIds.length];
+    const tracked='https://s.shopee.tw/an_redir?origin_link='+encodeURIComponent(destination)+'&affiliate_id='+affiliateId;
+    window.location.href=tracked;
+  });
+});
+
 document.getElementById('make').addEventListener('click',()=>{
   const items=lines();
   if(!items.length){status.textContent='請先貼上蝦皮商品網址。';results.innerHTML='';return}
