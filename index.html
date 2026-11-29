@@ -53,6 +53,28 @@ button:disabled{opacity:.48;cursor:not-allowed}
 .voice-controls button{margin-top:9px}
 .voice-controls #voiceStop{grid-column:1/-1}
 
+
+
+.coupon-button{
+ display:flex;align-items:center;justify-content:center;gap:9px;
+ width:100%;margin:0 0 12px;padding:15px 12px;border-radius:15px;
+ background:linear-gradient(135deg,#2563a6,#174779);color:#fff;
+ text-decoration:none;text-align:center;font-weight:700;
+ box-shadow:0 6px 16px #17477930;
+}
+.coupon-button small{display:block;font-size:11px;font-weight:400;opacity:.92;margin-top:3px}
+
+.collection-button{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:5px;width:100%;margin:0 0 14px;padding:17px 14px;
+  border-radius:16px;background:linear-gradient(135deg,#e85b91,#bd477c);
+  color:#fff;text-decoration:none;text-align:center;
+  box-shadow:0 7px 18px #bd477c30;
+}
+.collection-button:active{transform:scale(.99)}
+.collection-button strong{font-size:17px;letter-spacing:.4px}
+.collection-button small{font-size:12px;opacity:.95}
+
 .shop-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .shop-link{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:122px;padding:13px 8px;border:1px solid #f0ded5;border-radius:15px;background:linear-gradient(145deg,#fffaf7,#fff0e9);color:#765044;text-decoration:none;text-align:center;transition:transform .15s,box-shadow .15s}
 .shop-link:active{transform:scale(.98)}
@@ -61,48 +83,166 @@ button:disabled{opacity:.48;cursor:not-allowed}
 .shop-link small{font-size:11px;color:#8d7b74;line-height:1.4}
 
 @media(max-width:540px){.steps{grid-template-columns:1fr}.step{display:grid;grid-template-columns:52px 1fr;column-gap:8px;text-align:left;align-items:center}.step-icon{grid-row:1/3;font-size:32px}.step b{margin:0 0 3px}.step p{font-size:12px}.hero{padding-top:22px}}
+
+/* 潘哆啦品牌購物花邊框 */
+body{
+  background:linear-gradient(180deg,#fff3f7 0,#fffaf7 360px,#fff8f4 100%);
+}
+main{
+  position:relative;
+  border:2px solid #e8b4c2;
+  border-radius:28px;
+  padding:10px;
+  background:rgba(255,250,250,.94);
+  box-shadow:0 0 0 5px #fff0f4, 0 12px 34px #a64c6b18;
+}
+main:before,main:after{
+  position:absolute;z-index:2;pointer-events:none;
+  font-size:25px;line-height:1;
+  filter:drop-shadow(0 2px 2px #a64c6b20);
+}
+main:before{content:"🎀 潘哆啦";top:-13px;left:14px;background:#fff8fa;padding:2px 10px;border-radius:20px;font-size:13px;font-weight:700;color:#a95772}
+main:after{content:"🛍️ 好物分享";bottom:-13px;right:14px;background:#fff8fa;padding:2px 10px;border-radius:20px;font-size:13px;font-weight:700;color:#a95772}
+.section{
+  border:1px solid #f0d3dc;
+  border-radius:18px;
+  background:rgba(255,255,255,.88);
+  padding:13px;
+  margin:13px 0;
+  box-shadow:0 4px 13px #b35b7610;
+}
+.section-title{color:#a84e6d}
+
+
+.coupon-converter{
+  margin-top:16px;padding:28px 22px 24px;border:1px solid #f4d6e3;border-radius:22px;
+  background:linear-gradient(180deg,#fff0f6 0%,#ffedf4 100%);color:#21151b;
+  box-shadow:0 7px 22px #a64c6b12;
+}
+.coupon-converter h2{margin:0;text-align:center;color:#b20b55;font-size:27px;line-height:1.4;font-weight:900}
+.coupon-lead{margin:22px 0 10px;text-align:center;color:#c20b5d;font-size:23px;font-weight:900}
+.coupon-value{margin:12px 0 24px;text-align:center;color:#a10a4d;font-size:30px;font-weight:900}
+.coupon-rule{border-top:2px solid #efc5d7;padding-top:22px;font-size:21px;font-weight:900;margin-bottom:16px}
+.coupon-intro{font-size:18px;margin:0 0 18px}
+.coupon-step{font-size:17px;line-height:1.65;margin:12px 0}
+.coupon-converter .counter{margin-top:22px;background:#fff;border-color:#f3dce6}
+.coupon-converter textarea{min-height:92px;border:1px solid #e9e1e5;border-radius:14px;font-size:16px}
+.coupon-converter .primary{background:#e60068;color:#fff;border-radius:15px;padding:17px;font-size:19px;box-shadow:0 5px 14px #e6006830}
+.coupon-converter .clear{background:#fff0f5}
+.coupon-converter .notice{background:#fff8fb;border-color:#f4dce7}
+@media(max-width:540px){
+ .coupon-converter{padding:22px 16px}
+ .coupon-converter h2{font-size:23px}
+ .coupon-lead{font-size:20px}
+ .coupon-value{font-size:26px}
+ .coupon-rule{font-size:19px}
+ .coupon-step{font-size:16px}
+}
+
+
+.en-line,.en-label{display:block;font-size:11px;line-height:1.45;font-weight:500;letter-spacing:0;color:#9b7182;margin-top:4px}
+.en-label{font-size:10px;display:block}
+.coupon-converter h2 .en-line{font-size:11px;color:#9b7182}
+.coupon-rule .en-line{font-size:11px}
+#make small{display:block;font-size:11px;font-weight:600;margin-top:3px}
+.tagline .en-line{font-size:10px}
+
+
+.live-room-button{background:linear-gradient(135deg,#ed4b91,#b83279);padding:20px 14px}
+.live-room-button strong{font-size:18px;line-height:1.5}
+.live-room-button small{font-size:13px}
+.live-room-cta{display:inline-block;margin-top:8px;padding:9px 16px;border-radius:999px;background:#fff;color:#b83279;font-weight:900;font-size:14px}
+
+
+.live-room-heading{display:block;font-size:17px;font-weight:900;letter-spacing:.5px}
+.live-room-message{display:block;line-height:1.85;font-size:13px!important}
+
+
+.bilingual-en{display:block;margin-top:3px;font-size:11px;line-height:1.5;font-weight:500;color:#9b7182;letter-spacing:0}
+.bilingual-inline{font-size:11px;font-weight:500;color:#9b7182}
+.shop-link .bilingual-en{font-size:10px}
+.step .bilingual-en{font-size:10px}
+.faq .bilingual-en{display:block;margin:2px 0 7px}
+
+
+.vip-button{background:linear-gradient(135deg,#f0b642,#b87912);box-shadow:0 6px 16px #b8791230}
+.vip-button small{display:block;line-height:1.55}
+.vip-button .bilingual-en{font-size:10px;margin-top:4px}
+
 </style>
 </head>
 <body>
 <main>
   <header class="hero">
-    <div class="mascot" aria-label="薔薇貓咪">🐱🌹</div>
+    <div class="mascot" aria-label="潘哆啦">🎀🛍️</div>
     <h1>潘哆啦的百寶鑲</h1>
-    <div class="sub">蝦皮智慧優惠連結中心</div>
-    <div class="tagline">薔薇貓咪陪你一起找好物 ♡</div>
+    <div class="sub">蝦皮智慧優惠連結中心<small class="bilingual-en">Shopee Smart Shopping &amp; Deals</small></div>
+    <div class="tagline">潘哆啦陪你一起挖掘生活好物 ♡<small class="en-line">Discover everyday finds with Pandora</small></div>
   </header>
 
+  <section class="coupon-converter" aria-labelledby="convert-title">
+    <h2 id="convert-title">限量 93 折社群推廣券 <small class="en-line">Limited 7% OFF Community Coupon</small></h2>
+    <p class="coupon-lead">先用先贏！每日 0 點補券 <small class="en-line">First come, first served · New coupons daily at 00:00</small></p>
+    <p class="coupon-value">低消 $49・最高折 $50 <small class="en-line">Min. spend $49 · Save up to $50</small></p>
+    <div class="coupon-rule">【連結自動轉換器】 <small class="en-line">Product Link Converter</small></div>
+    <p class="coupon-intro">快速方便，馬上轉換商品連結！ <small class="bilingual-en">Convert product links quickly and easily.</small></p>
+    <p class="coupon-step">❶ 點擊轉換後的連結，前往領券<small class="bilingual-en">Tap the converted link to visit the coupon page.</small></p>
+    <p class="coupon-step">❷ 每人限領／使用五張（依活動資格與規則為準）<small class="bilingual-en">Up to 5 coupons per person, subject to campaign rules.</small></p>
+    <div class="counter"><span>已輸入商品網址<small class="bilingual-en">Links entered</small></span><span><strong id="count">0</strong> ／ 10 個<small class="bilingual-en">links</small></span></div>
+    <p class="hint">貼上蝦皮商品連結（一行一個）<small class="bilingual-en">Paste Shopee product links, one per line.</small></p>
+    <label for="src">貼上蝦皮商品連結（一行一個）<small class="bilingual-en">Paste Shopee product links, one per line.</small></label>
+    <textarea id="src" placeholder="請貼上商品連結……"></textarea>
+    <button class="primary" id="make" type="button">立即轉換連結 <small>Convert Links Now</small></button>
+    <button class="clear" id="clear" type="button">清除，重新輸入<small class="bilingual-en">Clear and start again</small></button>
+    <label>轉換完成後，點擊連結前往蝦皮<small class="bilingual-en">After conversion, tap a link to continue to Shopee.</small></label>
+    <div id="results" class="results" aria-live="polite"></div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <div class="notice">
+      <div class="notice-icon">🎟️</div>
+      <div><b>優惠券使用提醒</b><br>93 折社群優惠券可透過上方商品連結自動轉換器操作；轉換後點擊商品連結即可套用優惠券／前往領券。每日 0 點更新，限用五張，數量有限，用完為止。實際是否成功套用及適用資格，請以蝦皮頁面與結帳畫面顯示為準。<small class="bilingual-en">Use the product link converter above to access the 7% off community coupon. After conversion, tap the product link to apply the coupon or open the claim page. Refreshed daily at 00:00. Limited to five uses; available while supplies last. Final eligibility and application are subject to what Shopee displays at checkout.</small></div>
+    </div>
+  </section>
+
+
+  <section class="section" aria-label="潘哆啦百寶鑲直播間">
+    <a class="collection-button live-room-button" href="https://collshp.com/674531?view=storefront" target="_self" rel="noopener noreferrer">
+      <strong>🎀 潘哆啦的百寶鑲<small class="bilingual-en">Pandora’s Shopping Picks</small></strong>
+      <span class="live-room-heading">限量直播優惠券<small class="bilingual-en">Limited Live-Stream Coupons</small></span>
+      <small class="live-room-message">歡迎許願聊聊<small class="bilingual-en">Feel free to request products or chat with us.</small><br>記得加車時在螢幕間敲我，才會看到喔😘<small class="bilingual-en">Please send a chat message when adding items to your cart so I can see it. 😘</small><br>感謝光臨，很高興為您服務<small class="bilingual-en">Thank you for visiting. It’s our pleasure to serve you.</small></small>
+      <span class="live-room-cta">🛒 點我進入直播間／賣場逛逛 →<small class="bilingual-en">Enter the live room / visit the store →</small></span>
+    </a>
+  </section>
+
   <section class="section" aria-labelledby="guide-title">
-    <h2 class="section-title" id="guide-title">🐾 薔薇貓咪教你 3 步驟</h2>
+    <h2 class="section-title" id="guide-title">🎀 潘哆啦帶你輕鬆逛 3 步驟 <small class="bilingual-en">Pandora’s 3 Easy Shopping Steps</small></h2>
     <div class="steps">
       <article class="step">
         <div class="step-icon">📱</div>
-        <b>STEP 1｜複製商品網址</b>
-        <p>打開蝦皮商品頁，點「分享」，再選「複製連結」。</p>
+        <b>STEP 1｜複製商品網址<small class="bilingual-en">Copy the product link</small></b>
+        <p>打開蝦皮商品頁，點「分享」，再選「複製連結」。<small class="bilingual-en">Open a Shopee product page, tap Share, then Copy Link.</small></p>
       </article>
       <article class="step">
         <div class="step-icon">📋</div>
-        <b>STEP 2｜貼上商品網址</b>
-        <p>回到本頁貼上網址，一行一個，每次最多 10 個。</p>
+        <b>STEP 2｜貼上商品網址<small class="bilingual-en">Paste the product link</small></b>
+        <p>回到本頁貼上網址，一行一個，每次最多 10 個。<small class="bilingual-en">Return here and paste up to 10 links, one per line.</small></p>
       </article>
       <article class="step">
         <div class="step-icon">🛍️</div>
-        <b>STEP 3｜轉換並複製</b>
-        <p>按下轉換，確認結果後複製連結或點擊前往蝦皮。</p>
+        <b>STEP 3｜轉換並複製<small class="bilingual-en">Convert and open</small></b>
+        <p>按下轉換，確認結果後複製連結或點擊前往蝦皮。<small class="bilingual-en">Convert your links, then copy or tap to visit Shopee.</small></p>
       </article>
     </div>
-    <div class="tip">💡 小提醒：如果一次有多個商品，請把每個網址分開一行貼上。</div>
+    <div class="tip">💡 小提醒：如果一次有多個商品，請把每個網址分開一行貼上。<small class="bilingual-en">Tip: Put each product URL on a separate line.</small></div>
   </section>
 
 
 
   <section class="section" aria-labelledby="voice-title">
-    <h2 class="section-title" id="voice-title">🌏 八國語音導覽</h2>
-    <p class="hint">選擇語言後，按下播放即可聽取購物入口與網站操作介紹。</p>
-    <label for="voiceLang">① 選擇語音</label>
+    <h2 class="section-title" id="voice-title">🌏 七國語音導覽 <small class="bilingual-en">7-Language Audio Guide</small></h2>
+    <p class="hint">選擇語言後，語音只播放所選語言。<small class="bilingual-en">Choose a language. Audio plays only in your selected language.</small></p>
+    <label for="voiceLang">① 選擇語音 <small class="bilingual-en">Select Language</small></label>
     <select id="voiceLang" class="voice-select" aria-label="選擇語音語言">
       <option value="zh-TW">🇹🇼 國語（台灣繁體中文）</option>
-      <option value="nan-TW">🇹🇼 台語（Taiwan 台灣閩南語）</option>
       <option value="en-US">🇺🇸 English（英文）</option>
       <option value="ja-JP">🇯🇵 日本語（日文）</option>
       <option value="ko-KR">🇰🇷 한국어（韓文）</option>
@@ -111,53 +251,109 @@ button:disabled{opacity:.48;cursor:not-allowed}
       <option value="th-TH">🇹🇭 ภาษาไทย（泰文）</option>
     </select>
     <div class="voice-controls">
-      <button class="primary" id="voicePlay" type="button">🔊 播放語音介紹</button>
-      <button class="clear" id="voicePause" type="button">⏸ 暫停／繼續</button>
-      <button class="copy" id="voiceStop" type="button">⏹ 停止播放</button>
+      <button class="primary" id="voicePlay" type="button">🔊 播放語音介紹 / Play Audio Guide</button>
+      <button class="clear" id="voicePause" type="button">⏸ 暫停／繼續<small class="bilingual-en">Pause / Resume</small></button>
+      <button class="copy" id="voiceStop" type="button">⏹ 停止播放<small class="bilingual-en">Stop</small></button>
     </div>
-    <div class="status" id="voiceStatus" role="status" aria-live="polite">語音功能會使用裝置或瀏覽器提供的語音；可用聲線依裝置支援而異。</div>
-    <div class="tip">🎧 台語指定 Taiwan（台灣閩南語）。若手機或瀏覽器沒有提供台語語音，將提示無可用聲線，不會假裝用國語代讀。</div>
+    <div class="status" id="voiceStatus" role="status" aria-live="polite">按鈕與操作說明提供中英雙語，語音只播放你選擇的語言。Buttons and instructions are bilingual; audio plays only the selected language.</div>
+    
+  </section>
+  <section class="section" aria-label="信用卡與郵局 VISA 優惠券">
+    <a class="coupon-button" href="https://s.shopee.tw/5VXEPWY5L7" target="_self" rel="noopener noreferrer">
+      <span aria-hidden="true">💳</span>
+      <span>信用卡＆郵局 VISA 卡優惠券<small>點我領取蝦皮優惠券 →<small class="bilingual-en">Tap to claim Shopee coupons →</small></small></span>
+    </a>
+  </section>
+
+
+
+  <section class="section" aria-label="蝦皮 VIP 會員優惠">
+    <a class="coupon-button vip-button" href="https://s.shopee.tw/5LDr0JkgPC" target="_self" rel="noopener noreferrer">
+      <span aria-hidden="true">👑</span>
+      <span>加入蝦皮 VIP<small>首月免費體驗（符合資格者）・月月領 60 蝦幣</small><small class="bilingual-en">Join Shopee VIP · First month free for eligible users · Get 60 Shopee Coins each billing period</small></span>
+    </a>
+    <p class="hint">首月免費資格、訂閱費用、自動續訂與蝦幣領取期限，請以蝦皮 App 內活動頁及會員條款為準。</p>
+    <p class="bilingual-en">Free-trial eligibility, subscription fees, auto-renewal and coin redemption deadlines are subject to Shopee App offers and membership terms.</p>
+  </section>
+
+  <section class="section" aria-label="雙12限量優惠券">
+    <a class="coupon-button" style="background:linear-gradient(135deg,#d73545,#9f1429);box-shadow:0 6px 16px #9f142930" href="https://s.shopee.tw/50b0UNpzEQ" target="_self" rel="noopener noreferrer">
+      <span aria-hidden="true">🎁</span>
+      <span>雙12限量優惠券<small>限量發放・先用先贏！立即領券 →<small class="bilingual-en">Limited quantity · Claim yours now →</small></small></span>
+    </a>
+  </section>
+
+
+  <section class="section" aria-label="蝦皮直營賣場">
+    <a class="coupon-button" style="background:linear-gradient(135deg,#ee6b25,#c84612);box-shadow:0 6px 16px #c8461230" href="https://s.shopee.tw/9079FsRh0k" target="_self" rel="noopener noreferrer">
+      <span aria-hidden="true">🛒</span>
+      <span>蝦皮直營賣場<small>官方直營好物・點我立即逛 →<small class="bilingual-en">Official store finds · Shop now →</small></small></span>
+    </a>
+  </section>
+
+
+  <section class="section" aria-label="蝦皮短影音購買區">
+    <a class="coupon-button" style="background:linear-gradient(135deg,#292929,#111111);box-shadow:0 6px 16px #11111130" href="https://s.shopee.tw/AKcWqdbhGP" target="_self" rel="noopener noreferrer">
+      <span aria-hidden="true">🎬</span>
+      <span>蝦皮短影音購買區<small>看短影音找好物・點我立即逛 →<small class="bilingual-en">Discover products in videos · Shop now →</small></small></span>
+    </a>
+  </section>
+
+
+  <section class="section" aria-label="蝦皮限時特賣區">
+    <a class="coupon-button" style="background:linear-gradient(135deg,#f04438,#bd1e2d);box-shadow:0 6px 16px #bd1e2d30" href="https://s.shopee.tw/7fblfth3Ka" target="_self" rel="noopener noreferrer">
+      <span aria-hidden="true">⏰</span>
+      <span>蝦皮限時特賣區<small>限時優惠・手刀搶購 →<small class="bilingual-en">Limited-time deals · Shop now →</small></small></span>
+    </a>
+  </section>
+
+
+  <section class="section" aria-label="蝦皮免運 $99 優惠區">
+    <a class="coupon-button" style="background:linear-gradient(135deg,#16a36a,#08784b);box-shadow:0 6px 16px #08784b30" href="https://s.shopee.tw/2qWVvBZyO9" target="_self" rel="noopener noreferrer">
+      <span aria-hidden="true">🚚</span>
+      <span>蝦皮免運 $99 優惠區<small>滿 $99 免運優惠・點我領取 →<small class="bilingual-en">Free shipping on $99+ · View offer →</small></small></span>
+    </a>
+  </section>
+
+
+  <section class="section" aria-label="安心購物提醒">
+    <h2 class="section-title">🌹 潘哆啦安心購物小提醒 <small class="bilingual-en">Safe Shopping Tips</small></h2>
+    <p class="hint">點擊購物入口後，將前往蝦皮 App 或蝦皮官方網站瀏覽與下單。商品選購、付款及訂單管理都在蝦皮平台完成；本網站不會要求你提供蝦皮帳號、密碼或信用卡資料。<small class="bilingual-en">Shopping, payment and order management take place on Shopee. This site will never ask for your Shopee password or credit card details.</small></p>
   </section>
 
   <section class="section" aria-labelledby="shop-title">
-    <h2 class="section-title" id="shop-title">🛍️ 蝦皮熱門購物入口</h2>
-    <p class="hint">選擇分類即可前往蝦皮探索商品；入口會輪流使用已設定的 A、B 分潤帳號。</p>
+    <h2 class="section-title" id="shop-title">🛍️ 蝦皮熱門購物入口 <small class="en-label">Popular Shopee Categories</small></h2>
+    <p class="hint">選擇分類，直接前往蝦皮 App 或官方網站安心選購。<small class="bilingual-en">Choose a category to continue to Shopee and shop with confidence.</small></p>
     <div class="shop-grid">
-      <a class="shop-link" data-keyword="家居百貨" href="#"><span>🏠</span><b>家居百貨</b><small>居家收納・廚房用品</small></a>
-      <a class="shop-link" data-keyword="生活用品" href="#"><span>🧺</span><b>生活用品</b><small>清潔用品・日常必需</small></a>
-      <a class="shop-link" data-keyword="美妝保養" href="#"><span>💄</span><b>美妝保養</b><small>保養・彩妝・美妝好物</small></a>
-      <a class="shop-link" data-keyword="3C數位" href="#"><span>📱</span><b>3C 數位</b><small>手機配件・數位商品</small></a>
-      <a class="shop-link" data-keyword="寵物用品" href="#"><span>🐾</span><b>寵物用品</b><small>毛孩生活・清潔照護</small></a>
-      <a class="shop-link" data-keyword="美食零食" href="#"><span>🍪</span><b>美食零食</b><small>零食・飲品・食品</small></a>
+      <a class="shop-link" data-keyword="家居百貨" href="#"><span>🏠</span><b>家居百貨<small class="bilingual-en">Home &amp; Living</small></b><small>居家收納・廚房用品<small class="bilingual-en">Storage &amp; kitchen essentials</small></small></a>
+      <a class="shop-link" data-keyword="生活用品" href="#"><span>🧺</span><b>生活用品<small class="bilingual-en">Daily Essentials</small></b><small>清潔用品・日常必需<small class="bilingual-en">Cleaning &amp; everyday needs</small></small></a>
+      <a class="shop-link" data-keyword="美妝保養" href="#"><span>💄</span><b>美妝保養<small class="bilingual-en">Beauty &amp; Skincare</small></b><small>保養・彩妝・美妝好物<small class="bilingual-en">Skincare &amp; makeup</small></small></a>
+      <a class="shop-link" data-keyword="3C數位" href="#"><span>📱</span><b>3C 數位<small class="bilingual-en">Tech &amp; Electronics</small></b><small>手機配件・數位商品<small class="bilingual-en">Phone accessories &amp; gadgets</small></small></a>
+      <a class="shop-link" data-keyword="寵物用品" href="#"><span>🐾</span><b>寵物用品<small class="bilingual-en">Pet Supplies</small></b><small>毛孩生活・清潔照護<small class="bilingual-en">Pet care &amp; essentials</small></small></a>
+      <a class="shop-link" data-keyword="美食零食" href="#"><span>🍪</span><b>美食零食<small class="bilingual-en">Food &amp; Snacks</small></b><small>零食・飲品・食品<small class="bilingual-en">Snacks, drinks &amp; food</small></small></a>
     </div>
-    <div class="tip">📌 分潤提醒：分類入口使用蝦皮搜尋頁作為目的地，並套用 A/B 推廣 ID；實際分潤歸屬仍以蝦皮後台追蹤結果為準。</div>
+
   </section>
 
-  <section class="section" aria-labelledby="convert-title">
-    <h2 class="section-title" id="convert-title">🧡 開始整理你的購物連結</h2>
-    <div class="counter"><span>已輸入商品網址</span><span><strong id="count">0</strong> ／ 10 個</span></div>
-    <p class="hint">每次最多 10 個蝦皮商品網址；網址搜尋與轉換不會扣除優惠券額度。</p>
-    <label for="src">① 貼上蝦皮商品網址</label>
-    <textarea id="src" placeholder="請貼上蝦皮商品網址&#10;一行一個，最多 10 個"></textarea>
-    <button class="primary" id="make" type="button">✨ 轉換優惠購物連結</button>
-    <button class="clear" id="clear" type="button">清除，重新輸入</button>
-    <label>② 商品已準備好，點擊按鈕直接前往蝦皮</label>
-    <div id="results" class="results" aria-live="polite"></div>
-    <div class="status" id="status" role="status" aria-live="polite"></div>
-    <div class="notice">
-      <div class="notice-icon">🎟️</div>
-      <div><b>優惠券使用提醒</b><br>每個蝦皮帳號每日優惠券可使用張數，依蝦皮平台對該帳號的規則為準（你目前確認的上限為每日 5 張）。商品網址搜尋及轉換不會扣除優惠券額度；實際可領取、使用及剩餘張數，請以蝦皮 App 顯示為準。</div>
-    </div>
-  </section>
 
-  <section class="section faq">
-    <h2 class="section-title">🐱 常見問題</h2>
-    <p><b>Q：為什麼可以輸入 10 個網址？</b><br>A：這是本網站每次轉換的輸入上限，與優惠券張數是不同規則。</p>
-    <p><b>Q：轉換連結後就代表已領到優惠券嗎？</b><br>A：不是。轉換的是商品購物連結；優惠券仍需依蝦皮 App 顯示的資格與活動規則領取、使用。</p>
-    <p><b>Q：連結無法使用怎麼辦？</b><br>A：請確認貼上的是有效的蝦皮商品網址，再重新複製一次。</p>
-  </section>
+  \1
+    <p><b>Q：93 折社群優惠券如何領取？</b><small class="bilingual-en">Q: How do I claim the 7% off community coupon?</small><br>
+    A：使用上方商品連結自動轉換器，轉換後點擊商品連結，即可套用優惠券／前往領券。<small class="bilingual-en">A: Use the product link converter above. After conversion, tap the product link to apply the coupon or open the coupon claim page.</small></p>
 
-  <footer class="footer">潘哆啦的百寶鑲｜好物探索・優惠整理・輕鬆購物<br>本頁不會要求你提供蝦皮帳號密碼。</footer>
+    <p><b>Q：優惠券什麼時候更新？</b><small class="bilingual-en">Q: When are coupons refreshed?</small><br>
+    A：每日 0 點更新。<small class="bilingual-en">A: Coupons are refreshed daily at 00:00.</small></p>
+
+    <p><b>Q：每個人可以使用幾張？</b><small class="bilingual-en">Q: How many coupons can each person use?</small><br>
+    A：限用五張。<small class="bilingual-en">A: Limited to five uses per person.</small></p>
+
+    <p><b>Q：優惠券數量有限嗎？</b><small class="bilingual-en">Q: Are coupon quantities limited?</small><br>
+    A：數量有限，用完為止，請把握領取時間。<small class="bilingual-en">A: Quantities are limited and available while supplies last. Claim yours while available.</small></p>
+
+    <p><b>Q：為什麼可以輸入 10 個商品網址？</b><small class="bilingual-en">Q: Why can I enter up to 10 product links?</small><br>
+    A：這是網站每次轉換的輸入上限，與優惠券使用張數不同。<small class="bilingual-en">A: This is the maximum number of links per conversion and is separate from the coupon usage limit.</small></p>
+\2
+
+  <footer class="footer">潘哆啦的百寶鑲｜好物探索・優惠整理・輕鬆購物<small class="bilingual-en">Pandora’s Picks · Deals · Easy Shopping</small><br>本頁不會要求你提供蝦皮帳號密碼。<small class="bilingual-en">We will never ask for your Shopee login or password.</small></footer>
 </main>
 <script>
 // A 帳號沿用目前已設定的 ID；請將下方 B 帳號 ID 換成你的實際分潤 ID。
@@ -185,43 +381,71 @@ function convert(raw,index){
 }
 
 
-// 八國語音導覽：使用瀏覽器內建 SpeechSynthesis。語音供應與性別依裝置而異。
+// 七國語音導覽：先播放繁體中文，再播放所選語言。
 const voiceLang=document.getElementById('voiceLang');
 const voiceStatus=document.getElementById('voiceStatus');
 const voiceCopy={
- 'zh-TW':'歡迎來到潘哆啦的百寶鑲。這裡有家居百貨、生活用品、美妝保養、三C數位、寵物用品和美食零食。也可以使用商品網址轉換功能，整理蝦皮購物連結。祝您購物愉快。',
- 'nan-TW':'歡迎來到潘哆啦的百寶鑲。請選擇您想逛的購物分類，也可以使用商品網址轉換功能。',
- 'en-US':'Welcome to Pandora Shopping. Explore home and living, daily essentials, beauty, electronics, pet supplies, and food. You can also use the product link converter. Happy shopping.',
- 'ja-JP':'潘哆啦のショッピングページへようこそ。生活用品、美容、デジタル商品、ペット用品、食品などをお楽しみください。商品リンク変換機能もご利用いただけます。',
- 'ko-KR':'판도라 쇼핑에 오신 것을 환영합니다. 생활용품, 뷰티, 디지털 제품, 반려동물 용품과 식품을 둘러보세요. 상품 링크 변환 기능도 이용할 수 있습니다.',
- 'vi-VN':'Chào mừng bạn đến với cửa hàng Pandora. Hãy khám phá đồ gia dụng, nhu yếu phẩm, mỹ phẩm, thiết bị điện tử, đồ dùng thú cưng và thực phẩm. Bạn cũng có thể sử dụng công cụ chuyển đổi liên kết sản phẩm.',
- 'fr-FR':'Bienvenue chez Pandora Shopping. Découvrez la maison, les produits du quotidien, la beauté, les appareils électroniques, les articles pour animaux et les gourmandises. Vous pouvez aussi utiliser le convertisseur de liens produits.',
- 'th-TH':'ยินดีต้อนรับสู่ร้านค้า Pandora เลือกชมสินค้าเกี่ยวกับบ้าน ของใช้ประจำวัน ความงาม อุปกรณ์อิเล็กทรอนิกส์ สินค้าสำหรับสัตว์เลี้ยง และอาหารได้ที่นี่ คุณยังสามารถใช้เครื่องมือแปลงลิงก์สินค้าได้'
+ 'zh-TW':'歡迎來到潘哆啦的百寶鑲。這裡有家居百貨、生活用品、美妝保養、三C數位、寵物用品和美食零食。祝您購物愉快。',
+ 'en-US':'Welcome to Pandora Shopping. Explore home and living, daily essentials, beauty, electronics, pet supplies, and food.  Happy shopping.',
+ 'ja-JP':'潘哆啦のショッピングページへようこそ。生活用品、美容、デジタル商品、ペット用品、食品などをお楽しみください。',
+ 'ko-KR':'판도라 쇼핑에 오신 것을 환영합니다. 생활용품, 뷰티, 디지털 제품, 반려동물 용품과 식품을 둘러보세요. ',
+ 'vi-VN':'Chào mừng bạn đến với cửa hàng Pandora. Hãy khám phá đồ gia dụng, nhu yếu phẩm, mỹ phẩm, thiết bị điện tử, đồ dùng thú cưng và thực phẩm.',
+ 'fr-FR':'Bienvenue chez Pandora Shopping. Découvrez la maison, les produits du quotidien, la beauté, les appareils électroniques, les articles pour animaux et les gourmandises.',
+ 'th-TH':'ยินดีต้อนรับสู่ร้านค้า Pandora เลือกชมสินค้าเกี่ยวกับบ้าน ของใช้ประจำวัน ความงาม อุปกรณ์อิเล็กทรอนิกส์ สินค้าสำหรับสัตว์เลี้ยง และอาหารได้ที่นี่'
 };
 let selectedVoice=null;
-function getVoicesForLang(){
-  const voices=window.speechSynthesis ? speechSynthesis.getVoices() : [];
-  const lang=voiceLang.value.toLowerCase();
-  return voices.filter(v=>v.lang.toLowerCase()===lang || v.lang.toLowerCase().startsWith(lang.split('-')[0]+'-'));
+let voiceLoadTimer=null;
+function normaliseLang(value){
+  return (value || '').replace(/_/g,'-').toLowerCase();
+}
+function getVoicesForLang(langValue){
+  if(!('speechSynthesis' in window)) return [];
+  const voices=speechSynthesis.getVoices() || [];
+  const wanted=normaliseLang(langValue || voiceLang.value);
+  const primary=wanted.split('-')[0];
+  // 只接受語言代碼相符的聲線；不使用裝置預設聲線冒充其他語言。
+  return voices.filter(v=>{
+    const got=normaliseLang(v.lang);
+    return got===wanted || got.startsWith(primary+'-') || got===primary;
+  });
+}
+function findVoiceForLang(langValue){
+  const voices=getVoicesForLang(langValue);
+  return voices.find(v=>/female|woman|zira|samantha|susan|google.*female/i.test(v.name)) || voices[0] || null;
 }
 function playVoice(){
-  if(!('speechSynthesis' in window)){voiceStatus.textContent='目前瀏覽器不支援語音播放，請改用支援語音的瀏覽器。';return;}
-  speechSynthesis.cancel();
-  const lang=voiceLang.value;
-  const voices=getVoicesForLang();
-  if(!voices.length){
-    voiceStatus.textContent=(lang==='nan-TW'?'目前裝置沒有可用的台灣閩南語（台語）語音。請安裝支援台語的語音引擎。':'目前裝置沒有找到此語言的語音。請到手機語音／文字轉語音設定安裝對應語言。');
+  if(!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)){
+    voiceStatus.textContent='此瀏覽器不支援語音播放，請使用最新版 Chrome，並確認已安裝所需語言語音。';
     return;
   }
-  const utterance=new SpeechSynthesisUtterance(voiceCopy[lang]);
+
+  speechSynthesis.cancel();
+  const lang=voiceLang.value;
+  const selectedVoice=findVoiceForLang(lang);
+
+  if(!selectedVoice){
+    const selectedLabel=voiceLang.options[voiceLang.selectedIndex].text;
+    voiceStatus.textContent='手機目前沒有可用的「'+selectedLabel+'」語音。請到手機文字轉語音設定安裝該語言語音後再試；不會改用國語代讀。';
+    return;
+  }
+
+  const utterance=new SpeechSynthesisUtterance(voiceCopy[lang] || voiceCopy['zh-TW']);
   utterance.lang=lang;
-  selectedVoice=voices.find(v=>/female|woman|zira|samantha|susan|google.*female/i.test(v.name))||voices[0];
   utterance.voice=selectedVoice;
   utterance.rate=0.92;
-  utterance.onstart=()=>voiceStatus.textContent='正在播放：'+voiceLang.options[voiceLang.selectedIndex].text+'（'+selectedVoice.name+'）';
-  utterance.onend=()=>voiceStatus.textContent='播放完成。可切換語言再次播放。';
-  utterance.onerror=()=>voiceStatus.textContent='語音播放失敗，請確認裝置語音設定。';
+  utterance.onstart=()=>voiceStatus.textContent='正在播放：'+voiceLang.options[voiceLang.selectedIndex].text;
+  utterance.onend=()=>voiceStatus.textContent='播放完成。';
+  utterance.onerror=(event)=>{
+    const reason=event && event.error ? '（'+event.error+'）' : '';
+    voiceStatus.textContent='所選語言語音播放失敗'+reason+'。請確認手機已安裝該語言語音。';
+  };
+  // 僅播放目前選取的語言，不額外播放繁體中文。
   speechSynthesis.speak(utterance);
+}
+if('speechSynthesis' in window){
+  speechSynthesis.addEventListener?.('voiceschanged',()=>{
+    voiceStatus.textContent='手機手機語音清單已更新；請選擇語言後播放。';
+  });
 }
 document.getElementById('voicePlay').addEventListener('click',playVoice);
 document.getElementById('voicePause').addEventListener('click',()=>{
