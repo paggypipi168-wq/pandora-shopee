@@ -169,10 +169,78 @@ main:after{content:"🛍️ 好物分享";bottom:-13px;right:14px;background:#ff
 .vip-button small{display:block;line-height:1.55}
 .vip-button .bilingual-en{font-size:10px;margin-top:4px}
 
+
+/* Rose wishlist: floral trim and accessible mobile-first controls */
+.wish-panel{position:relative;overflow:hidden;border:1px solid #efc6d5;background:linear-gradient(145deg,#fffafd,#fff4f7 58%,#fffaf5);}
+.wish-panel:before,.wish-panel:after{content:"❀";position:absolute;color:#d77a9d;font-size:30px;opacity:.42;pointer-events:none}
+.wish-panel:before{top:9px;left:12px}.wish-panel:after{right:13px;bottom:8px}
+.wish-intro{font-size:13px;line-height:1.7;color:#826773;margin:-4px 0 12px}
+.wish-field{display:block;width:100%;border:1px solid #e9cbd6;border-radius:13px;background:#fff;padding:12px 13px;font:14px/1.6 system-ui,sans-serif;color:#493a35;outline:none}
+.wish-field:focus{border-color:#cc7295;box-shadow:0 0 0 3px #f8e1eb}
+.wish-area{min-height:76px;resize:vertical}
+.wish-label{display:block;font-size:13px;font-weight:800;color:#87536a;margin:12px 0 6px}
+.wish-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.wish-btn{position:relative;border:1px solid #e8a9c0;border-radius:14px;background:linear-gradient(135deg,#fff,#ffeaf2);color:#994c6d;box-shadow:0 4px 10px #b95e8120;padding:12px 10px;margin:0;font-size:14px;font-weight:850}
+.wish-btn:before{content:"❀";margin-right:6px;color:#d16d96}
+.wish-btn.main{background:linear-gradient(135deg,#df8eac,#bd5c83);color:#fff;border-color:#c66c91}
+.wish-btn.main:before{color:#fff}
+.wish-btn.danger{background:#fff5f5;color:#a14d55;border-color:#edc7c7}
+.wish-tools{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:15px 0 8px;color:#87536a;font-size:13px;font-weight:800}
+.wish-list{display:grid;gap:9px}
+.wish-item{background:#fff;border:1px solid #f0d5df;border-radius:14px;padding:12px;box-shadow:0 3px 10px #9b577010}
+.wish-item.done{opacity:.68;background:#fff9fb}
+.wish-item-head{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.wish-item-title{font-weight:850;color:#74485a;font-size:14px;overflow-wrap:anywhere}
+.wish-meta{font-size:11px;color:#a17e8c;margin-top:4px}
+.wish-note{font-size:12px;line-height:1.6;color:#7c6870;margin-top:7px;white-space:pre-wrap;overflow-wrap:anywhere}
+.wish-item-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
+.wish-item-actions button{width:auto;margin:0;padding:8px 10px;font-size:12px;border-radius:10px}
+.wish-item-actions a{display:inline-block;padding:8px 10px;border-radius:10px;background:#fceaf1;color:#98516c;text-decoration:none;font-size:12px;font-weight:800}
+.wish-empty{padding:18px 12px;text-align:center;color:#a17e8c;background:#fff;border:1px dashed #e8bdcd;border-radius:13px;font-size:13px;line-height:1.7}
+.wish-private{font-size:11px;color:#987f88;line-height:1.6;margin-top:10px}
+@media(max-width:420px){.wish-actions{grid-template-columns:1fr}.wish-tools{align-items:flex-start;flex-direction:column}}
+
+
+/* 開播公告：置頂醒目但維持薔薇品牌質感 */
+.live-announcement{position:relative;overflow:hidden;margin:2px 0 16px;padding:17px 15px 16px;border:2px solid #e75b78;border-radius:20px;background:linear-gradient(125deg,#b92752 0%,#e94f70 52%,#f28b72 100%);color:#fff;text-align:center;box-shadow:0 8px 20px #b9275238, inset 0 0 0 3px #ffffff30}
+.live-announcement:before,.live-announcement:after{content:"🌹";position:absolute;top:9px;font-size:24px;opacity:.9}
+.live-announcement:before{left:10px}.live-announcement:after{right:10px}
+.live-announcement h2{margin:0 28px 9px;font-size:20px;line-height:1.35;letter-spacing:.5px;color:#fff}
+.live-announcement .announce-time{display:block;margin:5px auto;padding:8px 10px;border-radius:12px;background:#fff2;color:#fff;font-size:15px;font-weight:800;line-height:1.55}
+.live-announcement .announce-blessing{margin:10px 0 0;font-size:14px;font-weight:800;line-height:1.6;color:#fff8e9}
+.live-announcement small{display:block;font-size:11px;font-weight:500;opacity:.94;line-height:1.45}
+@media(max-width:420px){.live-announcement h2{font-size:18px}.live-announcement .announce-time{font-size:14px}}
 </style>
 </head>
 <body>
 <main>
+  <section class="live-announcement" aria-label="潘哆啦直播開播公告">
+    <h2>🌹 潘哆啦的直播許願區 🌹<small>Pandora’s Live Shopping Wish List</small></h2>
+    <div class="announce-time">📣 開播公告時間：平日晚上 8:00～10:30<small>Weekdays · 8:00 PM–10:30 PM</small></div>
+    <div class="announce-time">🎀 假日隨機開播<small>Random live sessions on holidays</small></div>
+    <p class="announce-blessing">祝您蝦拼愉快・天天開心・好運旺旺來 ♡<small>Happy shopping, joy every day, and may good luck follow you!</small></p>
+  </section>
+  <section class="section wish-panel" aria-labelledby="wish-title">
+    <h2 class="section-title" id="wish-title">🌹 直播間掛車許願區 <small class="bilingual-en">Live Shopping Wish List</small></h2>
+    <p class="wish-intro">看到喜歡的商品、想請潘哆啦直播掛車？把願望記下來，我會在自己的清單裡整理查看。<br><span class="bilingual-en">Have a product request for the live stream? Save it here and I can review it in my personal list.</span></p>
+    <form id="wishForm">
+      <label class="wish-label" for="wishProduct">商品名稱／Product name</label>
+      <input class="wish-field" id="wishProduct" maxlength="100" placeholder="例如：迷你除濕機" required>
+      <label class="wish-label" for="wishUrl">蝦皮商品連結（選填）／Shopee link (optional)</label>
+      <input class="wish-field" id="wishUrl" type="url" inputmode="url" placeholder="https://shopee.tw/...">
+      <label class="wish-label" for="wishNote">規格、顏色或其他需求（選填）／Details (optional)</label>
+      <textarea class="wish-field wish-area" id="wishNote" maxlength="500" placeholder="想要的款式、顏色、預算或其他備註..."></textarea>
+      <div class="wish-actions">
+        <button class="wish-btn main" id="wishSave" type="submit">儲存這筆許願 <small>Save request</small></button>
+        <button class="wish-btn" id="wishCancel" type="button" hidden>取消編輯／Cancel</button>
+      </div>
+      <div class="status" id="wishStatus" role="status" aria-live="polite"></div>
+    </form>
+    <div class="wish-tools"><span>🌷 我的許願清單／My saved wishes</span><span id="wishCount">0 筆／0 saved</span></div>
+    <div class="wish-list" id="wishList"><div class="wish-empty">目前還沒有許願，先新增一筆吧！<br>No requests saved yet. Add your first wish above.</div></div>
+    <p class="wish-private">🔒 私人資料說明：清單只儲存在目前裝置的這個瀏覽器，不會同步到其他手機或電腦，也不會自動傳送給訪客。請在你自己的管理裝置查看。<br><span class="bilingual-en">Privacy: wishes are stored only in this browser on this device. They are not synced to other devices or shared with visitors.</span></p>
+  </section>
+
   <header class="hero">
     <div class="mascot" aria-label="潘哆啦">🎀🛍️</div>
     <h1>潘哆啦的百寶鑲</h1>
@@ -202,6 +270,9 @@ main:after{content:"🛍️ 好物分享";bottom:-13px;right:14px;background:#ff
       <div><b>優惠券使用提醒</b><br>93 折社群優惠券可透過上方商品連結自動轉換器操作；轉換後點擊商品連結即可套用優惠券／前往領券。每日 0 點更新，限用五張，數量有限，用完為止。實際是否成功套用及適用資格，請以蝦皮頁面與結帳畫面顯示為準。<small class="bilingual-en">Use the product link converter above to access the 7% off community coupon. After conversion, tap the product link to apply the coupon or open the claim page. Refreshed daily at 00:00. Limited to five uses; available while supplies last. Final eligibility and application are subject to what Shopee displays at checkout.</small></div>
     </div>
   </section>
+
+
+
 
 
   <section class="section" aria-label="潘哆啦百寶鑲直播間">
@@ -275,6 +346,9 @@ main:after{content:"🛍️ 好物分享";bottom:-13px;right:14px;background:#ff
     <p class="hint">首月免費資格、訂閱費用、自動續訂與蝦幣領取期限，請以蝦皮 App 內活動頁及會員條款為準。</p>
     <p class="bilingual-en">Free-trial eligibility, subscription fees, auto-renewal and coin redemption deadlines are subject to Shopee App offers and membership terms.</p>
   </section>
+
+
+
 
   <section class="section" aria-label="雙12限量優惠券">
     <a class="coupon-button" style="background:linear-gradient(135deg,#d73545,#9f1429);box-shadow:0 6px 16px #9f142930" href="https://s.shopee.tw/50b0UNpzEQ" target="_self" rel="noopener noreferrer">
@@ -499,6 +573,43 @@ document.getElementById('make').addEventListener('click',()=>{
 document.getElementById('clear').addEventListener('click',()=>{
   src.value='';results.innerHTML='';count.textContent='0';count.style.color='';status.textContent='已清除，可以貼上下一批網址。';src.focus();
 });
+
+// 直播間掛車許願區：使用本機 localStorage 保存，僅此瀏覽器可見，不會上傳伺服器。
+(()=>{
+ const KEY='pandora_live_wishlist_v1';
+ const form=document.getElementById('wishForm'); if(!form)return;
+ const product=document.getElementById('wishProduct'), url=document.getElementById('wishUrl'), note=document.getElementById('wishNote');
+ const list=document.getElementById('wishList'), count=document.getElementById('wishCount'), status=document.getElementById('wishStatus'), cancel=document.getElementById('wishCancel'), save=document.getElementById('wishSave');
+ let wishes=[], editing=null;
+ try{const raw=localStorage.getItem(KEY);wishes=raw?JSON.parse(raw):[];if(!Array.isArray(wishes))wishes=[];}catch(e){wishes=[];status.textContent='瀏覽器無法讀取儲存資料，請確認未停用網站儲存功能。';}
+ const persist=()=>{try{localStorage.setItem(KEY,JSON.stringify(wishes));return true}catch(e){status.textContent='儲存失敗：請確認裝置儲存空間及瀏覽器設定。';return false}};
+ const reset=()=>{form.reset();editing=null;cancel.hidden=true;save.innerHTML='儲存這筆許願 <small>Save request</small>'};
+ const safeLink=(value)=>{try{const u=new URL(value);return ['https:'].includes(u.protocol)&&(/(^|\.)shopee\.tw$/i.test(u.hostname))?u.href:''}catch(e){return ''}};
+ const render=()=>{
+  count.textContent=wishes.length+' 筆／'+wishes.length+' saved'; list.replaceChildren();
+  if(!wishes.length){const empty=document.createElement('div');empty.className='wish-empty';empty.textContent='目前還沒有許願，先新增一筆吧！／No requests saved yet.';list.append(empty);return}
+  wishes.slice().sort((a,b)=>b.created-a.created).forEach(item=>{
+   const card=document.createElement('article');card.className='wish-item'+(item.done?' done':'');
+   const head=document.createElement('div');head.className='wish-item-head';const title=document.createElement('div');title.className='wish-item-title';title.textContent=(item.done?'✓ ':'🌹 ')+item.name;head.append(title);card.append(head);
+   const meta=document.createElement('div');meta.className='wish-meta';meta.textContent=new Date(item.created).toLocaleString('zh-TW');card.append(meta);
+   if(item.note){const detail=document.createElement('div');detail.className='wish-note';detail.textContent=item.note;card.append(detail)}
+   const actions=document.createElement('div');actions.className='wish-item-actions';
+   if(item.url){const link=document.createElement('a');link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='查看商品 ↗';actions.append(link)}
+   const done=document.createElement('button');done.className='wish-btn';done.type='button';done.textContent=item.done?'恢復待處理':'標記已處理';done.addEventListener('click',()=>{item.done=!item.done;if(persist())render()});actions.append(done);
+   const edit=document.createElement('button');edit.className='wish-btn';edit.type='button';edit.textContent='編輯';edit.addEventListener('click',()=>{editing=item.id;product.value=item.name;url.value=item.url||'';note.value=item.note||'';cancel.hidden=false;save.innerHTML='更新許願 <small>Update request</small>';product.focus();status.textContent='正在編輯這筆許願。'});actions.append(edit);
+   const del=document.createElement('button');del.className='wish-btn danger';del.type='button';del.textContent='刪除';del.addEventListener('click',()=>{if(confirm('確定刪除這筆許願嗎？')){wishes=wishes.filter(x=>x.id!==item.id);if(persist())render()}});actions.append(del);
+   card.append(actions);list.append(card);
+  });
+ };
+ form.addEventListener('submit',e=>{e.preventDefault();const name=product.value.trim();if(!name){status.textContent='請填寫商品名稱。';return}const rawUrl=url.value.trim();const clean=rawUrl?safeLink(rawUrl):'';if(rawUrl&&!clean){status.textContent='請輸入有效的蝦皮商品網址（shopee.tw）。';return}
+  if(editing){const item=wishes.find(x=>x.id===editing);if(item){item.name=name;item.url=clean;item.note=note.value.trim();}}
+  else wishes.push({id:(Date.now().toString(36)+Math.random().toString(36).slice(2,8)),name,url:clean,note:note.value.trim(),created:Date.now(),done:false});
+  if(persist()){reset();render();status.textContent='已儲存！這筆許願已加入你的私人清單。／Saved to your private list.'}
+ });
+ cancel.addEventListener('click',()=>{reset();status.textContent='已取消編輯。'});
+ render();
+})();
+
 </script>
 </body>
 </html>
