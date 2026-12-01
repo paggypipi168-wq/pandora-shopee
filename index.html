@@ -210,6 +210,28 @@ main:after{content:"🛍️ 好物分享";bottom:-13px;right:14px;background:#ff
 .live-announcement .announce-blessing{margin:10px 0 0;font-size:14px;font-weight:800;line-height:1.6;color:#fff8e9}
 .live-announcement small{display:block;font-size:11px;font-weight:500;opacity:.94;line-height:1.45}
 @media(max-width:420px){.live-announcement h2{font-size:18px}.live-announcement .announce-time{font-size:14px}}
+
+<style>
+/* 70-item affiliate showcase */
+.product-showcase{margin:16px 0;border:1px solid #f0d3dc;border-radius:20px;background:#fff;padding:15px;box-shadow:0 5px 18px #b35b7610}
+.product-showcase h2{margin:0 0 7px;color:#a84e6d;font-size:19px}
+.product-intro{margin:0 0 12px;color:#8d7b74;font-size:12px;line-height:1.65}
+.product-tools{display:grid;gap:9px;margin-bottom:12px}
+.product-search{width:100%;padding:12px 13px;border:1px solid #e9cbd6;border-radius:12px;font:14px system-ui,sans-serif}
+.product-filters{display:flex;gap:7px;overflow-x:auto;padding:2px 0 5px}
+.product-filter{white-space:nowrap;width:auto;margin:0;padding:8px 11px;border-radius:999px;background:#fff0f5;color:#99536d;border:1px solid #efc6d5;font-size:12px}
+.product-filter.active{background:#bd5c83;color:#fff;border-color:#bd5c83}
+.product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.product-card{overflow:hidden;border:1px solid #f0d5df;border-radius:14px;background:#fff;min-width:0}
+.product-card img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;background:#fff4f7}
+.product-card-body{padding:9px}
+.product-card-title{font-size:12px;line-height:1.55;color:#624650;min-height:56px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.product-card-cat{font-size:10px;color:#a17e8c;margin:5px 0}
+.product-buy{display:block;text-align:center;margin-top:8px;padding:9px 6px;border-radius:9px;background:linear-gradient(135deg,#df8eac,#bd5c83);color:#fff;text-decoration:none;font-size:12px;font-weight:850}
+.product-count{font-size:12px;color:#8d7b74;margin:8px 0 0}
+@media(min-width:560px){.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+
 </style>
 </head>
 <body>
@@ -247,6 +269,18 @@ main:after{content:"🛍️ 好物分享";bottom:-13px;right:14px;background:#ff
     <div class="sub">蝦皮智慧優惠連結中心<small class="bilingual-en">Shopee Smart Shopping &amp; Deals</small></div>
     <div class="tagline">潘哆啦陪你一起挖掘生活好物 ♡<small class="en-line">Discover everyday finds with Pandora</small></div>
   </header>
+
+
+<section class="product-showcase" id="productShowcase" aria-label="70件蝦皮導購商品">
+  <h2>🌹 潘哆啦精選｜70件好物導購</h2>
+  <p class="product-intro">商品圖片＋商品名稱，點擊「立即逛蝦皮」即可前往商品頁。連結使用本頁已設定的分潤帳號輪替產生。</p>
+  <div class="product-tools">
+    <input class="product-search" id="productSearch" type="search" placeholder="🔎 搜尋商品名稱…">
+    <div class="product-filters" id="productFilters"></div>
+  </div>
+  <div class="product-grid" id="productGrid"></div>
+  <p class="product-count" id="productCount">共 70 件精選商品</p>
+</section>
 
   <section class="coupon-converter" aria-labelledby="convert-title">
     <h2 id="convert-title">限量 93 折社群推廣券 <small class="en-line">Limited 7% OFF Community Coupon</small></h2>
@@ -609,6 +643,49 @@ document.getElementById('clear').addEventListener('click',()=>{
  cancel.addEventListener('click',()=>{reset();status.textContent='已取消編輯。'});
  render();
 })();
+
+
+// 70件蝦皮商品導購卡：圖片使用商品搜尋回傳的 Shopee 圖片識別碼。
+const pandoraProducts = [{"category": "居家收納", "name": "大尺寸超優惠🔥免安裝折疊收納箱 收納櫃 置物櫃 儲物櫃可折疊 開門式儲物櫃 衣服玩具整理箱 多層收納櫃 帶輪零食折疊櫃", "image": "tw-11134207-7ra0i-mblugh7ybe9w14", "itemid": 27928621655, "shopid": 9843685}, {"category": "居家收納", "name": "多功能摺疊收納櫃💖收納櫃 免安裝折疊收納箱 可折疊 整理箱 開門式儲物櫃 多功能衣服玩具 多層收納櫃 衣物帶輪零食折疊櫃", "image": "tw-11134207-820lf-mnccnvbydxc68d", "itemid": 41212731474, "shopid": 62521566}, {"category": "居家收納", "name": "免安裝折疊收納櫃 折疊收納箱 儲物櫃 折疊收納箱 簡易安裝櫃 收納櫃 衣服收納櫃 衣櫥 兒童臥室儲物櫃", "image": "tw-11134207-820l4-mp0ojwv1ay31fc", "itemid": 27693243127, "shopid": 1495282931}, {"category": "居家收納", "name": "雙開門附萬向輪【台灣公司貨】折疊收納櫃 雙開門收納櫃 置物櫃 收納箱 廚房收納櫃 摺疊收納箱 棉被衣物收納 衣服收納櫃", "image": "tw-11134207-7r991-lvk53ejc0xo957", "itemid": 26200545013, "shopid": 8776550}, {"category": "居家收納", "name": "【Sidol官方現貨】超窄框摺疊收納箱 大容量多層儲物櫃 免安裝整理箱 多功能書本衣服摺疊櫃子 開門式儲物櫃 磁吸門板", "image": "tw-11134207-81ztm-mhg9tcq1huyu6b", "itemid": 43619669497, "shopid": 1452004483}, {"category": "居家收納", "name": "台灣出貨🔥免運 大容量摺疊收納櫃 雙開門收納櫃 磁吸透明面板 折疊收納櫃 折疊收納箱 收納箱 多層 衣物玩具收納箱", "image": "tw-11134207-820l7-mo3vykdz1blv6d", "itemid": 53157801146, "shopid": 27033551}, {"category": "居家收納", "name": "免安裝折疊收納箱 摺疊收納櫃 衣物收納 收納櫃 可折疊 收納箱 摺疊櫃 多功能衣服玩具整理箱 多層收納櫃零食折疊櫃子", "image": "tw-11134207-820lf-mpt7o4m1z7678e", "itemid": 40574788463, "shopid": 1472011096}, {"category": "居家收納", "name": "🔥台湾出货 現貨收納櫃 捲簾摺疊櫃 折叠收納箱 折疊衣櫃 收納衣櫃 儲物櫃 防塵多層收納櫃 玩具收納箱 臥室衣物收納櫃", "image": "tw-11134207-820ld-mp8021mgbmrvc4", "itemid": 50253213841, "shopid": 1472011096}, {"category": "居家收納", "name": "五開門折疊收納箱 萬向輪 摺疊收納箱 衣服收納 三層收納櫃 衣櫃收納盒 衣服收納櫃", "image": "tw-11134207-7rasd-m4ec93ukksv121", "itemid": 28815024849, "shopid": 1376033162}, {"category": "居家收納", "name": "🔥台灣出貨🔥收納櫃 儲物櫃 折疊免安裝 透黑家用收納箱 客廳臥室多功能可摺疊櫃 免安裝零食衣服玩具收納櫃", "image": "sg-11134201-823rg-mp0r97l8i0ox58", "itemid": 57761605786, "shopid": 1772556524}, {"category": "廚房用品", "name": "碗盤收納箱🍽碗盤收納架 餐具瀝水 碗盤收納盒 碗筷收納盒 碗盤瀝水架 廚房收納架 碗盤收納 帶蓋碗籃 掀蓋碗籃 瀝水架", "image": "tw-11134207-7r98q-luyuy77591pyde", "itemid": 24178766957, "shopid": 62521566}, {"category": "廚房用品", "name": "碗盤收納架 碗盤置物架 碗盤瀝水架 餐具收納架 餐具收納櫃 餐具收納盒防塵瀝水架 瀝水架 置物盒 杯盤收納【台灣現貨】", "image": "tw-11134207-820la-mlg12lmqt4w2c9", "itemid": 27172945887, "shopid": 1031909207}, {"category": "廚房用品", "name": "清奢翻蓋碗盤收納盒 廚房收納 碗筷收納盒 瀝水收納盒 廚房 瀝水架 收納盒 收納箱 抽屜式瀝水盒【CC0650】", "image": "tw-11134207-81ztm-mghcfb5hj76404", "itemid": 43676002611, "shopid": 9638994}, {"category": "廚房用品", "name": "✨瀝水架 碗盤收納 碗盤收納架 餐具瀝水 奶瓶收納箱 碗筷收納盒 碗盤瀝水架 廚房收納架 碗盤收納 掀蓋瀝水架", "image": "tw-11134211-7rash-m57aq6i7h57a4a", "itemid": 26723956468, "shopid": 112463480}, {"category": "廚房用品", "name": "碗盤收納架🔥台灣現貨🔥廚房碗盤瀝水架 碗筷收納盒 碗碟瀝水架 碗架 收納櫃 收納盒 收納箱", "image": "tw-11134211-7r98z-lzabt6hycsgu32", "itemid": 13493318036, "shopid": 88472690}, {"category": "廚房用品", "name": "UFORE｜現貨隔日達｜碗盤收納架 餐具瀝水翻蓋收納櫃 碗盤收納盒 碗筷收納盒 碗盤瀝水架 廚房收納架 帶蓋碗籃 掀蓋碗", "image": "tw-11134207-7qul1-lhygfxxclscu15", "itemid": 23170814863, "shopid": 898627680}, {"category": "廚房用品", "name": "Mowu-家用廚房碗架可瀝水帶蓋雙層餐具碗櫃多功能塑料碗筷收納盒置物架 76XE", "image": "tw-11134201-7rbk4-m909hf60qp1510", "itemid": 29534923937, "shopid": 1490883195}, {"category": "廚房用品", "name": "【AOTTO】大容量廚房三層碗盤瀝水收納碗櫃(防塵防蟲 瀝水架 )", "image": "tw-11134207-820lg-mp0k855dvc3v0d", "itemid": 57361583135, "shopid": 176867018}, {"category": "廚房用品", "name": "筷子桶 筷子瀝水架｜質感簡約餐具瀝水架｜餐具瀝水盒×筷子瀝水盒×筷子收納盒×餐具收納盒", "image": "tw-11134207-7r990-lr5roen3n6qae7", "itemid": 25161758937, "shopid": 20711178}, {"category": "廚房用品", "name": "瀝水 瀝水籃 碗筷置物 收納《台灣現貨免運》帶蓋瀝水籃密封盒 食物器皿 家居保鮮盒 T173", "image": "37c1657aa4199d390eebe3e9bbb2f06a", "itemid": 13348970382, "shopid": 447580303}, {"category": "生活清潔", "name": "🧼 家事達人香氛垃圾袋 香茅清潔袋 小蒼蘭清潔袋 500g【為你好商行】防臭抗菌 厚實耐用不漏", "image": "tw-11134207-820l7-mnlwrqzszy8694", "itemid": 54359646434, "shopid": 252833992}, {"category": "生活清潔", "name": "台灣製造 洗多多清潔袋 3入裝【八角強化圓底 封底防漏】環保垃圾袋 芳香環保清潔袋 小蒼蘭清潔袋 薰衣草清潔袋", "image": "tw-11134207-820li-mo6mv9sdzx8me4", "itemid": 29183603866, "shopid": 227093062}, {"category": "生活清潔", "name": "台灣製造 洗多多清潔袋 3入裝 香茅清潔袋【八角強化圓底 封底防漏】香茅芳香清潔袋 環保垃圾袋", "image": "tw-11134207-7ra0j-mcsrtdkjxypr66", "itemid": 41503562531, "shopid": 227093062}, {"category": "生活清潔", "name": "台灣製造 洗多多清潔袋 3入裝【八角強化圓底 封底防漏】環保清潔袋 芳香環保清潔袋 花香清潔袋", "image": "tw-11134207-820lh-mofb16bmlrf088", "itemid": 26033184998, "shopid": 3433979}, {"category": "生活清潔", "name": "【蝦皮直營】菲力家族 超強度清潔袋 (大/中/小/超大/特超大) 奈米碳酸鈣 垃圾袋", "image": "sg-11134301-825aq-mv5vfy7s72f9dc", "itemid": 25544450221, "shopid": 50662979}, {"category": "生活清潔", "name": "【蝦皮直營】手提垃圾袋(100枚入組)黑色垃圾袋 背心垃圾袋 小垃圾袋 大垃圾袋 家用塑膠袋", "image": "sg-11134301-825zm-mlu4jmth2arz38", "itemid": 47707340069, "shopid": 50662979}, {"category": "生活清潔", "name": "【蝦皮直營】妙潔 防漏大師清潔袋 3捲入 垃圾袋 (SS/S/M/L) 掃除 居家清潔用", "image": "933cd8b6f1d623da3a29e99aa054f05c", "itemid": 28153858745, "shopid": 50662979}, {"category": "生活清潔", "name": "【蝦皮直營】驅塵氏 抗蟑防蠅清潔袋 垃圾袋 (平底封口) -尤加利", "image": "13d40bdc0da703e5482c287c633e6e43", "itemid": 27155988679, "shopid": 50662979}, {"category": "生活清潔", "name": "【蝦皮直營】妙潔 背心垃圾袋 3捲/入 大/中 防漏 清潔袋 掃除 廚房 居家用", "image": "2535021a94570835645faee0f6064696", "itemid": 24879453755, "shopid": 50662979}, {"category": "生活清潔", "name": "【蝦皮直營】台塑 垃圾袋 清潔袋 小/中/大可選(3入) 純新料 堅固耐用", "image": "sg-11134301-824id-metqe5ebvbpdf7", "itemid": 41370887325, "shopid": 50662979}, {"category": "浴室清潔", "name": "【蝦皮直營】黏貼式 拖把架 拖把夾 收納架 浴室收納架 免釘免打孔 Y095", "image": "sg-11134301-82615-mlpudmyish6w3d", "itemid": 46908132911, "shopid": 50662979}, {"category": "浴室清潔", "name": "台灣現貨 廚房浴室清潔刷 手持手柄 廚房清潔刷 菜瓜布 乾濕兩用 抗菌清潔刷 浴缸刷", "image": "tw-11134207-7qukw-ley4ryn3u81z74", "itemid": 3761543410, "shopid": 6077975}, {"category": "浴室清潔", "name": "台灣現貨 毛巾抹布收納塞 抹布架 毛巾架 毛巾塞 毛巾夾 廚房收納 浴室收納", "image": "tw-11134207-7qukw-lfnnj58qrcoadc", "itemid": 19875550001, "shopid": 55659334}, {"category": "浴室清潔", "name": "【現貨秒發免運】毛巾塞 抹布塞 毛巾架 毛巾夾 掛勾 掛架 毛巾收納 抹布收納", "image": "tw-11134207-7r98p-lqalpgcewooy1c", "itemid": 12348214083, "shopid": 6081424}, {"category": "浴室清潔", "name": "地板清潔刷 兩用清潔刷 長柄清潔刷 浴室清潔刷 牆角清潔刷 多功能清潔刷", "image": "tw-11134207-820l4-mqfmgfhk2a6la6", "itemid": 42429495673, "shopid": 1617912900}, {"category": "浴室清潔", "name": "強力去污浴缸刷 海綿擦 衛浴刷 清潔刷 強力刷 洗手台刷 手柄刷 浴室清潔刷", "image": "tw-11134207-7r98w-lstbf7vbwdfs54", "itemid": 368164645, "shopid": 6318501}, {"category": "浴室清潔", "name": "【台灣現貨】毛巾塞 收納塞 抹布塞 毛巾夾 掛勾 抹布收納 毛巾收納 廚房浴室收納", "image": "tw-11134207-820li-mlotg18odp1k20", "itemid": 13506830476, "shopid": 396683136}, {"category": "浴室清潔", "name": "【marna 日本】浴室清潔刷", "image": "tw-11134207-7rasm-m48dg6etyayz88", "itemid": 26521794153, "shopid": 152240521}, {"category": "浴室清潔", "name": "隔日到貨 毛巾塞 抹布塞 毛巾架 毛巾夾 掛勾 掛架 毛巾收納 抹布收納", "image": "tw-11134207-81ztp-mifqeetgs45c0a", "itemid": 12711440437, "shopid": 32587376}, {"category": "浴室清潔", "name": "MERCI 附發票 現貨 壁貼式抹布塞 免打孔 毛巾塞 抹布塞 毛巾抹布收納架", "image": "tw-11134207-23020-c1re416ujsnvfd", "itemid": 3151836515, "shopid": 44552280}, {"category": "3C配件", "name": "現貨99免運 短線 PD充電線 17公分 掛繩充電線 行動電源專用 TypeC to TypeC", "image": "tw-11134207-820li-mk22dmju639i17", "itemid": 56954453390, "shopid": 49752876}, {"category": "3C配件", "name": "隔日達【美國版】三合一編織充電線 Apple Watch磁吸充電 Type-C Lightning USB多頭數據線", "image": "tw-11134207-820lg-mq0at7uwfeod38", "itemid": 42032092390, "shopid": 34350582}, {"category": "3C配件", "name": "現貨 行動電源替換線 全方位自帶線 TypeC線 蘋果線 充電線 行充充電線", "image": "tw-11134207-820lc-mtovpha1vv2ed8", "itemid": 46511526903, "shopid": 1222186251}, {"category": "3C配件", "name": "宏晉 三合一智能數顯充電線 60W 快充 PD協議 Type-C 蘋果 Micro USB 尼龍編織線", "image": "tw-11134207-820lc-mr8jn85y330sd0", "itemid": 44369183799, "shopid": 8908342}, {"category": "3C配件", "name": "mini-usb 充電線 傳輸線 梯形 電源線 數據線 舊款設備供電線", "image": "tw-11134207-81zti-mes86dms1fd021", "itemid": 15228146564, "shopid": 429183356}, {"category": "3C配件", "name": "【蝦皮直營】X.LAB 4合1磁吸65W充電線 1米 多功能轉接 USB A Type C to C 蘋果快充線", "image": "sg-11134301-825zu-ml3e1nykqmf829", "itemid": 44467054567, "shopid": 50662979}, {"category": "3C配件", "name": "隔日達 行動電源專用短線16CM 60W掛繩充電線 Typec數據線 PD快充線", "image": "tw-11134207-820la-mlxa4vz1s5j934", "itemid": 46157284810, "shopid": 1333225791}, {"category": "3C配件", "name": "行動電源USB替換線 全方位自帶線 Type-C線 蘋果L線 數據線充電線", "image": "tw-11134207-7ra0u-mdd0jw54ltkv1e", "itemid": 26865596485, "shopid": 49652229}, {"category": "3C配件", "name": "行動電源USB替換線 行充全方位自帶線 TypeC線/蘋果L線 數據線", "image": "sg-11134201-824it-mpk7y0c3xlvl56", "itemid": 26945057478, "shopid": 1514979018}, {"category": "3C配件", "name": "四合一編織快充線 TypeC USB 適用 iPhone 三星 蘋果接頭 傳輸線", "image": "tw-11134207-7rasg-m29crw3jbsg546", "itemid": 28866692029, "shopid": 1982863}, {"category": "影音周邊", "name": "現貨速發 藍芽音響 磁吸喇叭 藍芽喇叭 手機支架 防水迷你音響", "image": "tw-11134207-820lh-mt16a1kc1k3lac", "itemid": 49611704875, "shopid": 866310072}, {"category": "影音周邊", "name": "隔日到貨 藍牙音響充電座手機支架 三合一多功能平板支架 旋轉折疊支架", "image": "tw-11134207-820li-mk2n5xq0cooybf", "itemid": 49555609011, "shopid": 348205460}, {"category": "影音周邊", "name": "低價秒殺 免藍牙即放即響 手機支架 追劇擴音器 感應無線音箱", "image": "sg-11134201-82588-mexwem09bxmr68", "itemid": 24497102469, "shopid": 864411463}, {"category": "影音周邊", "name": "現貨隔日達 全新第三代 炫光效藍牙喇叭 感應音響 四合一旋轉支架", "image": "sg-11134201-825aj-mt6qzifbhp1k07", "itemid": 55467904501, "shopid": 1239330466}, {"category": "影音周邊", "name": "隔日到貨藍芽音響 磁吸喇叭 手機支架 防水磁吸支架 迷你音響", "image": "tw-11134207-820l9-mt160yxlc0sg00", "itemid": 55911507601, "shopid": 1222186251}, {"category": "影音周邊", "name": "隔日到貨 磁吸支架藍牙喇叭 IPX6防水音響 磁吸手機架 360環繞", "image": "tw-11134207-820lg-modt0srodukt86", "itemid": 50610730870, "shopid": 1579007379}, {"category": "影音周邊", "name": "隔日達新款手機支架喇叭 炫光效藍牙喇叭 感應音響 四合一旋轉支架", "image": "sg-11134201-824i9-me81l2sekwlhdd", "itemid": 43567384657, "shopid": 1489908060}, {"category": "影音周邊", "name": "台灣出貨感應音響 新款藍牙多功能感應音響 旋轉手機支架 炫彩光圈", "image": "tw-11134207-820l8-mmfep20jc8ap24", "itemid": 49156493584, "shopid": 1384323031}, {"category": "影音周邊", "name": "全新第三代台灣現貨炫光效藍牙喇叭 感應音響 重低音 四合一旋轉支架", "image": "tw-11134207-820ld-mn2n4673shs183", "itemid": 26644706081, "shopid": 1655972890}, {"category": "影音周邊", "name": "藍芽喇叭 RGB喇叭 擴音喇叭 手機 mp3 手機支架喇叭", "image": "tw-11134207-81zti-micixbjpa41ud2", "itemid": 55553200912, "shopid": 3456000}, {"category": "家用電器", "name": "【蝦皮直營】KINYO 時尚輕巧吹風機 方便攜帶 自動斷電 兩段式控溫", "image": "sg-11134301-7reoq-m2kpsk1xpsyp42", "itemid": 29368161658, "shopid": 50662979}, {"category": "家用電器", "name": "【蝦皮直營】Electrolux 伊萊克斯 Z1233 吸塵器 CompactGO輕量集塵盒", "image": "dae1d7b06eed6aa2d9a9fda72b47e962", "itemid": 6748107684, "shopid": 116309859}, {"category": "家用電器", "name": "【蝦皮直營】聲寶等離子輕巧吹風機 大風量 正負離子吹風機 一年保固", "image": "sg-11134301-824jg-mfaqyi3h9jih96", "itemid": 41773192761, "shopid": 50662979}, {"category": "家用電器", "name": "現貨隔日達 暴力無刷吹塵機 雙渦輪增壓高速吹塵槍 手持吹塵機", "image": "sg-11134201-8258h-mvsjumutge0w08", "itemid": 29726888386, "shopid": 684973671}, {"category": "家用電器", "name": "【蝦皮直營】KINYO 輕巧負離子吹風機 方便攜帶 快乾迷你", "image": "sg-11134301-7rfhz-m3fuwdcsi4li13", "itemid": 29320448951, "shopid": 50662979}, {"category": "家用電器", "name": "獨贈濾網x6 檢驗合格一年保固 吸塵器 車用吸塵器 直立無線手持吸塵器", "image": "tw-11134207-7rbk0-m9xvp01b5w4m56", "itemid": 21355293030, "shopid": 4031525}, {"category": "家用電器", "name": "台灣現貨 測溫風速數位兩用風速計 冷氣風速風扇風速 GM816", "image": "tw-11134207-23030-yh9a1mvi6sov7f", "itemid": 13368659, "shopid": 4061410}, {"category": "家用電器", "name": "【蝦皮直營】歌林12吋雙層扇葉循環扇 電風扇 立扇桌扇", "image": "sg-11134301-7rfgb-m9gwsx5g2e8hf2", "itemid": 42500674677, "shopid": 50662979}, {"category": "家用電器", "name": "隔日達公司貨品牌保固 無線手持吸塵器 車用吸塵器 汽車吸塵器", "image": "tw-11134207-820lb-mrzipiaf6rk6bb", "itemid": 13653855972, "shopid": 174509650}, {"category": "家用電器", "name": "台灣專用插頭可調溫熱風槍 工業用熱風槍 熱縮膜熱縮套管", "image": "tw-11134207-820lc-mtq1l2tmqzgm36", "itemid": 20851794880, "shopid": 46130292}];
+const productGrid=document.getElementById('productGrid');
+const productFilters=document.getElementById('productFilters');
+const productSearch=document.getElementById('productSearch');
+const productCount=document.getElementById('productCount');
+const productCategories=['全部','居家收納','廚房用品','生活清潔','浴室清潔','3C配件','影音周邊','家用電器'];
+let selectedProductCategory='全部';
+function makeAffiliateProductUrl(item){
+  const original='https://shopee.tw/product/'+item.shopid+'/'+item.itemid;
+  const affiliateId=affiliateIds[(item.itemid % affiliateIds.length)];
+  return 'https://s.shopee.tw/an_redir?origin_link='+encodeURIComponent(original)+'&affiliate_id='+affiliateId;
+}
+function renderProductFilters(){
+  productFilters.replaceChildren();
+  productCategories.forEach(cat=>{
+    const b=document.createElement('button');
+    b.type='button';b.className='product-filter'+(cat===selectedProductCategory?' active':'');
+    b.textContent=cat;b.addEventListener('click',()=>{selectedProductCategory=cat;renderProductFilters();renderProducts();});
+    productFilters.append(b);
+  });
+}
+function renderProducts(){
+  const term=(productSearch.value||'').trim().toLowerCase();
+  const filtered=pandoraProducts.filter(p=>(selectedProductCategory==='全部'||p.category===selectedProductCategory)&&(!term||p.name.toLowerCase().includes(term)));
+  productGrid.replaceChildren();
+  filtered.forEach((p)=>{
+    const card=document.createElement('article');card.className='product-card';
+    const img=document.createElement('img');
+    img.src='https://down-tw.img.susercontent.com/file/'+p.image;
+    img.alt=p.name;img.loading='lazy';img.onerror=()=>{img.src='https://down-tw.img.susercontent.com/file/'+p.image;img.onerror=null;};
+    const body=document.createElement('div');body.className='product-card-body';
+    const title=document.createElement('div');title.className='product-card-title';title.textContent=p.name;
+    const cat=document.createElement('div');cat.className='product-card-cat';cat.textContent=p.category;
+    const a=document.createElement('a');a.className='product-buy';a.href=makeAffiliateProductUrl(p);a.target='_blank';a.rel='noopener noreferrer';a.textContent='🛒 立即逛蝦皮';
+    body.append(title,cat,a);card.append(img,body);productGrid.append(card);
+  });
+  productCount.textContent='顯示 '+filtered.length+' 件／共 '+pandoraProducts.length+' 件精選商品';
+}
+renderProductFilters();renderProducts();
+productSearch.addEventListener('input',renderProducts);
 
 </script>
 </body>
