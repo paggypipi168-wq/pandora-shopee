@@ -427,6 +427,12 @@ h1{color:#a85c76;letter-spacing:1.5px}
 <style id="pd-deals-style">
 #pd-deals{margin:12px 0 17px;padding:16px;border:1px solid #edd5e0;border-radius:20px;background:#fff6fa;color:#39252f;scroll-margin-top:12px;text-align:left}#pd-deals [hidden]{display:none!important}#pd-deals h2{margin:0;color:#692343;font-size:22px}#pd-deals .pd-deal-date{margin:4px 0 10px;font-size:12px;color:#754759}#pd-deals .pd-deal-intro{margin:5px 0 12px;font-size:14px}#pd-deals .pd-deal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#pd-deals article{border:1px solid #ead7e0;border-radius:14px;padding:12px;background:#fff;min-width:0;display:flex;flex-direction:column;align-items:flex-start}#pd-deals h3{font-size:17px;color:#732947;margin:0 0 5px}#pd-deals p{font-size:14px;line-height:1.55;margin:0 0 8px}#pd-deals ul{font-size:14px;padding-left:19px;margin:1px 0 8px;line-height:1.55}#pd-deals a{margin-top:auto;display:inline-flex;align-items:center;min-height:43px;border-radius:9px;padding:6px 11px;background:#7e2c53;color:white;text-decoration:none;font-size:14px;font-weight:700}#pd-deals a:focus-visible{outline:3px solid #e08eab;outline-offset:2px}#pd-deals .pd-deal-note{margin:10px 0 0;color:#6b4555;font-size:12px}#pd-deals .pd-deal-jump{margin:9px 0 0;background:#fae3ee;color:#6d2149}@media(max-width:590px){#pd-deals .pd-deal-grid{grid-template-columns:1fr}}
 </style>
+<style id="pd-double-style">
+#pd-double-coupon{background:#fce9f1;border:1px solid #e4bdcf;border-radius:14px;margin:10px 0 12px;padding:12px;scroll-margin-top:12px}
+#pd-double-coupon ol{padding-left:23px;margin:6px 0 9px;font-size:14px;line-height:1.65}
+#pd-double-coupon li{margin-bottom:4px}
+#productShowcase .pd-double-jump{display:inline-flex;align-items:center;min-height:40px;margin:0 0 8px;padding:5px 9px;color:#72224b;background:#f9e9f0;border-radius:9px;font-size:13px;font-weight:750}
+</style>
 </head>
 <body>
 <main>
@@ -443,6 +449,17 @@ h1{color:#a85c76;letter-spacing:1.5px}
   <h2 id="pd-deals-title">🎟️ 蝦皮領券與免運指南</h2>
   <p class="pd-deal-date">優惠資訊核對：2026/12/19（台灣時間）</p>
   <p class="pd-deal-intro">先看每張券的門檻，再到蝦皮領券。免運、直營券和 VIP 店券的適用條件不同。</p>
+  <aside id="pd-double-coupon" aria-labelledby="pd-double-title">
+    <h3 id="pd-double-title">✨ 賣場券＋蝦皮券，符合條件可一起用</h3>
+    <ol>
+      <li>點商品到蝦皮 App，在商品頁或賣場先領<strong>賣場優惠券</strong>。</li>
+      <li>再從下方活動頁找適用的<strong>蝦皮優惠券</strong>。</li>
+      <li>下單前，在結帳分別選「賣場優惠券」和「全站優惠券」。看到兩張都有套用，再確認付款金額。</li>
+    </ol>
+    <p>一般商品每間賣場限用 1 張賣場券；同筆結帳可搭配 1 張全站券，若另符合免運券條件也能選。蝦幣回饋不是現折。</p>
+    <p>要兩張券都符合商品、金額與帳號條件才有雙重優惠；導購網無法替客人領券或套券，實際以蝦皮 App 付款明細為準。</p>
+    <a href="https://help.shopee.tw/portal/4/article/79887" target="_blank" rel="noopener noreferrer">看蝦皮官方疊券規則 ↗</a>
+  </aside>
   <div class="pd-deal-grid">
     <article>
       <h3>🚚 店到店免運</h3>
@@ -518,7 +535,7 @@ h1{color:#a85c76;letter-spacing:1.5px}
     <div class="status" id="status" role="status" aria-live="polite"></div>
     <div class="notice">
       <div class="notice-icon">🎟️</div>
-      <div><b>優惠券使用提醒</b><br>93 折社群優惠券可透過上方商品連結自動轉換器操作；轉換後點擊商品連結即可套用優惠券／前往領券。每日 0 點更新，限用五張，數量有限，用完為止。實際是否成功套用及適用資格，請以蝦皮頁面與結帳畫面顯示為準。<small class="bilingual-en">Use the product link converter above to access the 7% off community coupon. After conversion, tap the product link to apply the coupon or open the claim page. Refreshed daily at 00:00. Limited to five uses; available while supplies last. Final eligibility and application are subject to what Shopee displays at checkout.</small></div>
+      <div><b>優惠券使用提醒</b><br>93 折社群優惠券可透過上方商品連結自動轉換器操作；轉換後點商品連結前往蝦皮；如果有符合資格的優惠券，請在 App 領取並於結帳選用。券量及更新時間依活動頁為準。實際是否成功套用及適用資格，請以蝦皮頁面與結帳畫面顯示為準。<small class="bilingual-en">Use the product link converter above to access the 7% off community coupon. After conversion, open the product in Shopee to check, claim, and select any eligible coupon at checkout. Availability and refresh times are set by Shopee. Final eligibility and application are subject to what Shopee displays at checkout.</small></div>
     </div>
   </section>
     <div class="announcement-coupon-links" aria-label="其他蝦皮優惠入口">
@@ -555,6 +572,7 @@ h1{color:#a85c76;letter-spacing:1.5px}
 <section class="product-showcase" id="productShowcase" aria-label="蝦皮精選商品導購">
   <h2>🌹 潘哆啦精選｜商品分類總覽</h2>
   <p class="product-intro">先選分類，再用細分類或關鍵字找商品。每頁 12 件；新加入的商品分別標示「蝦皮直營」及「品牌旗艦店」。商品價格、規格、庫存及優惠請以蝦皮商品頁為準。</p>
+  <a class="pd-double-jump" href="#pd-double-coupon">結帳前看看：賣場券＋蝦皮券怎麼一起用？ ↑</a>
   <div class="product-tools">
     <input class="product-search" id="productSearch" type="search" aria-label="搜尋全部商品名稱或分類" placeholder="🔎 想找什麼好物？輸入商品名稱…">
     <div class="product-filters" id="productFilters" aria-label="商品大分類"></div>
