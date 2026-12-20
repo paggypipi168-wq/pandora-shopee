@@ -476,6 +476,28 @@ h1{color:#a85c76;letter-spacing:1.5px}
 <style id="pd-direct-promo-style">
 .pd-promo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.pd-promo-card{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;align-items:center;background:#fff;border:1px solid #e7cdd9;border-radius:14px;padding:10px;min-width:0}.pd-promo-icon{font-size:22px}.pd-promo-card h3{margin:0;color:#5f2b47;font-size:15px;line-height:1.35}.pd-promo-card small{color:#6c4a5b;font-size:12px}.pd-promo-link{display:inline-flex;align-items:center;min-height:39px;color:#792a51;font-weight:700;font-size:14px}.pd-promo-link:focus-visible{outline:2px solid #752e54;outline-offset:2px}@media(max-width:480px){.pd-promo-grid{grid-template-columns:1fr}}
 </style>
+<style id="pd-hot20-style">
+#pd-hot20{margin:14px 0;padding:clamp(12px,3vw,22px);border:1px solid #e8cbd9;border-radius:22px;background:#fff4f8;scroll-margin-top:12px;color:#52233b}
+#pd-hot20 h2{margin:0 0 7px;font-size:clamp(23px,5vw,34px);color:#5b2543}
+#pd-hot20 p{margin:4px 0 9px;line-height:1.5}#pd-hot20-meta{font-size:13px;color:#6c475b}
+#pd-hot20 ol{margin:10px 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#pd-hot20 li{min-width:0;display:grid;grid-template-columns:34px 47px minmax(0,1fr) auto;gap:7px;align-items:center;background:#fff;border:1px solid #ebd7e1;border-radius:12px;padding:6px;scroll-margin-top:12px}
+#pd-hot20 .pd-hot20-no{font-size:15px;font-weight:800;color:#6b284b;text-align:center}
+#pd-hot20 img{width:47px;height:47px;object-fit:cover;border-radius:8px;background:#f9eaf0}
+#pd-hot20 h3{font-size:14px;margin:0;color:#50233a;line-height:1.3;overflow-wrap:anywhere}
+#pd-hot20 small{font-size:11px;color:#69465a;display:block}#pd-hot20 li a{min-height:44px;display:inline-flex;align-items:center;justify-content:center;background:#792d55;color:#fff;text-decoration:none;border-radius:9px;font-size:12px;font-weight:750;padding:0 8px;white-space:nowrap}
+#pd-hot20 a:focus-visible{outline:3px solid #511c36;outline-offset:3px}#pd-hot20 .pd-hot20-jump{color:#692446;font-weight:750;display:inline-block;padding:6px 0}
+@media(max-width:760px){#pd-hot20 ol{grid-template-columns:minmax(0,1fr);}}
+@media(max-width:350px){#pd-hot20 li{grid-template-columns:24px 40px minmax(0,1fr) auto;gap:4px;}#pd-hot20 img{width:40px;height:40px;}#pd-hot20 li a{padding:0 5px;}}
+</style>
+<section id="pd-hot20" aria-labelledby="pd-hot20-title">
+<h2 id="pd-hot20-title">🔥 熱門綜合排行榜 TOP 20</h2>
+<p>想補日用品，還是找個冬天用得到的好物？挑好就能直接到蝦皮逛。</p>
+<p id="pd-hot20-meta">依本站可買商品的蝦皮月銷量精選，兼顧品類與當季需求。非蝦皮全站官方排行榜。</p>
+<a class="pd-hot20-jump" href="#pd-hot20-rank-11">跳到第 11～20 名 ↓</a>
+<ol id="pd-hot20-list" aria-label="熱門商品排名"></ol>
+<noscript>請開啟 JavaScript 查看商品及購物連結。</noscript>
+</section>
 <section id="pd-front" aria-label="直營購物與優惠">
 <nav id="pd-front-choices" aria-label="首頁購物分頁" hidden>
   <button type="button" data-panel="direct" aria-pressed="true" aria-controls="shopeeDirectDeals">🛍️ 蝦皮直營好物</button>
@@ -1356,6 +1378,18 @@ const officialHomeTop100 = [{"category":"清潔用品","name":"【蝦皮直營�
 <script id="pd-direct-promo-script">
 (()=>{for(const a of document.querySelectorAll('a[data-pd-sku]'))a.href=makeAffiliateProductUrl({shopid:50662979,itemid:a.dataset.pdSku});
 const event=document.getElementById("pdDecSale");if(event){const parts=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).map(p=>[p.type,p.value]));const date=parts.year+"-"+parts.month+"-"+parts.day;event.hidden=date>event.dataset.day;if(date===event.dataset.day)document.getElementById("pdDecSaleLabel").textContent="12/25 今日活動";}})();
+</script>
+<script type="application/json" id="pd-hot20-data">{"checked":"2026-12-20","rows":[{"shopid":50662979,"itemid":27130257769,"name":"倍潔雅抽取式衛生紙｜150 抽×10 包","group":"紙品日用","monthly":38521},{"shopid":50662979,"itemid":44125318901,"name":"TTL 台酒泡麵｜花雕雞等口味","group":"美食飲品","monthly":37379},{"shopid":50662979,"itemid":26259293642,"name":"好惠買三層抽取式衛生紙｜100 抽×12 包","group":"紙品日用","monthly":29016},{"shopid":50662979,"itemid":26681176820,"name":"統一滿漢大餐｜碗裝／袋裝","group":"美食飲品","monthly":21429},{"shopid":50662979,"itemid":49006981018,"name":"春風抽取式廚房紙巾｜120 抽×3 包","group":"紙品日用","monthly":8502},{"shopid":50662979,"itemid":53009899514,"name":"白鴿天然抗菌洗衣精｜3500g","group":"清潔保養","monthly":7239},{"shopid":50662979,"itemid":44662612548,"name":"來一客杯麵｜12 杯／箱","group":"美食飲品","monthly":6419},{"shopid":50662979,"itemid":43667061265,"name":"X.LAB 充電傳輸編織線","group":"3C 周邊","monthly":6326},{"shopid":50662979,"itemid":44859928642,"name":"毛寵淨寵物尿布墊｜尺寸任選","group":"寵物用品","monthly":5119},{"shopid":50662979,"itemid":44413108573,"name":"ARIEL 洗衣精補充包｜1690g","group":"清潔保養","monthly":4372},{"shopid":50662979,"itemid":24429452391,"name":"毛寶香滿室地板清潔劑","group":"清潔保養","monthly":3258},{"shopid":50662979,"itemid":55507399934,"name":"透明整理箱｜多入組","group":"居家收納","monthly":2504},{"shopid":50662979,"itemid":24433788537,"name":"海太巧克力脆皮蛋糕｜4 入","group":"美食飲品","monthly":2357},{"shopid":50662979,"itemid":53901681235,"name":"DTAudio 60W 編織充電線","group":"3C 周邊","monthly":1927},{"shopid":50662979,"itemid":56504716429,"name":"VID 緯度一件式連身雨衣","group":"戶外雨具","monthly":1148},{"shopid":50662979,"itemid":57812218754,"name":"Glasslock 強化玻璃保鮮盒","group":"廚房餐飲","monthly":529},{"shopid":50662979,"itemid":53911136250,"name":"BOACUP 陶瓷保冷保溫雙飲杯","group":"廚房餐飲","monthly":392},{"shopid":50662979,"itemid":29567462312,"name":"DTAudio 多孔萬國旅行充","group":"3C 周邊","monthly":125},{"shopid":50662979,"itemid":25647998625,"name":"反光反向自動傘｜10 骨／32 骨","group":"戶外雨具","monthly":28},{"shopid":453283526,"itemid":53953921670,"name":"迪卡儂女款刷毛航海外套 Sailing 100","group":"秋冬穿搭","monthly":16}]}</script>
+<script id="pd-hot20-script">
+(()=>{const data=JSON.parse(document.getElementById('pd-hot20-data').textContent);const catalog=new Map(pandoraProducts.map(p=>[p.shopid+':'+p.itemid,p]));const ol=document.getElementById('pd-hot20-list');const fmt=new Intl.NumberFormat('zh-TW');
+document.getElementById('pd-hot20-meta').append('｜更新：'+data.checked+'（台灣）');
+data.rows.forEach((r,i)=>{const p=catalog.get(r.shopid+':'+r.itemid);if(!p)return;const li=document.createElement('li');li.id='pd-hot20-rank-'+(i+1);
+const num=document.createElement('span');num.className='pd-hot20-no';num.textContent=String(i+1).padStart(2,'0');
+const pic=document.createElement('img');pic.src='https://down-tw.img.susercontent.com/file/'+p.image;pic.alt='';pic.loading='lazy';pic.decoding='async';pic.onerror=()=>{pic.style.visibility='hidden';};
+const info=document.createElement('div');const name=document.createElement('h3');name.textContent=r.name;const desc=document.createElement('small');desc.textContent=r.group+'・月銷 '+fmt.format(r.monthly);info.append(name,desc);
+const a=document.createElement('a');a.href=makeAffiliateProductUrl(p);a.rel='sponsored noopener noreferrer';a.textContent='去蝦皮 ↗';a.setAttribute('aria-label','去蝦皮看 '+r.name);li.append(num,pic,info,a);ol.append(li);});
+if(/^#pd-hot20(?:-rank-\d+)?$/.test(location.hash))requestAnimationFrame(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView({block:'start'}));
+})();
 </script>
 </body>
 </html>
