@@ -458,6 +458,13 @@ h1{color:#a85c76;letter-spacing:1.5px}
 @media(prefers-reduced-motion:reduce){.welcome-marquee-track{display:block;width:auto}.welcome-marquee-track span{display:block;white-space:normal;padding:0 12px;text-align:center}.welcome-marquee-track span[aria-hidden=true]{display:none}}
 </style>
 <style id="pd-compact-style">
+#pd-flash-live[hidden]{display:none!important}#pd-flash-live p{font-size:12px;margin:.3rem 0}#pd-flash-live .pd-sale-grid{margin:0 0 8px}#pd-flash-live .pd-promo-card{grid-template-columns:minmax(0,1fr)}
+
+#pd-live-video{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 10px}
+#pd-live-video a{display:grid;place-content:center;text-align:center;text-decoration:none;border-radius:12px;min-height:54px;padding:4px;color:white;background:#713455;font-size:15px;font-weight:700}
+#pd-live-video a:first-child{background:#51314f}#pd-live-video small{display:block;font-size:11px;font-weight:500;margin-top:2px}
+#pdDirectFeatured [data-checked]{font-size:12px;color:#654557;margin:.25rem 0}
+
 main .pd-compact-hide{display:none!important} .pd-compact-hero{padding:20px clamp(16px,5vw,34px);background:linear-gradient(115deg,#fff2f5,#f9e1e8);color:#492338;border-radius:20px;margin:8px 0 12px}.pd-compact-brand{display:flex;align-items:center;gap:7px}.pd-compact-brand p{font-size:13px;letter-spacing:.08em;font-weight:700;margin:0}.pd-compact-hero h1{margin:6px 0 2px;font-size:clamp(24px,6.4vw,37px);color:#552440;line-height:1.2}.pd-compact-hero>p{margin:7px 0 2px;font-size:14px}.pd-compact-hero>small,.pd-compact-en{display:block;color:#6a4257;font-size:12px}.pd-compact-en{margin:3px 0 7px}
 #pd-compact-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:0 0 14px}#pd-compact-nav a{display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;text-decoration:none;color:#54273e;background:#fff;border:1px solid #e8cdd9;border-radius:11px;padding:7px 3px;min-height:50px;font-size:clamp(11px,3.03vw,15px);line-height:1.25}#pd-compact-nav a small{font-size:10px;font-weight:500;margin-top:3px}#pd-compact-nav a[aria-current="page"]{background:#7a3458;color:#fff;border-color:#7a3458}
 #pd-hot20{padding:13px!important;margin:0 0 14px!important;background:#fff!important}#pd-hot20 h2{font-size:clamp(19px,5.2vw,27px);margin:0;color:#572941}#pd-hot20 p{margin:3px 0 7px}#pd-hot20-meta{font-size:11px;color:#68495a}.pd-compact-pages{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:7px;margin:8px 0}.pd-compact-pages[hidden]{display:none}.pd-compact-pages :is(button,select){border-radius:9px;min-height:44px;font:inherit;font-size:13px;color:#5b2b45;background:#fff;border:1px solid #e4c4d4;text-align:center}.pd-compact-pages button:not(:disabled){cursor:pointer}.pd-compact-pages button:disabled{opacity:.45}#pd-hot20-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-hot20-list li{grid-template-columns:27px 40px minmax(0,1fr) auto;padding:6px 7px;gap:7px;min-height:53px}#pd-hot20-list img{width:40px;height:40px}#pd-hot20-list li h3{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;line-height:1.25;margin:0}#pd-hot20-list li a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:56px;padding:3px 5px;font-size:12px}
@@ -476,13 +483,17 @@ main .pd-compact-hide{display:none!important} .pd-compact-hero{padding:20px clam
  <p>慢慢逛，找到剛剛好的好物。</p>
  <small lang="en">Pandora’s Picks · Find a little something for your day.</small>
 </header>
+<section id="pd-live-video" aria-label="短影音與直播">
+ <a href="https://s.shopee.tw/AKcWqdbhGP" rel="noopener noreferrer"><b>🎬 看短影音</b><small lang="en">Watch Videos</small></a>
+ <a href="https://collshp.com/674531?view=storefront" rel="noopener noreferrer"><b>🔴 進直播間</b><small lang="en">Watch Live</small></a>
+</section>
 <nav id="pd-compact-nav" aria-label="主選單">
  <a href="#pd-hot100" data-view="hot"><b>🔥 熱門 TOP 100</b><small lang="en">Top Picks</small></a>
  <a href="#shopeeDirectDeals" data-view="direct"><b>🛍️ 蝦皮直營</b><small lang="en">Shopee Direct</small></a>
  <a href="#pd-deals" data-view="deals"><b>🎟️ 優惠券</b><small lang="en">Vouchers</small></a>
  <a href="#productShowcase" data-view="catalog"><b>🔎 商品分類</b><small lang="en">Categories</small></a>
  <a href="#pd-brand-pages" data-view="brands"><b>🌷 品牌商城</b><small lang="en">Brand Stores</small></a>
- <a href="#pd-compact-more" data-view="more"><b>🐾 直播・貼圖</b><small lang="en">Live &amp; Stickers</small></a>
+ <a href="#pd-compact-more" data-view="more"><b>🐾 貼圖・更多</b><small lang="en">Stickers &amp; More</small></a>
 </nav>
 <style id="pd-direct-promo-style">
 .pd-promo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.pd-promo-card{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;align-items:center;background:#fff;border:1px solid #e7cdd9;border-radius:14px;padding:10px;min-width:0}.pd-promo-icon{font-size:22px}.pd-promo-card h3{margin:0;color:#5f2b47;font-size:15px;line-height:1.35}.pd-promo-card small{color:#6c4a5b;font-size:12px}.pd-promo-link{display:inline-flex;align-items:center;min-height:39px;color:#792a51;font-weight:700;font-size:14px}.pd-promo-link:focus-visible{outline:2px solid #752e54;outline-offset:2px}@media(max-width:480px){.pd-promo-grid{grid-template-columns:1fr}}
@@ -524,7 +535,7 @@ main .pd-compact-hide{display:none!important} .pd-compact-hero{padding:20px clam
     <p>選分類，每頁 12 件。<small class="pd-compact-en" lang="en">Choose a category.</small></p>
     <nav class="official-category-nav" aria-label="蝦皮直營商品分類">
       <a href="#pdDirectFeatured">✨ 直營主打</a>
-      <a href="#pdDirectFlash">⚡ 商品特賣</a>
+      <a href="#pdDirectFlash">⚡ 每日特賣</a>
       <a href="#officialTop100">🥤 零食飲品</a>
       <a href="#officialHomeTop100">🏡 居家生活</a>
       <a href="#officialPaperTop100">🧻 紙品日用</a>
@@ -535,22 +546,32 @@ main .pd-compact-hide{display:none!important} .pd-compact-hero{padding:20px clam
 <!-- PD-DIRECT-FEATURED:BEGIN -->
 <section class="product-showcase pd-promo-shelf" id="pdDirectFeatured" aria-label="蝦皮直營主打商品">
 <h2>✨ 蝦皮直營主打商品</h2>
-<p class="product-intro">從蝦皮直營精選中挑幾樣補貨好物。價格與庫存以蝦皮商品頁為準。</p>
-<p><a id="pd-direct-original-picks" href="https://s.shopee.tw/5LENaRBo6j" class="pd-promo-link" target="_blank" rel="noopener noreferrer">🛍️ 進蝦皮直營主打賣場 ↗</a></p>
-<div class="pd-promo-grid"><article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🫒</span><div><small>廚房餐飲</small><h3>Ondoliva 冷壓初榨橄欖油</h3><a class="pd-promo-link" data-pd-sku="45155624203" href="https://shopee.tw/product/50662979/45155624203">查看商品 →</a></div></article>
-<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🥛</span><div><small>零食飲品</small><h3>初鹿牧場保久乳</h3><a class="pd-promo-link" data-pd-sku="43477467637" href="https://shopee.tw/product/50662979/43477467637">查看商品 →</a></div></article>
-<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🍟</span><div><small>零食飲品</small><h3>Calbee 北海道薯條三兄弟</h3><a class="pd-promo-link" data-pd-sku="57660486188" href="https://shopee.tw/product/50662979/57660486188">查看商品 →</a></div></article>
-<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🧻</span><div><small>紙品日用</small><h3>Nepia 妮飄柔軟保濕衛生紙</h3><a class="pd-promo-link" data-pd-sku="40622421977" href="https://shopee.tw/product/50662979/40622421977">查看商品 →</a></div></article>
-<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🧺</span><div><small>居家生活</small><h3>Kapod 4 合 1 洗衣膠囊</h3><a class="pd-promo-link" data-pd-sku="45009780022" href="https://shopee.tw/product/50662979/45009780022">查看商品 →</a></div></article>
-<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🥤</span><div><small>廚房餐飲</small><h3>BLACK HAMMER 不鏽鋼雙飲杯</h3><a class="pd-promo-link" data-pd-sku="50460348507" href="https://shopee.tw/product/50662979/50460348507">查看商品 →</a></div></article>
-<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🍼</span><div><small>母嬰用品</small><h3>幫寶適極上守護拉拉褲</h3><a class="pd-promo-link" data-pd-sku="42661471154" href="https://shopee.tw/product/50662979/42661471154">查看商品 →</a></div></article>
-<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🐾</span><div><small>寵物用品</small><h3>御天犬狗零食量販包</h3><a class="pd-promo-link" data-pd-sku="50654961749" href="https://shopee.tw/product/50662979/50654961749">查看商品 →</a></div></article></div>
-
+<p class="product-intro" data-checked="2026-12-21">12/21 查核｜價格與庫存以蝦皮為準。</p>
+<p><a id="pd-direct-original-picks" href="https://s.shopee.tw/5LENaRBo6j" class="pd-promo-link" target="_blank" rel="noopener noreferrer">逛直營賣場 ↗</a></p>
+<!-- PD-DAILY-PICKS:BEGIN -->
+<div class="pd-promo-grid"><article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🧤</span><div><small>冬季保暖</small><h3>小白兔暖暖包</h3><a class="pd-promo-link" data-pd-sku="49418609398" href="https://shopee.tw/product/50662979/49418609398">去蝦皮 →</a></div></article>
+<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🍲</span><div><small>冬季鍋物</small><h3>海底撈湯包／冬粉</h3><a class="pd-promo-link" data-pd-sku="25786898132" href="https://shopee.tw/product/50662979/25786898132">去蝦皮 →</a></div></article>
+<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🥣</span><div><small>冬季熱湯</small><h3>康寶中式濃湯</h3><a class="pd-promo-link" data-pd-sku="24542563824" href="https://shopee.tw/product/50662979/24542563824">去蝦皮 →</a></div></article>
+<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🥤</span><div><small>冬季外出</small><h3>FUJI-GRACE 彈跳保溫瓶</h3><a class="pd-promo-link" data-pd-sku="29829032976" href="https://shopee.tw/product/50662979/29829032976">去蝦皮 →</a></div></article>
+<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🧻</span><div><small>紙品日用</small><h3>好惠買三層抽取式衛生紙</h3><a class="pd-promo-link" data-pd-sku="26259293642" href="https://shopee.tw/product/50662979/26259293642">去蝦皮 →</a></div></article>
+<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🧺</span><div><small>清潔保養</small><h3>白鴿洗衣精 3500g</h3><a class="pd-promo-link" data-pd-sku="53009899514" href="https://shopee.tw/product/50662979/53009899514">去蝦皮 →</a></div></article>
+<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🍱</span><div><small>廚房餐飲</small><h3>Glasslock 玻璃保鮮盒</h3><a class="pd-promo-link" data-pd-sku="57812218754" href="https://shopee.tw/product/50662979/57812218754">去蝦皮 →</a></div></article>
+<article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🛍️</span><div><small>廚房收納</small><h3>妙潔雙夾鏈密實袋</h3><a class="pd-promo-link" data-pd-sku="27750228591" href="https://shopee.tw/product/50662979/27750228591">去蝦皮 →</a></div></article></div>
+<!-- PD-DAILY-PICKS:END -->
 </section>
 <!-- PD-DIRECT-FEATURED:END -->
 <!-- PD-DIRECT-FLASH:BEGIN -->
 <section class="product-showcase pd-promo-shelf" id="pdDirectFlash" aria-label="商品限時特賣">
-<h2>⚡ 商品限時特賣</h2><p class="product-intro">價格、庫存與資格以蝦皮為準。<small class="pd-compact-en" lang="en">Check Shopee for current offers.</small></p>
+<h2>⚡ 蝦皮每日特賣</h2><p class="product-intro">場次、價格與庫存以蝦皮為準。<small class="pd-compact-en" lang="en">Check Shopee for current offers.</small></p>
+<!-- PD-FLASH-ITEMS:BEGIN -->
+<div id="pd-flash-live" data-start="2026-12-21T00:00:00+08:00" data-end="2026-12-21T12:00:00+08:00" hidden>
+<p>12/21　00:00–12:00 台灣時間</p>
+<div class="pd-promo-grid pd-sale-grid"><article class="pd-promo-card"><div><small>母嬰用品</small><h3>滿意寶寶 寶可夢晚安褲</h3><a class="pd-promo-link" data-pd-sale-shop="50662979" data-pd-sale-item="24431192862" href="https://shopee.tw/product/50662979/24431192862">去蝦皮 →</a></div></article>
+<article class="pd-promo-card"><div><small>秋冬穿搭</small><h3>KeyWear 菱格紋背心</h3><a class="pd-promo-link" data-pd-sale-shop="1541576883" data-pd-sale-item="43529324994" href="https://shopee.tw/product/1541576883/43529324994">去蝦皮 →</a></div></article>
+<article class="pd-promo-card"><div><small>紙品日用</small><h3>倍潔雅三層抽取式衛生紙</h3><a class="pd-promo-link" data-pd-sale-shop="36578650" data-pd-sale-item="28633938499" href="https://shopee.tw/product/36578650/28633938499">去蝦皮 →</a></div></article>
+<article class="pd-promo-card"><div><small>美食飲品</small><h3>IRIS OHYAMA 無糖綠茶</h3><a class="pd-promo-link" data-pd-sale-shop="288167551" data-pd-sale-item="56557349446" href="https://shopee.tw/product/288167551/56557349446">去蝦皮 →</a></div></article></div>
+</div>
+<!-- PD-FLASH-ITEMS:END -->
 <div class="pd-promo-grid">
 <article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🛍️</span><div><small>蝦皮直營</small><h3>直營商品與每日優惠券</h3><a href="https://shopee.tw/m/FMCGCPTAB" data-pd-campaign class="pd-promo-link">查看直營優惠 →</a></div></article>
 <article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">⚡</span><div><small>全站入口・不限直營</small><h3>蝦皮限時特賣場次</h3><a href="https://shopee.tw/flash_sale" data-pd-campaign class="pd-promo-link">看目前場次 →</a></div></article>
@@ -777,14 +798,7 @@ main .pd-compact-hide{display:none!important} .pd-compact-hero{padding:20px clam
 
 
 
-  <section class="section" aria-label="潘哆啦百寶鑲直播間">
-    <a class="collection-button live-room-button" href="https://collshp.com/674531?view=storefront" target="_self" rel="noopener noreferrer">
-      <strong>🎀 潘哆啦的百寶鑲<small class="bilingual-en">Pandora’s Shopping Picks</small></strong>
-      <span class="live-room-heading">限量直播優惠券<small class="bilingual-en">Limited Live-Stream Coupons</small></span>
-      <small class="live-room-message">歡迎進入直播間逛逛<small class="bilingual-en">Welcome to browse the live room.</small><br>記得加車時在螢幕間敲我，才會看到喔😘<small class="bilingual-en">Please send a chat message when adding items to your cart so I can see it. 😘</small><br>感謝光臨，很高興為您服務<small class="bilingual-en">Thank you for visiting. It’s our pleasure to serve you.</small></small>
-      <span class="live-room-cta">🛒 點我進入直播間／賣場逛逛 →<small class="bilingual-en">Enter the live room / visit the store →</small></span>
-    </a>
-  </section>
+  
 
 
 
@@ -806,12 +820,7 @@ main .pd-compact-hide{display:none!important} .pd-compact-hero{padding:20px clam
   
 
 
-  <section class="section" aria-label="蝦皮短影音購買區">
-    <a class="coupon-button" style="background:linear-gradient(135deg,#292929,#111111);box-shadow:0 6px 16px #11111130" href="https://s.shopee.tw/AKcWqdbhGP" target="_self" rel="noopener noreferrer">
-      <span aria-hidden="true">🎬</span>
-      <span>蝦皮短影音購買區<small>看短影音找好物・點我立即逛 →<small class="bilingual-en">Discover products in videos · Shop now →</small></small></span>
-    </a>
-  </section>
+  
 
   <section class="section" aria-label="潘哆啦專屬 LINE 貼圖小舖">
     <h2 class="section-title">💌 LINE 貼圖小舖｜@papa888 <small class="bilingual-en">Pandora’s LINE Stickers · @papa888</small></h2>
@@ -1320,21 +1329,23 @@ const directRank=Number(location.hash.match(/^#pd-hot20-rank-(\d+)$/)?.[1]);if(d
 })();
 </script>
 
+<script id="pd-flash-live-script">
+(()=>{const section=document.getElementById('pd-flash-live');if(!section)return;
+for(const a of section.querySelectorAll('[data-pd-sale-shop][data-pd-sale-item]'))a.href=makeAffiliateProductUrl({shopid:Number(a.dataset.pdSaleShop),itemid:Number(a.dataset.pdSaleItem)});
+const from=Date.parse(section.dataset.start),until=Date.parse(section.dataset.end);
+const show=()=>{const now=Date.now();section.hidden=!(from<=now&&now<until);};
+show();setInterval(show,15000);document.addEventListener('visibilitychange',show);})();
+</script>
 <script id="pd-compact-script">
 (()=>{const $=s=>document.querySelector(s);
-const more=document.createElement('section');more.id='pd-compact-more';more.setAttribute('aria-label','直播、貼圖與購物說明');
+const more=document.createElement('section');more.id='pd-compact-more';more.setAttribute('aria-label','貼圖、開播資訊與購物說明');
 $('main>footer')?.before(more);
 const shorten=(selector,text)=>{const e=$(selector);if(e)e.innerHTML=text;};
-shorten('.live-room-message','加車後可在直播聊天室留言。<small class="bilingual-en" lang="en">Message me in the live chat after adding an item.</small>');
-shorten('.live-room-heading','直播與優惠 <small class="bilingual-en" lang="en">Live shopping &amp; offers</small>');
-shorten('.live-room-cta','進直播間 <small class="bilingual-en" lang="en">Watch Live</small>');
 shorten('#productShowcase h2','商品分類 <small class="pd-compact-en" lang="en">Browse Categories</small>');
 shorten('#pd-brand-pages h2','品牌商城 <small class="pd-compact-en" lang="en">Brand Stores</small>');
 const fold=(found,label,en,open=false)=>{if(!found)return;const d=document.createElement('details'),s=document.createElement('summary'),small=document.createElement('small');s.textContent=label;small.lang='en';small.textContent=en;s.append(small);d.open=open;d.append(s,found);more.append(d);};
-fold($('[aria-label="潘哆啦百寶鑲直播間"]'),'直播間','Live Shopping',true);
 fold($('[aria-label="潘哆啦專屬 LINE 貼圖小舖"]'),'LINE 貼圖','LINE Stickers',true);
 fold($('.live-announcement'),'開播與領券資訊','Live & Voucher Details');
-fold($('[aria-label="蝦皮短影音購買區"]'),'短影音商品說明','Video Shopping');
 fold($('[aria-label="安心購物提醒"]'),'安心購物提醒','Shopping Tips');
 fold($('.wish-home'),'本機瀏覽紀錄','On-device Activity');
 const groups={
