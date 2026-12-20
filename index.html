@@ -457,22 +457,33 @@ h1{color:#a85c76;letter-spacing:1.5px}
 #pd-line-welcome a:focus-visible{outline:3px solid #a45e83;outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.welcome-marquee-track{display:block;width:auto}.welcome-marquee-track span{display:block;white-space:normal;padding:0 12px;text-align:center}.welcome-marquee-track span[aria-hidden=true]{display:none}}
 </style>
+<style id="pd-compact-style">
+main .pd-compact-hide{display:none!important} .pd-compact-hero{padding:20px clamp(16px,5vw,34px);background:linear-gradient(115deg,#fff2f5,#f9e1e8);color:#492338;border-radius:20px;margin:8px 0 12px}.pd-compact-brand{display:flex;align-items:center;gap:7px}.pd-compact-brand p{font-size:13px;letter-spacing:.08em;font-weight:700;margin:0}.pd-compact-hero h1{margin:6px 0 2px;font-size:clamp(24px,6.4vw,37px);color:#552440;line-height:1.2}.pd-compact-hero>p{margin:7px 0 2px;font-size:14px}.pd-compact-hero>small,.pd-compact-en{display:block;color:#6a4257;font-size:12px}.pd-compact-en{margin:3px 0 7px}
+#pd-compact-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:0 0 14px}#pd-compact-nav a{display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;text-decoration:none;color:#54273e;background:#fff;border:1px solid #e8cdd9;border-radius:11px;padding:7px 3px;min-height:50px;font-size:clamp(11px,3.03vw,15px);line-height:1.25}#pd-compact-nav a small{font-size:10px;font-weight:500;margin-top:3px}#pd-compact-nav a[aria-current="page"]{background:#7a3458;color:#fff;border-color:#7a3458}
+#pd-hot20{padding:13px!important;margin:0 0 14px!important;background:#fff!important}#pd-hot20 h2{font-size:clamp(19px,5.2vw,27px);margin:0;color:#572941}#pd-hot20 p{margin:3px 0 7px}#pd-hot20-meta{font-size:11px;color:#68495a}.pd-compact-pages{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:7px;margin:8px 0}.pd-compact-pages[hidden]{display:none}.pd-compact-pages :is(button,select){border-radius:9px;min-height:44px;font:inherit;font-size:13px;color:#5b2b45;background:#fff;border:1px solid #e4c4d4;text-align:center}.pd-compact-pages button:not(:disabled){cursor:pointer}.pd-compact-pages button:disabled{opacity:.45}#pd-hot20-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-hot20-list li{grid-template-columns:27px 40px minmax(0,1fr) auto;padding:6px 7px;gap:7px;min-height:53px}#pd-hot20-list img{width:40px;height:40px}#pd-hot20-list li h3{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;line-height:1.25;margin:0}#pd-hot20-list li a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:56px;padding:3px 5px;font-size:12px}
+#pd-compact-more details,#pd-deals details{padding:7px 10px;border:1px solid #eed9e1;border-radius:10px;margin:6px 0;background:#fff}#pd-compact-more summary,#pd-deals summary{min-height:44px;padding:10px 0;box-sizing:border-box;cursor:pointer;color:#54273e;font-weight:700}#pd-compact-more summary small,#pd-deals summary small{margin-left:6px;font-weight:400}
+.pd-compact-preview{font-size:11px;color:#76445c;background:#fff;border:1px dashed #d7acc2;border-radius:8px;padding:4px 8px;width:max-content;margin-top:5px}
+#pd-compact-more .section,#pd-compact-more .live-announcement{margin:4px 0}#pd-compact-more .live-room-message{line-height:1.4}#pd-compact-more h2{font-size:18px}.pd-compact-anchor{display:block;height:0;scroll-margin-top:12px}
+@media(max-width:690px){#pd-hot20-list{grid-template-columns:1fr}#pd-hot20-list li{grid-template-columns:25px 38px minmax(0,1fr) auto}#pd-hot20-list img{width:38px;height:38px}}
+</style>
 </head>
 <body>
 <main>
-<div class="welcome-marquee" role="region" aria-label="歡迎光臨">
-  <div class="welcome-marquee-track"><span>🌈 歡迎光臨潘哆啦的直播間＆薔薇貓咪每日分享短影音 🌷　🐾　</span><span aria-hidden="true">🌈 歡迎光臨潘哆啦的直播間＆薔薇貓咪每日分享短影音 🌷　🐾　</span></div>
-</div>
 
-<aside id="pd-line-welcome" aria-label="專屬 LINE 貼圖">
-  <p>今天不逛蝦皮也沒關係，歡迎買貼圖支持我的創作 ♡</p>
-  <a href="https://store.line.me/stickershop/author/6045752/zh-Hant" target="_blank" rel="noopener noreferrer">💌 逛薔薇貓咪 LINE 貼圖</a>
-</aside>
-<div class="healing-note" aria-label="療癒陪伴小語">
-  <div class="healing-icon">🌷</div>
-  <div><strong>親愛的，歡迎回家歇一歇 ♡</strong><p>不必急著追趕誰，也不用事事完美。願這個小小角落，陪你把心情放柔軟，帶著好心情慢慢尋找生活裡的美好。</p></div>
-</div>
-
+<header class="pd-compact-hero">
+ <div class="pd-compact-brand"><span aria-hidden="true">🌷</span><p>薔薇貓咪每日好物</p></div>
+ <h1>潘哆啦的百寶鑲</h1>
+ <p>慢慢逛，找到剛剛好的好物。</p>
+ <small lang="en">Pandora’s Picks · Find a little something for your day.</small>
+</header>
+<nav id="pd-compact-nav" aria-label="主選單">
+ <a href="#pd-hot100" data-view="hot"><b>🔥 熱門 TOP 100</b><small lang="en">Top Picks</small></a>
+ <a href="#shopeeDirectDeals" data-view="direct"><b>🛍️ 蝦皮直營</b><small lang="en">Shopee Direct</small></a>
+ <a href="#pd-deals" data-view="deals"><b>🎟️ 優惠券</b><small lang="en">Vouchers</small></a>
+ <a href="#productShowcase" data-view="catalog"><b>🔎 商品分類</b><small lang="en">Categories</small></a>
+ <a href="#pd-brand-pages" data-view="brands"><b>🌷 品牌商城</b><small lang="en">Brand Stores</small></a>
+ <a href="#pd-compact-more" data-view="more"><b>🐾 直播・貼圖</b><small lang="en">Live &amp; Stickers</small></a>
+</nav>
 <style id="pd-direct-promo-style">
 .pd-promo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.pd-promo-card{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;align-items:center;background:#fff;border:1px solid #e7cdd9;border-radius:14px;padding:10px;min-width:0}.pd-promo-icon{font-size:22px}.pd-promo-card h3{margin:0;color:#5f2b47;font-size:15px;line-height:1.35}.pd-promo-card small{color:#6c4a5b;font-size:12px}.pd-promo-link{display:inline-flex;align-items:center;min-height:39px;color:#792a51;font-weight:700;font-size:14px}.pd-promo-link:focus-visible{outline:2px solid #752e54;outline-offset:2px}@media(max-width:480px){.pd-promo-grid{grid-template-columns:1fr}}
 </style>
@@ -490,13 +501,16 @@ h1{color:#a85c76;letter-spacing:1.5px}
 @media(max-width:760px){#pd-hot20 ol{grid-template-columns:minmax(0,1fr);}}
 @media(max-width:350px){#pd-hot20 li{grid-template-columns:24px 40px minmax(0,1fr) auto;gap:4px;}#pd-hot20 img{width:40px;height:40px;}#pd-hot20 li a{padding:0 5px;}}
 </style>
+
 <section id="pd-hot20" aria-labelledby="pd-hot20-title">
-<h2 id="pd-hot20-title">🔥 熱門綜合排行榜 TOP 20</h2>
-<p>想補日用品，還是找個冬天用得到的好物？挑好就能直接到蝦皮逛。</p>
-<p id="pd-hot20-meta">依本站可買商品的蝦皮月銷量精選，兼顧品類與當季需求。非蝦皮全站官方排行榜。</p>
-<a class="pd-hot20-jump" href="#pd-hot20-rank-11">跳到第 11～20 名 ↓</a>
+<span id="pd-hot100" class="pd-compact-anchor"></span>
+<h2 id="pd-hot20-title" tabindex="-1">熱門蝦皮購物 TOP 100</h2>
+<p class="pd-compact-en" lang="en">Today’s Top Picks</p>
+<p id="pd-hot20-meta"></p>
+<div class="pd-compact-pages" data-place="top" aria-label="上方榜單頁碼"></div>
 <ol id="pd-hot20-list" aria-label="熱門商品排名"></ol>
-<noscript>請開啟 JavaScript 查看商品及購物連結。</noscript>
+<div class="pd-compact-pages" data-place="bottom" aria-label="下方榜單頁碼"></div>
+<noscript>請開啟 JavaScript 查看榜單。</noscript>
 </section>
 <section id="pd-front" aria-label="直營購物與優惠">
 <nav id="pd-front-choices" aria-label="首頁購物分頁" hidden>
@@ -507,7 +521,7 @@ h1{color:#a85c76;letter-spacing:1.5px}
   <div class="official-category-intro">
     <span>🛍️ SHOPEE OFFICIAL PICKS</span>
     <h2>蝦皮直營專區</h2>
-    <p>零食飲品、居家生活、紙品日用，每頁最多 12 件。先點要逛的分類，再用頁碼找商品。</p>
+    <p>選分類，每頁 12 件。<small class="pd-compact-en" lang="en">Choose a category.</small></p>
     <nav class="official-category-nav" aria-label="蝦皮直營商品分類">
       <a href="#pdDirectFeatured">✨ 直營主打</a>
       <a href="#pdDirectFlash">⚡ 商品特賣</a>
@@ -536,7 +550,7 @@ h1{color:#a85c76;letter-spacing:1.5px}
 <!-- PD-DIRECT-FEATURED:END -->
 <!-- PD-DIRECT-FLASH:BEGIN -->
 <section class="product-showcase pd-promo-shelf" id="pdDirectFlash" aria-label="商品限時特賣">
-<h2>⚡ 商品限時特賣</h2><p class="product-intro">從官方入口看當下場次。特賣會換場，價格、庫存和領券資格以蝦皮頁面為準。</p>
+<h2>⚡ 商品限時特賣</h2><p class="product-intro">價格、庫存與資格以蝦皮為準。<small class="pd-compact-en" lang="en">Check Shopee for current offers.</small></p>
 <div class="pd-promo-grid">
 <article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">🛍️</span><div><small>蝦皮直營</small><h3>直營商品與每日優惠券</h3><a href="https://shopee.tw/m/FMCGCPTAB" data-pd-campaign class="pd-promo-link">查看直營優惠 →</a></div></article>
 <article class="pd-promo-card"><span class="pd-promo-icon" aria-hidden="true">⚡</span><div><small>全站入口・不限直營</small><h3>蝦皮限時特賣場次</h3><a href="https://shopee.tw/flash_sale" data-pd-campaign class="pd-promo-link">看目前場次 →</a></div></article>
@@ -597,9 +611,9 @@ h1{color:#a85c76;letter-spacing:1.5px}
 <section id="pd-deals" aria-labelledby="pd-deals-title">
   <h2 id="pd-deals-title">🎟️ 蝦皮領券與免運指南</h2>
   <p class="pd-deal-date">優惠資訊核對：2026/12/19（台灣時間）</p>
-  <p class="pd-deal-intro">先看每張券的門檻，再到蝦皮領券。免運、直營券和 VIP 店券的適用條件不同。</p>
+  <p class="pd-deal-intro">先領券，再結帳。<small class="pd-compact-en" lang="en">Claim vouchers before checkout.</small></p>
   <aside id="pd-double-coupon" aria-labelledby="pd-double-title">
-    <h3 id="pd-double-title">✨ 賣場券＋蝦皮券，符合條件可一起用</h3>
+    <h3 id="pd-double-title">✨ 賣場券＋蝦皮券，符合條件可一起用</h3><p>符合條件可一起用；以結帳明細為準。</p><details><summary>看領券與疊券教學 <small lang="en">How to use vouchers</small></summary>
     <ol>
       <li>點商品到蝦皮 App，在商品頁或賣場先領<strong>賣場優惠券</strong>。</li>
       <li>再從下方活動頁找適用的<strong>蝦皮優惠券</strong>。</li>
@@ -608,7 +622,7 @@ h1{color:#a85c76;letter-spacing:1.5px}
     <p>一般商品每間賣場限用 1 張賣場券；同筆結帳可搭配 1 張全站券，若另符合免運券條件也能選。蝦幣回饋不是現折。</p>
     <p>要兩張券都符合商品、金額與帳號條件才有雙重優惠；導購網無法替客人領券或套券，實際以蝦皮 App 付款明細為準。</p>
     <a href="https://help.shopee.tw/portal/4/article/79887" target="_blank" rel="noopener noreferrer">看蝦皮官方疊券規則 ↗</a>
-  </aside>
+  </details></aside>
   <div class="pd-deal-grid">
     <article>
       <h3>🚚 店到店免運</h3>
@@ -732,10 +746,10 @@ h1{color:#a85c76;letter-spacing:1.5px}
 </section>
 
   
-<section id="pd-brand-pages" class="official-category-hub" aria-label="獨立雙語品牌商城"><div class="official-category-intro"><h2>🌷 品牌商城選逛</h2><p>照自己的步調慢慢逛，找到喜歡的再收藏。</p><nav class="official-category-nav" aria-label="品牌商城入口"><a href="./umi.html">✈️ Umi eSIM 全球漫遊｜繁中／English</a><a href="./xiaomi.html">小米官方商城｜繁中／English</a><a href="./lovita.html">愛維他商城｜繁中／English</a><a href="./lovingfamily.html">戀家小舖商城｜繁中／English</a><a href="./anker.html">Anker 官方商城｜繁中／English</a><a href="./optimum-nutrition.html">ON 歐恩官方旗艦店｜繁中／English</a></nav></div></section>
+<section id="pd-brand-pages" class="official-category-hub" aria-label="獨立雙語品牌商城"><div class="official-category-intro"><h2>🌷 品牌商城選逛</h2><p>照自己的步調慢慢逛，找到喜歡的再收藏。</p><nav class="official-category-nav" aria-label="品牌商城入口"><a href="./umi.html">✈️ Umi eSIM 全球漫遊</a><a href="./xiaomi.html">小米官方商城</a><a href="./lovita.html">愛維他商城</a><a href="./lovingfamily.html">戀家小舖商城</a><a href="./anker.html">Anker 官方商城</a><a href="./optimum-nutrition.html">ON 歐恩官方旗艦店</a></nav></div></section>
 <section class="mall-hub" id="officialMallHub" aria-label="蝦皮官方商城與手機最新商品入口">
   <h2>📱 官方商城手機最新專區</h2>
-  <p>慢慢挑，不必急著下單。找到適合自己的好物，就是送給日常的一份小幸福。想看新款，點下方入口到蝦皮，再切換成「最新」排序。</p>
+  <p>到官方商城，切換「最新」看新款。<small class="pd-compact-en" lang="en">Sort by newest in the official stores.</small></p>
   <div class="mall-hub-grid">
     <a class="mall-hub-card" data-mall="shopee" href="https://shopee.tw/m/shopee-android" target="_blank" rel="noopener noreferrer">
       <span class="mall-emoji">🛍️</span><strong>蝦皮官方直營手機館</strong><small>官方直營／授權品牌手機入口</small><b>前往官方手機館 →</b>
@@ -776,27 +790,7 @@ h1{color:#a85c76;letter-spacing:1.5px}
 
 
 
-  <section class="section" aria-labelledby="voice-title">
-    <h2 class="section-title" id="voice-title">🌏 七國語音導覽 <small class="bilingual-en">7-Language Audio Guide</small></h2>
-    <p class="hint">選擇語言後，語音只播放所選語言。<small class="bilingual-en">Choose a language. Audio plays only in your selected language.</small></p>
-    <label for="voiceLang">① 選擇語音 <small class="bilingual-en">Select Language</small></label>
-    <select id="voiceLang" class="voice-select" aria-label="選擇語音語言">
-      <option value="zh-TW">🇹🇼 國語（台灣繁體中文）</option>
-      <option value="en-US">🇺🇸 English（英文）</option>
-      <option value="ja-JP">🇯🇵 日本語（日文）</option>
-      <option value="ko-KR">🇰🇷 한국어（韓文）</option>
-      <option value="vi-VN">🇻🇳 Tiếng Việt（越南文）</option>
-      <option value="fr-FR">🇫🇷 Français（法文）</option>
-      <option value="th-TH">🇹🇭 ภาษาไทย（泰文）</option>
-    </select>
-    <div class="voice-controls">
-      <button class="primary" id="voicePlay" type="button">🔊 播放語音介紹 / Play Audio Guide</button>
-      <button class="clear" id="voicePause" type="button">⏸ 暫停／繼續<small class="bilingual-en">Pause / Resume</small></button>
-      <button class="copy" id="voiceStop" type="button">⏹ 停止播放<small class="bilingual-en">Stop</small></button>
-    </div>
-    <div class="status" id="voiceStatus" role="status" aria-live="polite">按鈕與操作說明提供中英雙語，語音只播放你選擇的語言。Buttons and instructions are bilingual; audio plays only the selected language.</div>
-    
-  </section>
+  
   
 
 
@@ -928,88 +922,6 @@ function convert(raw,index){
   return 'https://s.shopee.tw/an_redir?origin_link='+encodeURIComponent(u.href)+'&affiliate_id='+affiliateId;
 }
 
-
-// 七國語音導覽：先播放繁體中文，再播放所選語言。
-const voiceLang=document.getElementById('voiceLang');
-const voiceStatus=document.getElementById('voiceStatus');
-const voiceCopy={
- 'zh-TW':'歡迎來到潘哆啦的百寶鑲。這裡有家居百貨、生活用品、美妝保養、三C數位、寵物用品和美食零食。祝您購物愉快。',
- 'en-US':'Welcome to Pandora Shopping. Explore home and living, daily essentials, beauty, electronics, pet supplies, and food.  Happy shopping.',
- 'ja-JP':'潘哆啦のショッピングページへようこそ。生活用品、美容、デジタル商品、ペット用品、食品などをお楽しみください。',
- 'ko-KR':'판도라 쇼핑에 오신 것을 환영합니다. 생활용품, 뷰티, 디지털 제품, 반려동물 용품과 식품을 둘러보세요. ',
- 'vi-VN':'Chào mừng bạn đến với cửa hàng Pandora. Hãy khám phá đồ gia dụng, nhu yếu phẩm, mỹ phẩm, thiết bị điện tử, đồ dùng thú cưng và thực phẩm.',
- 'fr-FR':'Bienvenue chez Pandora Shopping. Découvrez la maison, les produits du quotidien, la beauté, les appareils électroniques, les articles pour animaux et les gourmandises.',
- 'th-TH':'ยินดีต้อนรับสู่ร้านค้า Pandora เลือกชมสินค้าเกี่ยวกับบ้าน ของใช้ประจำวัน ความงาม อุปกรณ์อิเล็กทรอนิกส์ สินค้าสำหรับสัตว์เลี้ยง และอาหารได้ที่นี่'
-};
-let selectedVoice=null;
-let voiceLoadTimer=null;
-function normaliseLang(value){
-  return (value || '').replace(/_/g,'-').toLowerCase();
-}
-function getVoicesForLang(langValue){
-  if(!('speechSynthesis' in window)) return [];
-  const voices=speechSynthesis.getVoices() || [];
-  const wanted=normaliseLang(langValue || voiceLang.value);
-  const primary=wanted.split('-')[0];
-  // 只接受語言代碼相符的聲線；不使用裝置預設聲線冒充其他語言。
-  return voices.filter(v=>{
-    const got=normaliseLang(v.lang);
-    return got===wanted || got.startsWith(primary+'-') || got===primary;
-  });
-}
-function findVoiceForLang(langValue){
-  const voices=getVoicesForLang(langValue);
-  return voices.find(v=>/female|woman|zira|samantha|susan|google.*female/i.test(v.name)) || voices[0] || null;
-}
-function playVoice(){
-  if(!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)){
-    voiceStatus.textContent='此瀏覽器不支援語音播放，請使用最新版 Chrome，並確認已安裝所需語言語音。';
-    return;
-  }
-
-  speechSynthesis.cancel();
-  const lang=voiceLang.value;
-  const selectedVoice=findVoiceForLang(lang);
-
-  if(!selectedVoice){
-    const selectedLabel=voiceLang.options[voiceLang.selectedIndex].text;
-    voiceStatus.textContent='手機目前沒有可用的「'+selectedLabel+'」語音。請到手機文字轉語音設定安裝該語言語音後再試；不會改用國語代讀。';
-    return;
-  }
-
-  const utterance=new SpeechSynthesisUtterance(voiceCopy[lang] || voiceCopy['zh-TW']);
-  utterance.lang=lang;
-  utterance.voice=selectedVoice;
-  utterance.rate=0.92;
-  utterance.onstart=()=>voiceStatus.textContent='正在播放：'+voiceLang.options[voiceLang.selectedIndex].text;
-  utterance.onend=()=>voiceStatus.textContent='播放完成。';
-  utterance.onerror=(event)=>{
-    const reason=event && event.error ? '（'+event.error+'）' : '';
-    voiceStatus.textContent='所選語言語音播放失敗'+reason+'。請確認手機已安裝該語言語音。';
-  };
-  // 僅播放目前選取的語言，不額外播放繁體中文。
-  speechSynthesis.speak(utterance);
-}
-if('speechSynthesis' in window){
-  speechSynthesis.addEventListener?.('voiceschanged',()=>{
-    voiceStatus.textContent='手機手機語音清單已更新；請選擇語言後播放。';
-  });
-}
-document.getElementById('voicePlay').addEventListener('click',playVoice);
-document.getElementById('voicePause').addEventListener('click',()=>{
-  if(!('speechSynthesis' in window))return;
-  if(speechSynthesis.speaking && !speechSynthesis.paused){speechSynthesis.pause();voiceStatus.textContent='語音已暫停。'}
-  else if(speechSynthesis.paused){speechSynthesis.resume();voiceStatus.textContent='繼續播放。'}
-  else voiceStatus.textContent='目前沒有正在播放的語音。';
-});
-document.getElementById('voiceStop').addEventListener('click',()=>{
-  if('speechSynthesis' in window)speechSynthesis.cancel();
-  voiceStatus.textContent='已停止播放。';
-});
-voiceLang.addEventListener('change',()=>{
-  if('speechSynthesis' in window)speechSynthesis.cancel();
-  voiceStatus.textContent='已切換語言：'+voiceLang.options[voiceLang.selectedIndex].text+'。按「播放語音介紹」試聽。';
-});
 
 // 六大分類入口
 const shopLinks=[...document.querySelectorAll('.shop-link')];
@@ -1379,16 +1291,74 @@ const officialHomeTop100 = [{"category":"清潔用品","name":"【蝦皮直營�
 (()=>{for(const a of document.querySelectorAll('a[data-pd-sku]'))a.href=makeAffiliateProductUrl({shopid:50662979,itemid:a.dataset.pdSku});
 const event=document.getElementById("pdDecSale");if(event){const parts=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Taipei",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).map(p=>[p.type,p.value]));const date=parts.year+"-"+parts.month+"-"+parts.day;event.hidden=date>event.dataset.day;if(date===event.dataset.day)document.getElementById("pdDecSaleLabel").textContent="12/25 今日活動";}})();
 </script>
-<script type="application/json" id="pd-hot20-data">{"checked":"2026-12-20","rows":[{"shopid":50662979,"itemid":27130257769,"name":"倍潔雅抽取式衛生紙｜150 抽×10 包","group":"紙品日用","monthly":38521},{"shopid":50662979,"itemid":44125318901,"name":"TTL 台酒泡麵｜花雕雞等口味","group":"美食飲品","monthly":37379},{"shopid":50662979,"itemid":26259293642,"name":"好惠買三層抽取式衛生紙｜100 抽×12 包","group":"紙品日用","monthly":29016},{"shopid":50662979,"itemid":26681176820,"name":"統一滿漢大餐｜碗裝／袋裝","group":"美食飲品","monthly":21429},{"shopid":50662979,"itemid":24542563824,"name":"康寶中式濃湯｜2 包入，多口味","group":"美食飲品","monthly":14171},{"shopid":50662979,"itemid":49006981018,"name":"春風抽取式廚房紙巾｜120 抽×3 包","group":"紙品日用","monthly":8502},{"shopid":50662979,"itemid":53009899514,"name":"白鴿天然抗菌洗衣精｜3500g","group":"清潔保養","monthly":7239},{"shopid":50662979,"itemid":49418609398,"name":"小林小白兔暖暖包｜手握／黏貼款","group":"冬季保暖","monthly":7008},{"shopid":50662979,"itemid":43667061265,"name":"X.LAB 充電傳輸編織線","group":"3C 周邊","monthly":6326},{"shopid":50662979,"itemid":44859928642,"name":"毛寵淨寵物尿布墊｜尺寸任選","group":"寵物用品","monthly":5119},{"shopid":50662979,"itemid":44413108573,"name":"ARIEL 洗衣精補充包｜1690g","group":"清潔保養","monthly":4372},{"shopid":50662979,"itemid":24429452391,"name":"毛寶香滿室地板清潔劑","group":"清潔保養","monthly":3258},{"shopid":50662979,"itemid":25529453172,"name":"薌園老薑茶｜180g","group":"美食飲品","monthly":2523},{"shopid":50662979,"itemid":55507399934,"name":"透明整理箱｜多入組","group":"居家收納","monthly":2504},{"shopid":50662979,"itemid":53901681235,"name":"DTAudio 60W 編織充電線","group":"3C 周邊","monthly":1927},{"shopid":50662979,"itemid":56504716429,"name":"VID 緯度一件式連身雨衣","group":"戶外雨具","monthly":1148},{"shopid":50662979,"itemid":24079458914,"name":"KINYO 多功能快煮美食鍋｜陶瓷／玻璃款","group":"廚房餐飲","monthly":503},{"shopid":50662979,"itemid":53911136250,"name":"BOACUP 陶瓷保冷保溫雙飲杯","group":"廚房餐飲","monthly":392},{"shopid":50662979,"itemid":25647998625,"name":"反光反向自動傘｜10 骨／32 骨","group":"戶外雨具","monthly":28},{"shopid":453283526,"itemid":53953921670,"name":"迪卡儂女款刷毛航海外套 Sailing 100","group":"秋冬穿搭","monthly":16}]}</script>
+<script type="application/json" id="pd-hot20-data">{"checked":"2026-12-21","rows":[{"shopid":50662979,"itemid":26259293642,"group":"紙品日用","monthly":29016,"name":"好惠買 三層連續花紋抽取式衛生紙 100抽x12包/串 環保 居家用"},{"shopid":50662979,"itemid":28500802882,"group":"紙品日用","monthly":25279,"name":"倍潔雅 好韌真3層抽取式衛生紙100抽x12包/串 PEFC 天然 柔軟 環保"},{"shopid":50662979,"itemid":29250228578,"monthly":16138,"name":"味王 王子麵 原味/黑胡椒/滷味專用/寬麵 5包入","group":"台灣泡麵"},{"shopid":50662979,"itemid":24542563824,"group":"美食飲品","monthly":14171,"name":"康寶 中式濃湯(2包/入) 16款可選 玉米濃湯 全系列 康寶濃湯 湯包"},{"shopid":50662979,"itemid":29220868835,"group":"清潔保養","monthly":11348,"name":"白蘭 動力配方洗碗精 檸檬/鮮柚 三款規格可選(800g/1kg/2.8kg) 新舊包裝混出"},{"shopid":50662979,"itemid":27512346244,"group":"紙品日用","monthly":10502,"name":"Livi 優活抽取式衛生紙 100抽x10包/串 柔軟親膚 居家必備"},{"shopid":50662979,"itemid":49006981018,"group":"紙品日用","monthly":8502,"name":"春風抽取式廚房紙巾 120抽x3包/串 一秒抽 吸油去污 居家廚房清潔"},{"shopid":50662979,"itemid":27750228591,"group":"廚房餐飲","monthly":7966,"name":"妙潔 密實袋 大/中/小(1入/2入) 雙夾鏈 袋身加厚 100%無塑化劑 夾鏈保鮮袋"},{"shopid":50662979,"itemid":25786898132,"group":"美食飲品","monthly":7938,"name":"海底撈湯包/冬粉 口味任選 懶人火鍋 海底撈冬粉 重慶火鍋 海底撈 麻辣火鍋 火鍋 海底撈火鍋 自煮火鍋"},{"shopid":50662979,"itemid":53009899514,"group":"清潔保養","monthly":7239,"name":"白鴿天然抗菌洗衣精-3500g 防螨 防霉 濃縮 護纖 柔順 除臭 洗衣用品"},{"shopid":50662979,"itemid":49418609398,"group":"生活好物","monthly":7008,"name":"日本 小林製藥 桐灰 小白兔 24hr 手握式 黏貼式 暖暖包 10入/30入 暖手 暖腹 暖腰 暖肩"},{"shopid":50662979,"itemid":43970887542,"group":"紙品日用","monthly":6875,"name":"金得意 廚房紙巾巧撕廚紙112組x6捲 餐巾紙 吸油紙 廚房用紙"},{"shopid":50662979,"itemid":45312655878,"group":"紙品日用","monthly":6450,"name":"得意廚房紙巾70組x6捲 擦手紙 擦拭紙 廚房紙巾捲筒 捲筒紙巾 家用紙巾 清潔用品"},{"shopid":50662979,"itemid":44662612548,"group":"美食飲品","monthly":6419,"name":"來一客 12杯/箱(京燉肉骨/肉燥菠菜/鮮蝦魚板/牛肉蔬菜/川辣牛肉/韓式泡菜) 箱購 泡麵 碗麵 即食麵"},{"shopid":50662979,"itemid":29070538302,"group":"居家生活","monthly":5709,"name":"加厚矽藻土軟墊 吸水地墊 軟地墊 踏墊 腳踏墊 硅藻泥軟墊 硅藻土地墊 軟式 地毯 廚房 浴室地墊 防滑"},{"shopid":50662979,"itemid":51152205600,"monthly":4678,"name":"超凝小姐 益生菌除臭豆腐砂 7L/包 款式任選 可沖馬桶 條型 米粒型 益生菌 貓砂 豆腐砂 貓沙","group":"貓砂"},{"shopid":50662979,"itemid":25729453726,"group":"清潔保養","monthly":4483,"name":"毛寶 葳香抗菌洗衣精- 罐裝3000g 補充包 2000g (防蟎極淨/防霉淨味) 洗劑 洗衣精"},{"shopid":50662979,"itemid":42008145945,"monthly":4480,"name":"PARMIR 帕米爾 寵物零食 潔牙骨/肉乾/肉條/肉絲/肉片 多款任選 犬用 犬 狗 零食 點心 現貨","group":"寵物食品"},{"shopid":50662979,"itemid":44413108573,"group":"清潔保養","monthly":4372,"name":"ARIEL抗菌洗衣精1690g 補充包1入(抗菌去漬/室內晾衣/自然微香/高效除螨/抗菌除螨)"},{"shopid":50662979,"itemid":26222146729,"group":"廚房餐飲","monthly":4151,"name":"ZIPLOC 密保諾 密實袋大/中/三明治袋精巧包20/25/50/100入/盒 夾鏈袋"},{"shopid":50662979,"itemid":26442034550,"group":"紙品日用","monthly":4138,"name":"舒潔棉柔厚韌(三層) 抽取衛生紙 90抽x24包(新舊包裝隨機出貨) 抽取式衛生紙 家用紙巾 衛生紙箱"},{"shopid":50662979,"itemid":29070864280,"group":"清潔保養","monthly":3960,"name":"白蘭 酵素洗碗精(800g/1kg) 兩款任選(去味檸檬薄荷/除菌茶樹蘆薈)"},{"shopid":50662979,"itemid":41503951489,"group":"紙品日用","monthly":3677,"name":"可麗舒 廚房紙巾60張x6卷(串) 超吸力 吸油去污 料理廚房用紙"},{"shopid":50662979,"itemid":24229452882,"group":"清潔保養","monthly":3592,"name":"毛寶 PM2.5洗衣精 2200g 罐裝 除霉防蹣 天然植萃 制臭極淨 抗菌洗衣"},{"shopid":50662979,"itemid":49755415498,"group":"紙品日用","monthly":3453,"name":"倍潔雅 強效吸油料理廚房紙巾(捲筒式) PEFC-120組x6捲/串 廚房用紙"},{"shopid":50662979,"itemid":55507399934,"group":"居家生活","monthly":2504,"name":"透明整理箱(多入組) 家居收納 衣物收納 整理箱 透明箱 玩具收納盒 萬用箱 雜物箱 收納箱"},{"shopid":50662979,"itemid":58111090064,"monthly":2334,"name":"五月花聰明萬用抽取式紙巾120抽20包","group":"擦手紙"},{"shopid":50662979,"itemid":24829453217,"group":"紙品日用","monthly":2260,"name":"舒潔 Viva抽取式廚房紙巾 110抽X3包/串(新舊包裝隨機出貨) 食安級雙層"},{"shopid":50662979,"itemid":43761590707,"group":"清潔保養","monthly":2109,"name":"一滴淨蘆薈多酚食品用洗潔精1000ML/補充800ML 洗碗精 廚房清潔劑"},{"shopid":50662979,"itemid":52809903514,"monthly":2015,"name":"Hi 豆腐貓砂 2kg 單入/多入組 豆腐砂 豆腐貓沙 礦砂 貓砂 木薯砂 條狀貓砂 混合砂 貓咪砂","group":"貓砂"},{"shopid":50662979,"itemid":44158694048,"monthly":1945,"name":"脫普頂極男士洗髮精750g","group":"男士洗髮造型"},{"shopid":50662979,"itemid":29726642830,"group":"紙品日用","monthly":1916,"name":"Super Do極度朵朵 三層超厚柔抽取式花紋衛生紙120抽24包/串 可沖馬桶"},{"shopid":50662979,"itemid":57812399580,"monthly":1824,"name":"巷口乾麵 麻醬/炸醬風味(四合一) 袋100gx4入","group":"台灣泡麵"},{"shopid":"50662979","itemid":"43301768911","monthly":1475,"name":"Logitech羅技M196無線藍牙滑鼠","group":"3C週邊"},{"shopid":50662979,"itemid":29900223864,"group":"廚房餐飲","monthly":1468,"name":"妙潔 立體密實袋(大-24入/小-42入) -單盒/3盒組 無塑化劑 底部加寬 站立收納 保鮮袋"},{"shopid":50662979,"itemid":44181157563,"group":"紙品日用","monthly":1206,"name":"五月花新柔韌抽取衛生紙110抽x10包 抽取式衛生紙 擦手紙 廁所衛生紙 原生紙漿 馬桶可沖"},{"shopid":50662979,"itemid":50654961749,"monthly":1114,"name":"御天犬 狗零食 御天犬量販包 寵物零食 純肉零食 狗肉乾 大包裝 雞肉乾","group":"寵物零食"},{"shopid":50662979,"itemid":40732670720,"monthly":1109,"name":"統一麵 風味袋30入/箱 肉燥/蔥燒牛肉/鮮蝦/肉骨茶","group":"台灣泡麵"},{"shopid":50662979,"itemid":23464566021,"group":"清潔保養","monthly":1071,"name":"毛寶 洗碗精 大容量3000g/瓶裝1000g/袋裝補充包800g (椰子油醇/潔淨強化) 植物性"},{"shopid":50662979,"itemid":27885201312,"monthly":1043,"name":"日東紅茶皇家奶茶系列8入 皇家原味草莓蜂蜜奶茶抹茶歐蕾","group":"飲品"},{"shopid":50662979,"itemid":42981344626,"monthly":956,"name":"paipet木薯砂 豆腐木薯砂 貓砂 無塵貓砂 植物貓砂 結團貓砂 低粉塵 超凝結 凝結貓砂 貓用品","group":"貓砂"},{"shopid":50662979,"itemid":26858601440,"group":"美食飲品","monthly":805,"name":"味之素 VONO醇緻原味 - 五種風味 (3pcs/盒) 濃湯 沖泡湯 宵夜 下午茶"},{"shopid":50662979,"itemid":29829032976,"group":"戶外旅行與雨具","monthly":792,"name":"日本FUJI-GRACE 輕時尚316彈跳保溫瓶450ml 不鏽鋼保冷保熱杯"},{"shopid":"50662979","itemid":"26531167258","monthly":740,"name":"AnOne 10000mAh迷你快充自帶線行動電源","group":"3C週邊"},{"shopid":50662979,"itemid":46561606654,"monthly":726,"name":"Ever Clean 藍鑽 貓砂 藍標 綠標 紅標 紫標 4倍淨味 植萃除臭 低敏 多貓 礦砂 貓砂","group":"貓砂"},{"shopid":50662979,"itemid":48611100974,"monthly":724,"name":"Kit Cat 貓罐 80克/罐 24入 多口味任選 貓罐頭 貓副食罐 肉塊 無穀 貓咪 濕糧 貓糧","group":"寵物食品"},{"shopid":"50662979","itemid":"26495494831","monthly":703,"name":"Logitech羅技M550無線藍牙滑鼠","group":"3C週邊"},{"shopid":50662979,"itemid":55909903426,"monthly":671,"name":"高精寵物 木薯砂 2kg 單入/多入組 木薯貓砂 純木薯砂","group":"寵物用品"},{"shopid":50662979,"itemid":58164413813,"monthly":640,"name":"Doter 寵愛物語 Plant 輕植系貓砂 6.35kg 14lb 破碎型 極細型 貓砂","group":"貓砂"},{"shopid":50662979,"itemid":54765733607,"monthly":603,"name":"超凝小姐 益生菌除臭豆腐砂 7L/包 款式任選 可沖馬桶 條型 米粒型 益生菌 貓砂 豆腐砂 低粉塵","group":"貓砂"},{"shopid":50662979,"itemid":55515866240,"monthly":587,"name":"阿Q桶麵 風味桶12入/箱 雞汁排骨/紅椒牛肉/海鮮/泡菜","group":"台灣泡麵"},{"shopid":"50662979","itemid":"44367087204","monthly":559,"name":"宏晉HJ115-B可充電藍牙靜音滑鼠","group":"3C週邊"},{"shopid":50662979,"itemid":40126759726,"group":"廚房餐飲","monthly":558,"name":"Skater 不鏽鋼兒童保溫水壺 SDC4 470ml 真空設計 直飲 保冷 超輕量"},{"shopid":"50662979","itemid":"41667245279","monthly":552,"name":"GIGASTONE三孔GaN 45W/65W Type-C充電器","group":"3C週邊"},{"shopid":50662979,"itemid":42130986791,"monthly":547,"name":"歐可茶葉無加糖款真奶茶10包/盒 紅玉拿鐵經典無加糖抹茶拿鐵","group":"飲品"},{"shopid":50662979,"itemid":57812218754,"group":"廚房餐飲","monthly":529,"name":"Glasslock 強化玻璃微波保鮮盒(長方/正方 多規格) 密封盒 耐熱玻璃 玻璃保鮮盒 儲物盒 玻璃盒"},{"shopid":50662979,"itemid":54714535983,"group":"美食飲品","monthly":524,"name":"牛頭牌 速神湯50gx3包/袋 (昆布野菜/和風鰹魚/麻油鮮雞/剝皮辣椒) 官方直營 雞湯 湯品 調理包"},{"shopid":50662979,"itemid":56861838709,"group":"3C數位通訊","monthly":511,"name":"Mr.cp量子工學無線藍牙滑鼠 台灣保固 藍芽滑鼠 充電式 靜音滑鼠 滑鼠 雙模切換5.0+2.4G"},{"shopid":50662979,"itemid":28530133582,"group":"美食飲品","monthly":498,"name":"馬玉山 特濃燕麥奶 絲滑咖啡/經典奶茶/黃金麥芽/經典黑可可 沖泡 早餐 奶素 飲品 飲料"},{"shopid":50662979,"itemid":25079453897,"group":"美食飲品","monthly":478,"name":"馬玉山 蘑菇濃湯系列-奶油蘑菇/奶香南瓜/奶油玉米/高纖馬鈴薯 四款可選 沖泡飲品"},{"shopid":50662979,"itemid":42529316937,"group":"居家生活","monthly":464,"name":"珊瑚絨地墊(2入組) 吸水地墊 防水防滑地墊 防水腳踏墊 浴室地墊 廚房地墊 客廳地墊 玄關地墊 地墊"},{"shopid":50662979,"itemid":45311731301,"monthly":417,"name":"好來兒童牙膏牙刷護齒套裝","group":"口腔清潔"},{"shopid":50662979,"itemid":26490126529,"group":"美食飲品","monthly":413,"name":"康寶玉米濃湯/奶油風味/中式濃湯獨享杯 康寶濃湯 杯湯 玉米濃湯 即食"},{"shopid":50662979,"itemid":53911136250,"group":"廚房餐飲","monthly":392,"name":"BOACUP 陶瓷保冰保溫雙飲杯1700ml/1200ml(附吸管) (升級大容量陶瓷內膽)"},{"shopid":50662979,"itemid":20096524143,"group":"美食飲品","monthly":386,"name":"鮮一杯 瑞士熱巧克力/法式抹茶拿鐵/南非國寶奶茶 20克x12入 可可"},{"shopid":50662979,"itemid":46565139707,"group":"紙品日用","monthly":379,"name":"五月花 摩力抽廚房紙巾100抽x3包 清潔 料理 擦拭 吸油 吸水 紙品"},{"shopid":50662979,"itemid":51706110247,"group":"廚房餐飲","monthly":352,"name":"Tefal法國特福 首選不鏽鋼系列16cm/20cm單柄湯鍋(含蓋) 尺寸任選｜油炸鍋 廚房必備"},{"shopid":50662979,"itemid":53307079885,"monthly":338,"name":"摺疊收納箱 仿棉麻 掀蓋收納箱 收納 收納箱 可折疊 收納盒 儲物箱 衣物收納箱 C257","group":"居家生活"},{"shopid":50662979,"itemid":40082028831,"group":"廚房餐飲","monthly":326,"name":"泰碩 TYESO 304不鏽鋼吸管保溫杯 550ml/710ml 保冷杯 隨行杯 咖啡杯 飲料杯 吸管杯"},{"shopid":50662979,"itemid":53762341582,"group":"廚房餐飲","monthly":317,"name":"楓康 骨鏈式夾鏈密封袋(小/中/大) 夾鏈袋 保鮮袋 食物保鮮 食材收納 冰箱收納 防潮袋 防塵袋 PE袋"},{"shopid":50662979,"itemid":57061886849,"group":"戶外旅行與雨具","monthly":312,"name":"304不鏽鋼磁吸手提吸管保溫杯 900ml 磁吸蓋 冰壩杯 磁吸雙飲 保溫瓶 保溫水壺 咖啡杯 環保杯"},{"shopid":50662979,"itemid":48213931932,"monthly":311,"name":"GOODIES 固迪斯 耐嚼潔牙棒18入組 犬用潔牙零食 多口味規格可選 狗狗 潔牙骨 狗零食 寵物零食","group":"寵物零食"},{"shopid":"50662979","itemid":"24942808952","monthly":310,"name":"DTAudio聆翔炫光無線充電滑鼠","group":"3C週邊"},{"shopid":50662979,"itemid":26594974340,"monthly":280,"name":"白人 旅行超值5件組 牙刷 牙膏 沐浴露 洗髮露 梳子","group":"蝦皮直營生活百貨"},{"shopid":50662979,"itemid":46561724083,"monthly":268,"name":"好來旅行組亮白炫潔/清新隨行組 牙膏 牙刷 口腔清潔","group":"蝦皮直營生活百貨"},{"shopid":50662979,"itemid":58112074704,"group":"美食飲品","monthly":259,"name":"蘇伯 6g蛋花湯 18入組 沖泡湯 熱沖即食 即食湯 湯品 沖泡式湯 速食湯 湯包"},{"shopid":50662979,"itemid":47313932229,"monthly":258,"name":"CAMO 卡默 午後的饗宴 犬用零食 (量販包) 經濟包 台灣製 犬用零食 狗零食 犬點心","group":"寵物零食"},{"shopid":50662979,"itemid":52853759134,"monthly":250,"name":"Hiromimi 可微波不鏽鋼保鮮盒 密封 冷凍冷藏 廚房收納","group":"蝦皮直營生活百貨"},{"shopid":50662979,"itemid":56057304933,"monthly":245,"name":"箱購加厚擦手紙120抽12包","group":"擦手紙"},{"shopid":"50662979","itemid":"26282968043","monthly":242,"name":"DTAudio聆翔X150無線辦公滑鼠","group":"3C週邊"},{"shopid":50662979,"itemid":42582435836,"group":"美食飲品","monthly":237,"name":"龜田柿種米果6入180g 仙貝 餅乾 零食 日本零食 日本餅乾 點心 下酒菜"},{"shopid":50662979,"itemid":57213227773,"group":"美食飲品","monthly":230,"name":"湖池屋 卡辣姆久 咔辣姆久 料都亭 清爽梅子 平切 厚切 零食 餅乾 洋芋片 28-29g 箱購"},{"shopid":50662979,"itemid":50662346520,"group":"廚房餐飲","monthly":223,"name":"楓康 滑軌式夾鏈密封袋（中/大/特大) 夾鏈袋 食物保鮮袋 食物收納袋 收納袋 保鮮袋 食材保鮮"},{"shopid":50662979,"itemid":54311074525,"monthly":219,"name":"Kit Cat 湯罐 70克/罐 24入 多口味任選 貓罐頭 貓副食罐 貓濕糧 貓主食罐 貓零食 貓餐包","group":"貓飼料與罐頭"},{"shopid":50662979,"itemid":25979458124,"group":"廚房餐飲","monthly":206,"name":"驅塵氏 強韌密封夾鏈袋 M/L 保鮮袋 SGS認證 分裝袋 食物袋 密封"},{"shopid":50662979,"itemid":44510854067,"monthly":201,"name":"肉球世界 歪嘴貓主食罐80g 箱裝24入 貓咪 主食 全齡貓 貓罐頭 鮮肉罐 濕糧 貓濕糧","group":"貓飼料與罐頭"},{"shopid":50662979,"itemid":46464755136,"group":"廚房餐飲","monthly":193,"name":"樂扣樂扣 耐熱玻璃調理盒 230ml x3入組 調理盒 寶寶副食品分裝 玻璃保鮮盒 副食品盒 分裝盒"},{"shopid":50662979,"itemid":54214428664,"group":"廚房餐飲","monthly":192,"name":"Tefal法國特福 香頌不鏽鋼系列聰明瀝水湯鍋(加蓋) (適用電磁爐) 不鏽鋼鍋 鍋子 單柄鍋 煮麵鍋 燉鍋"},{"shopid":50662979,"itemid":54463541105,"group":"廚房餐飲","monthly":173,"name":"保溫馬克杯 不鏽鋼帶蓋 450ml 隨行杯 咖啡杯 水杯 杯子 辦公室 雙層 隔熱 防漏"},{"shopid":50662979,"itemid":47611149456,"group":"廚房餐飲","monthly":168,"name":"玻璃保鮮盒 密封保鮮盒 透明保鮮盒 保鮮盒 保鮮 玻璃便當盒 便當盒 玻璃 密封盒  C110"},{"shopid":50662979,"itemid":50156679355,"monthly":166,"name":"可立雅廚房紙巾 60張+6張x6卷 吸油吸水 廚房清潔","group":"蝦皮直營生活百貨"},{"shopid":50662979,"itemid":48213093739,"group":"廚房餐飲","monthly":139,"name":"WE CHAMP 食品密封保鮮袋(食物保鮮袋 食物密封袋 食物分裝袋) 夾鏈保鮮袋 夾鏈袋 收納袋"},{"shopid":50662979,"itemid":58158046998,"group":"廚房餐飲","monthly":125,"name":"妙廚師雙電壓美食料理鍋 美食鍋 快煮鍋 電火鍋 料理鍋 泡麵鍋 旅行鍋 出國 一年保固 電煮鍋 電熱鍋"},{"shopid":50662979,"itemid":41933322047,"monthly":112,"name":"臭味滾 豆腐貓砂 極細 1.5mm 7L 2.8kg 2包組/6包箱購組 /豆腐砂 /除臭 /可沖馬桶","group":"貓砂"},{"shopid":"50662979","itemid":"29660059695","monthly":111,"name":"GINO基諾奶茶紅茶拿鐵沖泡包","group":"飲品"},{"shopid":50662979,"itemid":54612642409,"monthly":102,"name":"T.N.A.悠遊-厚肉肉營養主食貓罐80g x24罐組 貓用主食罐 貓罐 多口味可選 貓罐頭 貓咪罐頭","group":"貓飼料與罐頭"},{"shopid":50662979,"itemid":54364323102,"monthly":94,"name":"Jing 靖 禾風貓食米罐80g x 24罐組 貓用濕食罐 多口味可選 貓罐 濕食 貓咪 罐頭","group":"貓飼料與罐頭"},{"shopid":50662979,"itemid":27028581203,"group":"廚房餐飲","monthly":89,"name":"歌林3L多功能蒸煮料理鍋 電火鍋 蒸煮鍋 美食鍋 蒸鍋 料理鍋 蒸煮鍋 陶瓷 一年保固 快煮鍋"},{"shopid":50662979,"itemid":49511528989,"group":"居家生活","monthly":88,"name":"抽屜收納盒 5L10L25L18L居家生活 日式無印風 可疊加 透明收納櫃 抽屜 收納盒 收納箱"},{"shopid":50662979,"itemid":45869712861,"group":"生活好物","monthly":87,"name":"IRIS OHYAMA 袋鼠家族暖暖包30入/50入裝 貼式暖暖包 暖暖貼"}]}</script>
 <script id="pd-hot20-script">
-(()=>{const data=JSON.parse(document.getElementById('pd-hot20-data').textContent);const catalog=new Map(pandoraProducts.map(p=>[p.shopid+':'+p.itemid,p]));const ol=document.getElementById('pd-hot20-list');const fmt=new Intl.NumberFormat('zh-TW');
-document.getElementById('pd-hot20-meta').append('｜更新：'+data.checked+'（台灣）');
-data.rows.forEach((r,i)=>{const p=catalog.get(r.shopid+':'+r.itemid);if(!p)return;const li=document.createElement('li');li.id='pd-hot20-rank-'+(i+1);
-const num=document.createElement('span');num.className='pd-hot20-no';num.textContent=String(i+1).padStart(2,'0');
+(()=>{const data=JSON.parse(document.getElementById('pd-hot20-data').textContent);
+const catalog=new Map(pandoraProducts.map(p=>[p.shopid+':'+p.itemid,p]));
+const rank=data.rows.map(r=>[r,catalog.get(r.shopid+':'+r.itemid)]).filter(([,p])=>p);
+const ol=document.getElementById('pd-hot20-list'), controls=[...document.querySelectorAll('.pd-compact-pages')];
+const fmt=new Intl.NumberFormat('zh-TW'), size=10, pages=Math.ceil(rank.length/size);
+const title=document.getElementById('pd-hot20-title');
+let page=1;
+document.getElementById('pd-hot20-meta').textContent=data.checked.replaceAll('-','/')+' 查核｜依蝦皮月銷量排序，非單日銷量或全站官方榜。';
+const btn=(label,step,box)=>{const el=document.createElement('button');el.type='button';el.textContent=label;el.addEventListener('click',()=>go(page+step,box));return el;};
+for(const box of controls){const prev=btn('上一頁',-1,box),next=btn('下一頁',1,box),select=document.createElement('select');
+select.setAttribute('aria-label',box.getAttribute('aria-label'));for(let i=1;i<=pages;i++)select.add(new Option((1+(i-1)*size)+'–'+Math.min(rank.length,i*size)+' 名',String(i)));
+select.addEventListener('change',()=>go(Number(select.value),box));box.append(prev,select,next);box.controls={prev,next,select};box.hidden=pages<=1;}
+function go(n,box){page=Math.max(1,Math.min(pages,n));draw();if(box.dataset.place==='bottom'){title.focus({preventScroll:true});title.scrollIntoView({block:'start'});}}
+function draw(){ol.replaceChildren();ol.start=(page-1)*size+1;
+for(const [j,[r,p]] of rank.slice((page-1)*size,page*size).entries()){
+const i=(page-1)*size+j+1,li=document.createElement('li');li.id='pd-hot20-rank-'+i;
+const num=document.createElement('span');num.className='pd-hot20-no';num.textContent=String(i).padStart(2,'0');
 const pic=document.createElement('img');pic.src='https://down-tw.img.susercontent.com/file/'+p.image;pic.alt='';pic.loading='lazy';pic.decoding='async';pic.onerror=()=>{pic.style.visibility='hidden';};
-const info=document.createElement('div');const name=document.createElement('h3');name.textContent=r.name;const desc=document.createElement('small');desc.textContent=r.group+'・月銷 '+fmt.format(r.monthly);info.append(name,desc);
-const a=document.createElement('a');a.href=makeAffiliateProductUrl(p);a.rel='sponsored noopener noreferrer';a.textContent='去蝦皮 ↗';a.setAttribute('aria-label','去蝦皮看 '+r.name);li.append(num,pic,info,a);ol.append(li);});
-if(/^#pd-hot20(?:-rank-\d+)?$/.test(location.hash))requestAnimationFrame(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView({block:'start'}));
+const info=document.createElement('div');const name=document.createElement('h3');name.textContent=r.name;name.title=r.name;const desc=document.createElement('small');desc.textContent='月銷 '+fmt.format(r.monthly);info.append(name,desc);
+const a=document.createElement('a');a.href=makeAffiliateProductUrl(p);a.textContent='去蝦皮';a.setAttribute('aria-label','去蝦皮看 '+r.name);a.target='_blank';a.rel='noopener noreferrer';li.append(num,pic,info,a);ol.append(li);}
+for(const box of controls){const {prev,next,select}=box.controls;prev.disabled=page<=1;next.disabled=page>=pages;select.value=String(page);}
+}
+draw();
+const directRank=Number(location.hash.match(/^#pd-hot20-rank-(\d+)$/)?.[1]);if(directRank>0&&directRank<=rank.length){page=Math.ceil(directRank/size);draw();requestAnimationFrame(()=>document.getElementById('pd-hot20-rank-'+directRank)?.scrollIntoView());}
+})();
+</script>
+
+<script id="pd-compact-script">
+(()=>{const $=s=>document.querySelector(s);
+const more=document.createElement('section');more.id='pd-compact-more';more.setAttribute('aria-label','直播、貼圖與購物說明');
+$('main>footer')?.before(more);
+const shorten=(selector,text)=>{const e=$(selector);if(e)e.innerHTML=text;};
+shorten('.live-room-message','加車後可在直播聊天室留言。<small class="bilingual-en" lang="en">Message me in the live chat after adding an item.</small>');
+shorten('.live-room-heading','直播與優惠 <small class="bilingual-en" lang="en">Live shopping &amp; offers</small>');
+shorten('.live-room-cta','進直播間 <small class="bilingual-en" lang="en">Watch Live</small>');
+shorten('#productShowcase h2','商品分類 <small class="pd-compact-en" lang="en">Browse Categories</small>');
+shorten('#pd-brand-pages h2','品牌商城 <small class="pd-compact-en" lang="en">Brand Stores</small>');
+const fold=(found,label,en,open=false)=>{if(!found)return;const d=document.createElement('details'),s=document.createElement('summary'),small=document.createElement('small');s.textContent=label;small.lang='en';small.textContent=en;s.append(small);d.open=open;d.append(s,found);more.append(d);};
+fold($('[aria-label="潘哆啦百寶鑲直播間"]'),'直播間','Live Shopping',true);
+fold($('[aria-label="潘哆啦專屬 LINE 貼圖小舖"]'),'LINE 貼圖','LINE Stickers',true);
+fold($('.live-announcement'),'開播與領券資訊','Live & Voucher Details');
+fold($('[aria-label="蝦皮短影音購買區"]'),'短影音商品說明','Video Shopping');
+fold($('[aria-label="安心購物提醒"]'),'安心購物提醒','Shopping Tips');
+fold($('.wish-home'),'本機瀏覽紀錄','On-device Activity');
+const groups={
+hot:[$('#pd-hot20')],
+direct:[$('#pd-front')],deals:[$('#pd-front')],
+catalog:[$('#productShowcase')],
+brands:[$('#pd-brand-pages'),$('#officialMallHub')],
+more:[more]};
+const elements=[...new Set(Object.values(groups).flat().filter(Boolean))];
+const nav=[...document.querySelectorAll('#pd-compact-nav [data-view]')];
+const hashView=()=>{const h=location.hash;
+if(!h||h==='#pd-hot100'||h.startsWith('#pd-hot20'))return 'hot';
+if(h.startsWith('#pd-deals')||h.startsWith('#pd-double'))return 'deals';
+if(/#(?:shopeeDirectDeals|pd-front|pdDirect|official(?:Top|Home|Paper))/.test(h))return 'direct';
+if(/#(?:product|shopping-zone)/.test(h))return 'catalog';
+if(/#(?:pd-brand-pages|officialMallHub)/.test(h))return 'brands';
+if(h==='#pd-compact-more')return 'more';
+const e=document.getElementById(h.slice(1));return elements.find(x=>e&&x.contains(e))===more?'more':'hot';};
+function show(k){$('#shopping-zone').classList.toggle('pd-compact-hide',!['catalog','brands'].includes(k));$('.shopping-zone-heading').classList.add('pd-compact-hide');for(const e of elements)e.classList.toggle('pd-compact-hide',!groups[k].includes(e));
+for(const a of nav){if(a.dataset.view===k)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}}
+function handle(){const k=hashView();show(k);if(k==='more'){const target=document.getElementById(location.hash.slice(1));if(target?.closest('details'))target.closest('details').open=true;}}
+for(const a of nav)a.addEventListener('click',()=>show(a.dataset.view));window.addEventListener('hashchange',handle);
+for(const b of document.querySelectorAll('#pd-front-choices button'))b.addEventListener('click',()=>show(b.dataset.panel));
+handle();
 })();
 </script>
 </body>
