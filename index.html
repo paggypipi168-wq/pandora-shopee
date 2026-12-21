@@ -492,6 +492,26 @@ main .pd-compact-hide{display:none!important} .pd-compact-hero{padding:20px clam
  <a href="https://s.shopee.tw/AKcWqdbhGP" rel="noopener noreferrer"><b>🎬 看短影音</b><small lang="en">Watch Videos</small></a>
  <a href="https://collshp.com/674531?view=storefront" rel="noopener noreferrer"><b>🔴 進直播間</b><small lang="en">Watch Live</small></a>
 </section>
+<!-- PD-QUICK-PICK:BEGIN -->
+<style>
+#pd-quick-pick{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:12px;padding:12px;margin:10px 0 12px;border:1px solid #e8cbd9;border-radius:16px;background:#fff4f8;color:#54233e;scroll-margin-top:12px}
+#pd-quick-pick img{width:64px;height:64px;object-fit:cover;border-radius:9px;background:#fff}
+#pd-quick-pick h2{margin:0;font-size:1rem;line-height:1.35}
+#pd-quick-pick p{margin:3px 0;color:#67364e;font-size:.9rem}
+#pd-quick-pick small{display:block;color:#67364e;font-size:.85rem}
+#pd-quick-pick a{display:inline-flex;min-height:44px;align-items:center;margin-top:6px;padding:0 12px;border-radius:10px;background:#762747;color:#fff;text-decoration:none;font-weight:700;font-size:.9rem}
+#pd-quick-pick a:focus-visible{outline:2px solid #762747;outline-offset:3px}
+</style>
+<section id="pd-quick-pick" aria-labelledby="pd-quick-title">
+<img src="https://down-tw.img.susercontent.com/file/sg-11134301-82596-mtem9igav0ug4f" alt="" width="64" height="64" decoding="async">
+<div>
+<h2 id="pd-quick-title">☔ 下雨出門，怕鞋襪濕透？</h2>
+<p>薔薇貓咪選物｜TOPSON 快穿雨鞋套</p>
+<small lang="en">Rainy-day pick: TOPSON shoe covers</small>
+<a id="pd-quick-buy" href="https://shopee.tw/product/50662979/44913552694">到蝦皮看尺寸 <span lang="en">&nbsp;· See sizes</span></a>
+</div>
+</section>
+<!-- PD-QUICK-PICK:END -->
 <nav id="pd-compact-nav" aria-label="主選單">
  <a href="#pd-hot100" data-view="hot"><b>🔥 熱門 TOP 100</b><small lang="en">Top Picks</small></a>
  <a href="#shopeeDirectDeals" data-view="direct"><b>🛍️ 蝦皮直營</b><small lang="en">Shopee Direct</small></a>
@@ -1064,6 +1084,8 @@ function makeAffiliateProductUrl(item){
   const affiliateId=getPandoraAffiliateId(item.itemid);
   return 'https://s.shopee.tw/an_redir?origin_link='+encodeURIComponent(original)+'&affiliate_id='+affiliateId;
 }
+
+document.getElementById('pd-quick-buy').href=makeAffiliateProductUrl({shopid:50662979,itemid:44913552694});
 
 function renderProductFilters(){
   productFilters.replaceChildren();
