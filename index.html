@@ -492,6 +492,8 @@ main .pd-compact-hide{display:none!important} .pd-compact-hero{padding:20px clam
  <a href="https://s.shopee.tw/AKcWqdbhGP" rel="noopener noreferrer"><b>🎬 看短影音</b><small lang="en">Watch Videos</small></a>
  <a href="https://collshp.com/674531?view=storefront" rel="noopener noreferrer"><b>🔴 進直播間</b><small lang="en">Watch Live</small></a>
 </section>
+<style id="pd-converter-shortcut-style">#pd-converter-home{display:grid;grid-template-columns:1fr auto;gap:2px 8px;align-items:center;padding:12px;border:1px solid #e2b1c9;background:#fff0f6;border-radius:13px;margin:8px 0;color:#762747;text-decoration:none}#pd-converter-home b{font-size:16px}#pd-converter-home small{grid-row:2;font-size:12px}#pd-converter-home span{grid-column:2;grid-row:1/3;font-weight:700}#pd-coupon-converter{scroll-margin-top:12px;margin:10px 0 14px}#pd-converter-home:focus-visible{outline:2px solid #762747;outline-offset:2px}</style>
+<a id="pd-converter-home" href="#pd-coupon-converter" aria-label="93折社群券連結自動轉換器"><b>🎟️ 93折社群券｜連結自動轉換器</b><small lang="en">7% off · Link converter</small><span>立即使用 →</span></a>
 <!-- PD-QUICK-PICK:BEGIN -->
 <style>
 #pd-quick-pick{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:12px;padding:12px;margin:10px 0 12px;border:1px solid #e8cbd9;border-radius:16px;background:#fff4f8;color:#54233e;scroll-margin-top:12px}
@@ -646,6 +648,28 @@ main .pd-compact-hide{display:none!important} .pd-compact-hero{padding:20px clam
   <h2 id="pd-deals-title">🎟️ 蝦皮領券與免運指南</h2>
   <p class="pd-deal-date">優惠資訊核對：2026/12/19（台灣時間）</p>
   <p class="pd-deal-intro">先領券，再結帳。<small class="pd-compact-en" lang="en">Claim vouchers before checkout.</small></p>
+<section id="pd-coupon-converter" class="coupon-converter" aria-labelledby="convert-title">
+    <h2 id="convert-title">限量 93 折社群推廣券 <small class="en-line">Limited 7% OFF Community Coupon</small></h2>
+    <p class="coupon-lead">先用先贏！每日 0 點補券 <small class="en-line">First come, first served · New coupons daily at 00:00</small></p>
+    <p class="coupon-value">低消 $49・最高折 $50 <small class="en-line">Min. spend $49 · Save up to $50</small></p>
+    <div class="coupon-rule">【連結自動轉換器】 <small class="en-line">Product Link Converter</small></div>
+    <p class="coupon-intro">快速方便，馬上轉換商品連結！ <small class="bilingual-en">Convert product links quickly and easily.</small></p>
+    <p class="coupon-step">❶ 點擊轉換後的連結，前往領券<small class="bilingual-en">Tap the converted link to visit the coupon page.</small></p>
+    <p class="coupon-step">❷ 每人限領／使用五張（依活動資格與規則為準）<small class="bilingual-en">Up to 5 coupons per person, subject to campaign rules.</small></p>
+    <div class="counter"><span>已輸入商品網址<small class="bilingual-en">Links entered</small></span><span><strong id="count">0</strong> ／ 10 個<small class="bilingual-en">links</small></span></div>
+    <p class="hint">貼上蝦皮商品連結（一行一個）<small class="bilingual-en">Paste Shopee product links, one per line.</small></p>
+    <label for="src">貼上蝦皮商品連結（一行一個）<small class="bilingual-en">Paste Shopee product links, one per line.</small></label>
+    <textarea id="src" placeholder="請貼上商品連結……"></textarea>
+    <button class="primary" id="make" type="button">立即轉換連結 <small>Convert Links Now</small></button>
+    <button class="clear" id="clear" type="button">清除，重新輸入<small class="bilingual-en">Clear and start again</small></button>
+    <label>轉換完成後，點擊連結前往蝦皮<small class="bilingual-en">After conversion, tap a link to continue to Shopee.</small></label>
+    <div id="results" class="results" aria-live="polite"></div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <div class="notice">
+      <div class="notice-icon">🎟️</div>
+      <div><b>優惠券使用提醒</b><br>93 折社群優惠券可透過上方商品連結自動轉換器操作；轉換後點商品連結前往蝦皮；如果有符合資格的優惠券，請在 App 領取並於結帳選用。券量及更新時間依活動頁為準。實際是否成功套用及適用資格，請以蝦皮頁面與結帳畫面顯示為準。<small class="bilingual-en">Use the product link converter above to access the 7% off community coupon. After conversion, open the product in Shopee to check, claim, and select any eligible coupon at checkout. Availability and refresh times are set by Shopee. Final eligibility and application are subject to what Shopee displays at checkout.</small></div>
+    </div>
+  </section>
   <aside id="pd-double-coupon" aria-labelledby="pd-double-title">
     <h3 id="pd-double-title">✨ 賣場券＋蝦皮券，符合條件可一起用</h3><p>符合條件可一起用；以結帳明細為準。</p><details><summary>看領券與疊券教學 <small lang="en">How to use vouchers</small></summary>
     <ol>
@@ -713,29 +737,8 @@ main .pd-compact-hide{display:none!important} .pd-compact-hero{padding:20px clam
     </div>
     <p class="announce-blessing">感謝大家的支持，很高興為您服務 ♡<small>Thank you for your support. It’s always our pleasure to serve you!</small></p>
     <p class="announce-blessing">🛍️ 喜歡的商品點一下，就能前往蝦皮 App 瀏覽與下單。記得先領券再結帳，祝您蝦拼愉快！</p>
-    <div class="announcement-coupon-heading">🎁 優惠券與購物好康集中整理</div>
-<section class="coupon-converter" aria-labelledby="convert-title">
-    <h2 id="convert-title">限量 93 折社群推廣券 <small class="en-line">Limited 7% OFF Community Coupon</small></h2>
-    <p class="coupon-lead">先用先贏！每日 0 點補券 <small class="en-line">First come, first served · New coupons daily at 00:00</small></p>
-    <p class="coupon-value">低消 $49・最高折 $50 <small class="en-line">Min. spend $49 · Save up to $50</small></p>
-    <div class="coupon-rule">【連結自動轉換器】 <small class="en-line">Product Link Converter</small></div>
-    <p class="coupon-intro">快速方便，馬上轉換商品連結！ <small class="bilingual-en">Convert product links quickly and easily.</small></p>
-    <p class="coupon-step">❶ 點擊轉換後的連結，前往領券<small class="bilingual-en">Tap the converted link to visit the coupon page.</small></p>
-    <p class="coupon-step">❷ 每人限領／使用五張（依活動資格與規則為準）<small class="bilingual-en">Up to 5 coupons per person, subject to campaign rules.</small></p>
-    <div class="counter"><span>已輸入商品網址<small class="bilingual-en">Links entered</small></span><span><strong id="count">0</strong> ／ 10 個<small class="bilingual-en">links</small></span></div>
-    <p class="hint">貼上蝦皮商品連結（一行一個）<small class="bilingual-en">Paste Shopee product links, one per line.</small></p>
-    <label for="src">貼上蝦皮商品連結（一行一個）<small class="bilingual-en">Paste Shopee product links, one per line.</small></label>
-    <textarea id="src" placeholder="請貼上商品連結……"></textarea>
-    <button class="primary" id="make" type="button">立即轉換連結 <small>Convert Links Now</small></button>
-    <button class="clear" id="clear" type="button">清除，重新輸入<small class="bilingual-en">Clear and start again</small></button>
-    <label>轉換完成後，點擊連結前往蝦皮<small class="bilingual-en">After conversion, tap a link to continue to Shopee.</small></label>
-    <div id="results" class="results" aria-live="polite"></div>
-    <div class="status" id="status" role="status" aria-live="polite"></div>
-    <div class="notice">
-      <div class="notice-icon">🎟️</div>
-      <div><b>優惠券使用提醒</b><br>93 折社群優惠券可透過上方商品連結自動轉換器操作；轉換後點商品連結前往蝦皮；如果有符合資格的優惠券，請在 App 領取並於結帳選用。券量及更新時間依活動頁為準。實際是否成功套用及適用資格，請以蝦皮頁面與結帳畫面顯示為準。<small class="bilingual-en">Use the product link converter above to access the 7% off community coupon. After conversion, open the product in Shopee to check, claim, and select any eligible coupon at checkout. Availability and refresh times are set by Shopee. Final eligibility and application are subject to what Shopee displays at checkout.</small></div>
-    </div>
-  </section>
+    <div class="announcement-coupon-heading">🎁 優惠券與購物好康集中整理</div><p><a href="#pd-coupon-converter" class="coupon-button">🎟️ 93折連結自動轉換器 →</a></p>
+
     <div class="announcement-coupon-links" aria-label="其他蝦皮優惠入口">
       <a class="coupon-button" href="https://s.shopee.tw/5VXEPWY5L7" target="_self" rel="noopener noreferrer"><span aria-hidden="true">💳</span><span>信用卡＆郵局 VISA 優惠券<small>點我領取蝦皮優惠券 →</small></span></a>
       <a class="coupon-button vip-button" href="https://s.shopee.tw/5LDr0JkgPC" target="_self" rel="noopener noreferrer"><span aria-hidden="true">👑</span><span>蝦皮 VIP 會員優惠<small>符合資格者首月免費體驗・月月領 60 蝦幣</small></span></a>
@@ -932,9 +935,9 @@ function pdMakeDirectPager(grid,paint){
   function panel(which){direct.hidden=which!=='direct';deals.hidden=which!=='deals';tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.panel===which)));}
   function showHash(land){const hash=window.location.hash;const i=links.findIndex(a=>a.hash===hash);
     if(i!==-1){panel('direct');shelf(i);}
-    else if(hash==='#pd-deals'||hash==='#pd-double-coupon'){panel('deals');}
+    else if(hash==='#pd-deals'||hash==='#pd-double-coupon'||hash==='#pd-coupon-converter'){panel('deals');}
     else if(hash==='#shopeeDirectDeals'||hash==='#pd-front'){panel('direct');}
-    if(land&&(i!==-1||hash==='#pd-deals'||hash==='#pd-double-coupon'))setTimeout(()=>document.getElementById(hash.slice(1))?.scrollIntoView({block:'start'}),0);
+    if(land&&(i!==-1||hash==='#pd-deals'||hash==='#pd-double-coupon'||hash==='#pd-coupon-converter'))setTimeout(()=>document.getElementById(hash.slice(1))?.scrollIntoView({block:'start'}),0);
   }
   nav.hidden=false;shelf(0);panel('direct');showHash(false);
   window.addEventListener('hashchange',()=>showHash(true));
@@ -1466,7 +1469,7 @@ const elements=[...new Set(Object.values(groups).flat().filter(Boolean))];
 const nav=[...document.querySelectorAll('#pd-compact-nav [data-view]')];
 const hashView=()=>{const h=location.hash;
 if(!h||h==='#pd-hot100'||h.startsWith('#pd-hot20'))return 'hot';
-if(h.startsWith('#pd-deals')||h.startsWith('#pd-double'))return 'deals';
+if(h.startsWith('#pd-deals')||h.startsWith('#pd-double')||h==='#pd-coupon-converter')return 'deals';
 if(/#(?:shopeeDirectDeals|pd-front|pdDirect|official(?:Top|Home|Paper))/.test(h))return 'direct';
 if(/#(?:product|shopping-zone)/.test(h))return 'catalog';
 if(/#(?:pd-brand-pages|officialMallHub)/.test(h))return 'brands';
