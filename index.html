@@ -501,16 +501,9 @@ main .pd-compact-hide{display:none!important} .pd-compact-hero{padding:20px clam
 #pd-quick-pick small{display:block;color:#67364e;font-size:.85rem}
 #pd-quick-pick a{display:inline-flex;min-height:44px;align-items:center;margin-top:6px;padding:0 12px;border-radius:10px;background:#762747;color:#fff;text-decoration:none;font-weight:700;font-size:.9rem}
 #pd-quick-pick a:focus-visible{outline:2px solid #762747;outline-offset:3px}
+#pd-quick-pick{display:block}#pd-quick-pick header{margin-bottom:8px}.pd-quick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.pd-quick-card{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:8px;padding:8px;border-radius:12px;background:white;border:1px solid #f0d7e2}.pd-quick-card h3{font-size:.9rem;line-height:1.25;margin:0}.pd-quick-card p{font-size:.8rem!important;margin:2px 0!important}.pd-quick-card p small{font-size:.7rem!important}.pd-quick-card a{min-height:36px!important;margin-top:3px!important;padding:0 8px!important;font-size:.8rem!important}@media(max-width:650px){.pd-quick-grid{grid-template-columns:1fr}.pd-quick-card{grid-template-columns:64px minmax(0,1fr)}}
 </style>
-<section id="pd-quick-pick" aria-labelledby="pd-quick-title">
-<img src="https://down-tw.img.susercontent.com/file/sg-11134301-82596-mtem9igav0ug4f" alt="" width="64" height="64" decoding="async">
-<div>
-<h2 id="pd-quick-title">☔ 下雨出門，怕鞋襪濕透？</h2>
-<p>薔薇貓咪選物｜TOPSON 快穿雨鞋套</p>
-<small lang="en">Rainy-day pick: TOPSON shoe covers</small>
-<a id="pd-quick-buy" href="https://shopee.tw/product/50662979/44913552694">到蝦皮看尺寸 <span lang="en">&nbsp;· See sizes</span></a>
-</div>
-</section>
+<section id="pd-quick-pick" aria-labelledby="pd-quick-title" data-checked="2026-12-23"><header><h2 id="pd-quick-title">🌹 薔薇貓咪選物｜每日三品</h2><small lang="en">Three daily picks · 12/23</small></header><div class="pd-quick-grid"><article class="pd-quick-card"><img src="https://down-tw.img.susercontent.com/file/5dae44f606ead42969316947d2a2a98b" alt="" loading="lazy" decoding="async" width="64" height="64"><div><h3>三好米 台梗壽司米</h3><p>家裡煮飯補貨 <small lang="en">Taiwan rice</small></p><a data-pd-quick-shop="50662979" data-pd-quick-item="25579456945" href="https://shopee.tw/product/50662979/25579456945">看商品 →</a></div></article><article class="pd-quick-card"><img src="https://down-tw.img.susercontent.com/file/sg-11134301-82582-mtgid3ygggllea" alt="" loading="lazy" decoding="async" width="64" height="64"><div><h3>Xiaomi 20000mAh 行動電源</h3><p>出門手機補電 <small lang="en">Power bank</small></p><a data-pd-quick-shop="50662979" data-pd-quick-item="44919329461" href="https://shopee.tw/product/50662979/44919329461">看商品 →</a></div></article><article class="pd-quick-card"><img src="https://down-tw.img.susercontent.com/file/sg-11134301-8260v-mj57eqr0ewhv13" alt="" loading="lazy" decoding="async" width="64" height="64"><div><h3>飯友 常溫寶寶粥</h3><p>依口味確認適用月齡 <small lang="en">Baby porridge</small></p><a data-pd-quick-shop="50662979" data-pd-quick-item="25779456874" href="https://shopee.tw/product/50662979/25779456874">看商品 →</a></div></article></div></section>
 <!-- PD-QUICK-PICK:END -->
 <nav id="pd-compact-nav" aria-label="主選單">
  <a href="#pd-hot100" data-view="hot"><b>🔥 熱門 TOP 100</b><small lang="en">Top Picks</small></a>
@@ -1099,7 +1092,7 @@ function makeAffiliateProductUrl(item){
   return 'https://s.shopee.tw/an_redir?origin_link='+encodeURIComponent(original)+'&affiliate_id='+affiliateId;
 }
 
-document.getElementById('pd-quick-buy').href=makeAffiliateProductUrl({shopid:50662979,itemid:44913552694});
+document.querySelectorAll('[data-pd-quick-shop][data-pd-quick-item]').forEach(a=>{a.href=makeAffiliateProductUrl({shopid:Number(a.dataset.pdQuickShop),itemid:Number(a.dataset.pdQuickItem)});});
 
 function renderProductFilters(){
   productFilters.replaceChildren();
