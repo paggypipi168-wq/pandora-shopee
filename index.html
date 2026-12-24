@@ -492,6 +492,62 @@ main .pd-compact-hide{display:none!important} .pd-compact-hero{padding:20px clam
  <a href="https://s.shopee.tw/AKcWqdbhGP" rel="noopener noreferrer"><b>🎬 看短影音</b><small lang="en">Watch Videos</small></a>
  <a href="https://collshp.com/674531?view=storefront" rel="noopener noreferrer"><b>🔴 進直播間</b><small lang="en">Watch Live</small></a>
 </section>
+<!-- PD-EVENT-CAROUSEL:BEGIN -->
+<style id="pd-event-carousel-style">
+#pd-event-carousel{margin:0 0 12px;scroll-margin-top:10px;border:1px solid #e8cbd9;border-radius:16px;overflow:hidden;background:#fff;color:#52243d;text-align:left}
+#pd-event-carousel .pd-event-head{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 12px;background:#fff6fa;font-size:13px;font-weight:800;letter-spacing:.02em}
+#pd-event-carousel .pd-event-head small{font-size:10px;color:#75445d;font-weight:600}
+#pd-event-carousel .pd-event-stage{position:relative;display:grid;min-width:0}
+#pd-event-carousel .pd-event-slide{box-sizing:border-box;isolation:isolate;position:relative;min-width:0;min-height:172px;padding:14px 16px 15px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;overflow:hidden;background:linear-gradient(120deg,#8d1e40,#c44249 67%,#e78145);color:white}
+#pd-event-carousel .pd-event-slide[hidden]{display:none!important}
+#pd-event-carousel .pd-event-slide:before,#pd-event-carousel .pd-event-slide:after{content:"";position:absolute;z-index:-1;border-radius:50%;pointer-events:none;border:1px solid #ffffff40;background:#ffffff0d;width:170px;height:170px;right:-45px;top:-62px}
+#pd-event-carousel .pd-event-slide:after{width:110px;height:110px;right:50px;top:auto;bottom:-70px}
+#pd-event-carousel .pd-event-slide.gold{background:linear-gradient(120deg,#874014,#ad5f1b 67%,#dc9238)}
+#pd-event-carousel .pd-event-slide.evergreen{background:linear-gradient(120deg,#174f45,#28765e 72%,#49926f)}
+#pd-event-carousel .pd-event-slide.violet{background:linear-gradient(120deg,#512859,#774076 70%,#a85a91)}
+#pd-event-carousel .pd-event-copy{min-width:0;z-index:1}
+#pd-event-carousel .pd-event-tag{display:inline-flex;gap:5px;flex-wrap:wrap;align-items:center;padding:3px 8px;border:1px solid #ffffff70;border-radius:20px;font-size:11px;font-weight:800;letter-spacing:.02em;background:#ffffff16}
+#pd-event-carousel .pd-event-status{font-size:10px;font-weight:800;color:#ffefb0}
+#pd-event-carousel h3{margin:7px 0 1px;line-height:1.1;color:#fff8d9;font-size:clamp(25px,7.1vw,43px);font-weight:900;letter-spacing:-.035em;text-shadow:0 2px 8px #2a17224d;overflow-wrap:anywhere}
+#pd-event-carousel .pd-event-en{font-size:11px;line-height:1.2;color:#fff;display:block;font-weight:600;margin:0 0 4px}
+#pd-event-carousel .pd-event-detail,#pd-event-carousel .pd-event-time{margin:3px 0;font-size:12px;line-height:1.4;color:white;font-weight:650}
+#pd-event-carousel .pd-event-time{color:#fff4d5;font-size:11px;font-weight:500}
+#pd-event-carousel .pd-event-aside{display:grid;justify-items:center;align-content:center;gap:8px;min-width:86px;max-width:100px;z-index:1}
+#pd-event-carousel .pd-event-icon{font-size:38px;line-height:1;filter:drop-shadow(0 4px 5px #270f2255)}
+#pd-event-carousel .pd-event-cta{display:flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;padding:7px 9px;border-radius:10px;font-size:12px;font-weight:850;line-height:1.15;text-align:center;background:#fff3c7;color:#552624;text-decoration:none;box-shadow:0 2px 8px #3c15282b}
+#pd-event-carousel .pd-event-control{display:flex;gap:6px;align-items:center;justify-content:space-between;padding:3px 8px}
+#pd-event-carousel .pd-event-control button{min-width:35px;min-height:40px;padding:4px 9px;border:0;border-radius:9px;background:#fff;font-size:14px;cursor:pointer;color:#6a2c4c;box-shadow:none;margin:0;width:auto}
+#pd-event-carousel .pd-event-pages{display:flex;gap:3px;align-items:center;justify-content:center;flex:1}
+#pd-event-carousel .pd-event-pages button{min-width:22px;min-height:40px;width:22px;padding:0;box-shadow:none;position:relative}
+#pd-event-carousel .pd-event-pages button:before{content:"";width:8px;height:8px;display:block;margin:auto;background:#dfbccd;border-radius:20px}
+#pd-event-carousel .pd-event-pages button[aria-current="true"]:before{width:17px;background:#832e55}
+#pd-event-carousel .pd-event-note{margin:0 12px 8px;color:#785568;font-size:10px;line-height:1.4}
+#pd-event-carousel :is(button,a):focus-visible{outline:2px solid #edaf45;outline-offset:2px}
+@media(max-width:340px){#pd-event-carousel .pd-event-slide{padding:10px;gap:5px}#pd-event-carousel .pd-event-aside{min-width:74px;max-width:82px}#pd-event-carousel .pd-event-icon{font-size:31px}#pd-event-carousel h3{font-size:24px}}
+</style>
+<section id="pd-event-carousel" aria-label="近期蝦皮好康輪播" data-checked="2026-12-24">
+<div class="pd-event-head"><span>🔥 近期蝦皮好康</span><small lang="en">Latest Deals</small></div>
+<div class="pd-event-stage">
+<article class="pd-event-slide rose" data-start="2026-12-25T00:00:00+08:00" data-end="2026-12-26T00:00:00+08:00" ><div class="pd-event-copy"><span class="pd-event-tag">12/25 商城狂購節 <span class="pd-event-status">活動預告</span></span><h3>25% 蝦幣回饋</h3><small class="pd-event-en" lang="en">25% Coins Cashback</small><p class="pd-event-detail">商城滿 $2,000｜最高回饋 1,000 蝦幣</p><p class="pd-event-time">00・12・16・19 點限時搶</p></div><div class="pd-event-aside"><span class="pd-event-icon" aria-hidden="true">✦</span><a class="pd-event-cta" data-pd-campaign href="https://shopee.tw/m/shopee-mall-sale" rel="noopener noreferrer">搶先查看活動 →</a></div></article>
+<article class="pd-event-slide gold" data-start="2026-12-25T00:00:00+08:00" data-end="2026-12-25T02:00:00+08:00" hidden><div class="pd-event-copy"><span class="pd-event-tag">12/25 午夜加碼 <span class="pd-event-status">活動預告</span></span><h3>滿 $100 折 $50</h3><small class="pd-event-en" lang="en">NT$50 Off NT$100</small><p class="pd-event-detail">12/25 00:00–02:00 限量券</p><p class="pd-event-time">先領券，再結帳</p></div><div class="pd-event-aside"><span class="pd-event-icon" aria-hidden="true">🎁</span><a class="pd-event-cta" data-pd-campaign href="https://shopee.tw/m/shopee-mall-sale" rel="noopener noreferrer">查看限量券 →</a></div></article>
+<article class="pd-event-slide evergreen" data-start="2026-12-25T00:00:00+08:00" data-end="2026-12-26T00:00:00+08:00" hidden><div class="pd-event-copy"><span class="pd-event-tag">12/25 超商免運 <span class="pd-event-status">活動預告</span></span><h3>加碼 2 張免運券</h3><small class="pd-event-en" lang="en">2 Extra Shipping Vouchers</small><p class="pd-event-detail">限量領取｜使用門檻、物流依券面</p><p class="pd-event-time">12/25 活動日</p></div><div class="pd-event-aside"><span class="pd-event-icon" aria-hidden="true">📦</span><a class="pd-event-cta" data-pd-campaign href="https://shopee.tw/m/shopee-mall-sale" rel="noopener noreferrer">查看免運券 →</a></div></article>
+<article class="pd-event-slide violet" data-start="2026-12-25T00:00:00+08:00" data-end="2026-12-26T00:00:00+08:00" hidden><div class="pd-event-copy"><span class="pd-event-tag">12/25 VIP 新戶 <span class="pd-event-status">活動預告</span></span><h3>滿千折 $250</h3><small class="pd-event-en" lang="en">New VIP · NT$250 Off</small><p class="pd-event-detail">限首次訂閱 VIP 新戶</p><p class="pd-event-time">00・12・18・20 點限量</p></div><div class="pd-event-aside"><span class="pd-event-icon" aria-hidden="true">👑</span><a class="pd-event-cta" data-pd-campaign href="https://shopee.tw/m/shopee-mall-sale" rel="noopener noreferrer">了解會員優惠 →</a></div></article>
+<article class="pd-event-slide gold" hidden><div class="pd-event-copy"><span class="pd-event-tag">蝦皮直營・天天好康</span><h3>先領券 再補貨</h3><small class="pd-event-en" lang="en">Shopee Direct · Claim Vouchers</small><p class="pd-event-detail">零食、紙品、居家日用品</p><p class="pd-event-time">優惠依蝦皮當下顯示</p></div><div class="pd-event-aside"><span class="pd-event-icon" aria-hidden="true">🛍️</span><a class="pd-event-cta" data-pd-campaign href="https://shopee.tw/m/FMCGCPTAB" rel="noopener noreferrer">逛直營領券 →</a></div></article>
+<article class="pd-event-slide rose" hidden><div class="pd-event-copy"><span class="pd-event-tag">每日限時特賣</span><h3>整點搶好物</h3><small class="pd-event-en" lang="en">Daily Flash Deals</small><p class="pd-event-detail">分時段優惠，售完為止</p><p class="pd-event-time">點入查看目前場次</p></div><div class="pd-event-aside"><span class="pd-event-icon" aria-hidden="true">⚡</span><a class="pd-event-cta" data-pd-campaign href="https://shopee.tw/flash_sale" rel="noopener noreferrer">看現正特賣 →</a></div></article>
+</div>
+<div class="pd-event-control"><button type="button" data-event-prev aria-label="上一張">‹</button><div class="pd-event-pages" aria-label="選擇活動"></div><button type="button" data-event-next aria-label="下一張">›</button><button type="button" data-event-pause aria-label="暫停輪播" aria-pressed="false">Ⅱ</button></div>
+<p class="pd-event-note">優惠數量有限；以蝦皮券面、活動規則與結帳顯示為準。</p>
+</section>
+<script id="pd-event-carousel-script">
+(()=>{const root=document.getElementById('pd-event-carousel');if(!root)return;const slides=[...root.querySelectorAll('.pd-event-slide')],pages=root.querySelector('.pd-event-pages'),pause=root.querySelector('[data-event-pause]');let eligible=[],current=null,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,timer;const now=()=>Date.now();function getEligible(){return slides.filter(s=>!s.dataset.end||now()<Date.parse(s.dataset.end));}
+function pauseState(){pause.textContent=paused?'▶':'Ⅱ';pause.setAttribute('aria-label',paused?'播放輪播':'暫停輪播');pause.setAttribute('aria-pressed',String(paused));}
+function update(){eligible=getEligible();for(const s of eligible){const badge=s.querySelector('.pd-event-status');if(badge)badge.textContent=now()<Date.parse(s.dataset.start)?'活動預告':'活動中';}if(!eligible.includes(current))current=eligible[0];slides.forEach(s=>s.hidden=s!==current);pages.replaceChildren();eligible.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','第 '+(i+1)+' 張：'+s.querySelector('h3').textContent);if(s===current)b.setAttribute('aria-current','true');b.addEventListener('click',()=>{current=s;update();schedule()});pages.append(b);});pauseState();}
+function step(delta){eligible=getEligible();current=eligible[(Math.max(0,eligible.indexOf(current))+delta+eligible.length)%eligible.length];update();}
+function schedule(){clearInterval(timer);if(!paused)timer=setInterval(()=>{if(!document.hidden&&!root.matches(':focus-within')&&!root.matches(':hover'))step(1);},5500);}
+root.querySelector('[data-event-prev]').addEventListener('click',()=>{step(-1);schedule()});root.querySelector('[data-event-next]').addEventListener('click',()=>{step(1);schedule()});pause.addEventListener('click',()=>{paused=!paused;pauseState();schedule()});let x=null;root.querySelector('.pd-event-stage').addEventListener('touchstart',e=>{x=e.changedTouches[0].clientX},{passive:true});root.querySelector('.pd-event-stage').addEventListener('touchend',e=>{if(x!==null){const dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>45){step(dx<0?1:-1);schedule();}}x=null;},{passive:true});update();schedule();setInterval(()=>{if(getEligible().length!==eligible.length||eligible.some(s=>s.dataset.start&&s.querySelector('.pd-event-status')?.textContent!==(now()<Date.parse(s.dataset.start)?'活動預告':'活動中')))update();},15000);document.addEventListener('visibilitychange',update);
+})();
+</script>
+<!-- PD-EVENT-CAROUSEL:END -->
 <style id="pd-converter-shortcut-style">
 #pd-coupon-converter{scroll-margin-top:12px;margin:8px 0 12px;padding:14px 12px;background:#fff6fa;border:1px solid #e8cbd9;border-radius:16px;text-align:left;color:#54233e}
 #pd-coupon-converter h2{font-size:18px;line-height:1.4;text-align:left;margin:0 0 6px;color:#762747}
@@ -1467,7 +1523,7 @@ fold($('.live-announcement'),'開播與領券資訊','Live & Voucher Details');
 fold($('[aria-label="安心購物提醒"]'),'安心購物提醒','Shopping Tips');
 fold($('.wish-home'),'本機瀏覽紀錄','On-device Activity');
 const groups={
-hot:[$('#pd-hot20')],
+hot:[$('#pd-event-carousel'),$('#pd-hot20')],
 direct:[$('#pd-front')],deals:[$('#pd-front')],
 catalog:[$('#productTechDeals'),$('#productShowcase')],
 brands:[$('#pd-brand-pages'),$('#officialMallHub')],
