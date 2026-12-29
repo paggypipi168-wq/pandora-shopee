@@ -2099,7 +2099,7 @@ const hashView=()=>{const h=location.hash;
 if(!h||h==='#pd-hot100'||h.startsWith('#pd-hot20'))return 'hot';
 if(h.startsWith('#pd-deals')||h.startsWith('#pd-double'))return 'deals';
 if(/#(?:shopeeDirectDeals|pd-front|pdDirect|official(?:Top|Home|Paper))/.test(h))return 'direct';
-if(/#(?:product|shopping-zone)/.test(h)||/^#(?:pd-life-(?:winter|accessories|rain)|pd-energy-(?:fridge|ac|dehumidifier)|pd-alomeng-products)$/.test(h))return 'catalog';
+if(h==='#pd-baby-guide'||/#(?:product|shopping-zone)/.test(h)||/^#(?:pd-life-(?:winter|accessories|rain)|pd-energy-(?:fridge|ac|dehumidifier)|pd-alomeng-products)$/.test(h))return 'catalog';
 if(/#(?:pd-brand-pages|officialMallHub)/.test(h))return 'brands';
 if(h==='#pd-compact-more')return 'more';
 if(h==='#pd-robot-zone')return 'robots';
